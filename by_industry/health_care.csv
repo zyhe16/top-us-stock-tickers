@@ -1,826 +1,827 @@
 symbol,name,price,marketCap,volume,industry
-LLY,Eli Lilly and Company Common Stock,1394.74,1312094724537.0,1761351,Health Care
-JNJ,Johnson & Johnson Common Stock,275.98,664369487211.0,3270968,Health Care
-ABBV,AbbVie Inc. Common Stock,291.99,516126285189.0,4160789,Health Care
-MRK,Merck & Company Inc. Common Stock (new),141.43,348659697654.0,6113846,Health Care
-UNH,UnitedHealth Group Incorporated Common Stock (DE),352.25,315623964725.0,3054083,Health Care
-PM,Philip Morris International Inc Common Stock,187.91,292886979245.0,3252743,Health Care
-AMGN,Amgen Inc. Common Stock,474.08,256435319179.0,1127617,Health Care
-GILD,Gilead Sciences Inc. Common Stock,177.0,219539934678.0,3040067,Health Care
-ABT,Abbott Laboratories Common Stock,108.14,187292164732.0,3271104,Health Care
-PFE,Pfizer Inc. Common Stock,28.54,162673825540.0,11151932,Health Care
-ISRG,Intuitive Surgical Inc. Common Stock,430.18,149119194609.0,824920,Health Care
-VRTX,Vertex Pharmaceuticals Incorporated Common Stock,534.57,135533634390.0,2130854,Health Care
-MO,Altria Group Inc.,76.92,127951567502.0,6506851,Health Care
-SYK,Stryker Corporation Common Stock,334.87,127481996509.0,978029,Health Care
-BMY,Bristol-Myers Squibb Company Common Stock,61.15,124995848566.0,8354729,Health Care
-MCK,McKesson Corporation Common Stock,1076.41,124278707696.0,232345,Health Care
-MDT,Medtronic plc. Ordinary Shares,95.48,122132085737.0,4558113,Health Care
-HCA,HCA Healthcare Inc. Common Stock,501.51,104761677675.0,727244,Health Care
-REGN,Regeneron Pharmaceuticals Inc. Common Stock,992.14,102634758828.0,487607,Health Care
-MMM,3M Company Common Stock,191.47,98938211534.0,1737933,Health Care
-MRNA,Moderna Inc. Common Stock,228.64,92512539724.0,4058066,Health Care
-ELV,Elevance Health Inc. Common Stock,393.575,85034197300.0,509438,Health Care
-CI,The Cigna Group Common Stock,272.07,71691141771.0,1787143,Health Care
-COR,Cencora Inc. Common Stock,354.39,67468689171.0,431328,Health Care
-BSX,Boston Scientific Corporation Common Stock,45.32,65690126421.0,5690371,Health Care
-CAH,Cardinal Health Inc. Common Stock,282.89,65386248333.0,558828,Health Care
-EW,Edwards Lifesciences Corporation Common Stock,106.14,61030500000.0,1686247,Health Care
-BDX,Becton Dickinson and Company Common Stock,219.485,59503007935.0,797268,Health Care
-IDXX,IDEXX Laboratories Inc. Common Stock,719.23,56665445376.0,268867,Health Care
-MDLN,Medline Inc. Class A Common Stock,41.19,54178089866.0,4857261,Health Care
-HUM,Humana Inc. Common Stock,405.26,48673043095.0,457934,Health Care
-NTRA,Natera Inc. Common Stock,304.03,44085724520.0,1919673,Health Care
-BTSGU,BrightSpring Health Services Inc. Tangible Equity Unit,212.96,42375762972.0,6275,Health Care
-IQV,IQVIA Holdings Inc. Common Stock,249.5,41117600000.0,977514,Health Care
-RPRX,Royalty Pharma plc Class A Ordinary Shares ,70.86,40645671771.0,1869720,Health Care
-BIIB,Biogen Inc. Common Stock,264.2,39054102917.0,476390,Health Care
-GEHC,GE HealthCare Technologies Inc. Common Stock ,84.62,38259903259.0,1313017,Health Care
-RVMD,Revolution Medicines Inc. Common Stock,173.98,37630538356.0,831439,Health Care
-INSM,Insmed Incorporated Common Stock,170.44,37391179866.0,6172136,Health Care
-RMD,ResMed Inc. Common Stock,243.46,34244370506.0,618714,Health Care
-ZTS,Zoetis Inc. Class A Common Stock,82.58,33553587419.0,1892262,Health Care
-CNC,Centene Corporation Common Stock,65.84,32595277120.0,1570786,Health Care
-DXCM,DexCom Inc. Common Stock,85.15,31756771008.0,1228741,Health Care
-ILMN,Illumina Inc. Common Stock,205.74,31107888000.0,799916,Health Care
-LH,Labcorp Holdings Inc. Common Stock,370.96,30121952000.0,194654,Health Care
-DGX,Quest Diagnostics Incorporated Common Stock,263.59,28999927452.0,408882,Health Care
-WST,West Pharmaceutical Services Inc. Common Stock,366.34,25519623928.0,540971,Health Care
-UTHR,United Therapeutics Corporation Common Stock,597.72,25456133305.0,135933,Health Care
-STE,STERIS plc (Ireland) Ordinary Shares,261.42,25385717168.0,296387,Health Care
-INCY,Incyte Corp. Common Stock,122.63,24995978494.0,711638,Health Care
-VTRS,Viatris Inc. Common Stock,20.2,23158385526.0,3209445,Health Care
-THC,Tenet Healthcare Corporation Common Stock,286.89,22833001320.0,247949,Health Care
-ALNY,Alnylam Pharmaceuticals Inc. Common Stock,162.7,21791643615.0,972090,Health Care
-GH,Guardant Health Inc. Common Stock,156.04,21110023539.0,548546,Health Care
-ZBH,Zimmer Biomet Holdings Inc. Common Stock,110.59,20929587474.0,861075,Health Care
-BBIO,BridgeBio Pharma Inc. Common Stock,91.12,17750247256.0,1417294,Health Care
-KYMR,Kymera Therapeutics Inc. Common Stock,175.53,17326426403.0,868254,Health Care
-MEDP,Medpace Holdings Inc. Common Stock,603.98,16894338910.0,96616,Health Care
-NBIX,Neurocrine Biosciences Inc. Common Stock,165.18,16719295451.0,948706,Health Care
-EXEL,Exelixis Inc. Common Stock,67.61,16497576611.0,823901,Health Care
-CRL,Charles River Laboratories International Inc. Common Stock,338.16,16203770641.0,280055,Health Care
-ULS,UL Solutions Inc. Class A Common Stock,77.82,15712087336.0,222663,Health Care
-GKOS,Glaukos Corporation Common Stock,264.39,15651060459.0,308406,Health Care
-SOLV,Solventum Corporation Common Stock,87.35,14826730912.0,354448,Health Care
-BAX,Baxter International Inc. Common Stock,26.81,13870104920.0,2741197,Health Care
-EHC,Encompass Health Corporation Common Stock,139.06,13645069624.0,247991,Health Care
-BMRN,BioMarin Pharmaceutical Inc. Common Stock,67.945,13160588702.0,1289832,Health Care
-ELAN,Elanco Animal Health Incorporated Common Stock,26.15,13070477802.0,1866703,Health Care
-BTSG,BrightSpring Health Services Inc. Common Stock,64.915,12917086088.0,631851,Health Care
-PEN,Penumbra Inc. Common Stock,322.74,12720598615.0,110316,Health Care
-COO,The Cooper Companies Inc. Common Stock,62.28,11842871710.0,1513602,Health Care
-ALGN,Align Technology Inc. Common Stock,165.97,11698736186.0,216398,Health Care
-TECH,Bio-Techne Corp Common Stock,72.82,11439346740.0,2682995,Health Care
-UHS,Universal Health Services Inc. Common Stock,193.06,11130317708.0,202143,Health Care
-HALO,Halozyme Therapeutics Inc. Common Stock,94.8,10808148000.0,501501,Health Care
-ENSG,The Ensign Group Inc. Common Stock,185.24,10807024970.0,138687,Health Care
-RGEN,Repligen Corporation Common Stock,168.8,10790326974.0,231621,Health Care
-MOH,Molina Healthcare Inc Common Stock,202.76,10584072000.0,190332,Health Care
-TGTX,TG Therapeutics Inc. Common Stock,69.46,10498728063.0,1894882,Health Care
-DVA,DaVita Inc. Common Stock,164.79,10365291000.0,228536,Health Care
-KRYS,Krystal Biotech Inc. Common Stock,348.5,10327264992.0,98748,Health Care
-PRAX,Praxis Precision Medicines Inc. Common Stock,359.64,10052496521.0,265138,Health Care
-PCVX,Vaxcyte Inc. Common Stock,63.42,10039384795.0,557330,Health Care
-MDGL,Madrigal Pharmaceuticals Inc. Common Stock,431.06,10013334565.0,93247,Health Care
-SYRE,Spyre Therapeutics Inc. Common Stock,104.62,9935676030.0,545490,Health Care
-HSIC,Henry Schein Inc. Common Stock,89.25,9865564874.0,827622,Health Care
-GMED,Globus Medical Inc. Class A Common Stock,72.86,9651887552.0,475749,Health Care
-PODD,Insulet Corporation Common Stock,138.9,9635637873.0,605435,Health Care
-PTGX,Protagonist Therapeutics Inc. Common Stock,134.6,8785357344.0,233087,Health Care
-SMMT,Summit Therapeutics Inc. Common Stock ,10.63,8501490448.0,2754085,Health Care
-CYTK,Cytokinetics Incorporated Common Stock,60.51,8429245769.0,1390838,Health Care
-OSCR,Oscar Health Inc. Class A Common Stock,27.1,8419590600.0,1949409,Health Care
-RYTM,Rhythm Pharmaceuticals Inc. Common Stock,120.23,8335654828.0,474514,Health Care
-KNSA,Kiniksa Pharmaceuticals International plc Class A Ordinary Shares,103.225,8110564249.0,283611,Health Care
-CGON,CG Oncology Inc. Common stock,89.24,7970820064.0,1185331,Health Care
-AXSM,Axsome Therapeutics Inc. Common Stock,147.91,7780063781.0,244478,Health Care
-IMVT,Immunovant Inc. Common Stock,36.95,7646719658.0,657594,Health Care
-AMRX,Amneal Pharmaceuticals Inc. Class A Common Stock,21.8,7595397427.0,899014,Health Care
-TWST,Twist Bioscience Corporation Common Stock,109.88,7491474677.0,629900,Health Care
-ORKA,Oruka Therapeutics Inc. Common Stock,109.55,7429939428.0,367309,Health Care
-PACS,PACS Group Inc. Common Stock,46.295,7348105960.0,319307,Health Care
-CHE,Chemed Corp,562.8,7324794162.0,65378,Health Care
-KOD,Kodiak Sciences Inc Common Stock,111.51,7292258115.0,382931,Health Care
-CORT,Corcept Therapeutics Incorporated Common Stock,66.38,7264833575.0,223628,Health Care
-MIRM,Mirum Pharmaceuticals Inc. Common Stock,109.49,7147730998.0,343790,Health Care
-ARWR,Arrowhead Pharmaceuticals Inc. Common Stock,49.95,7061331800.0,682404,Health Care
-MSA,MSA Safety Incorporated Common Stock,179.01,6895746962.0,137325,Health Care
-LNTH,Lantheus Holdings Inc. Common Stock,102.19,6683370394.0,149747,Health Care
-TFX,Teleflex Incorporated Common Stock,167.96,6661505398.0,402696,Health Care
-SRRK,Scholar Rock Holding Corporation Common Stock,53.63,6543100155.0,583149,Health Care
-LGND,Ligand Pharmaceuticals Incorporated Common Stock,315.44,6309741904.0,115479,Health Care
-COGT,Cogent Biosciences Inc. Common Stock,35.64,6201162269.0,1317021,Health Care
-IBRX,ImmunityBio Inc. Common Stock,5.6,5957426009.0,5047734,Health Care
-ERAS,Erasca Inc. Common Stock,16.86,5917125174.0,3295535,Health Care
-RDNT,RadNet Inc. Common Stock,72.98,5748991618.0,288444,Health Care
-DNTH,Dianthus Therapeutics Inc. Common Stock,101.25,5701662090.0,346743,Health Care
-BLTE,Belite Bio Inc American Depositary Shares,139.6,5621991302.0,111734,Health Care
-LFST,LifeStance Health Group Inc. Common Stock,14.61,5554586478.0,2742906,Health Care
-MANE,Veradermics Incorporated Common Stock,130.4,5502289549.0,308876,Health Care
-HAE,Haemonetics Corporation Common Stock,120.62,5492734577.0,160512,Health Care
-CON,Concentra Group Holdings Parent Inc. Common Stock,43.595,5480664701.0,353657,Health Care
-MMED,MiniMed Group Inc. Common Stock,19.19,5399105176.0,2086870,Health Care
-EWTX,Edgewise Therapeutics Inc. Common Stock,48.27,5284732970.0,797020,Health Care
-TVTX,Travere Therapeutics Inc. Common Stock,54.95,5274768917.0,789389,Health Care
-MMSI,Merit Medical Systems Inc. Common Stock,86.91,5207216474.0,190827,Health Care
-LQDA,Liquidia Corporation Common Stock,57.61,5191032124.0,708963,Health Care
-PTCT,PTC Therapeutics Inc. Common Stock,62.13,5190606365.0,413190,Health Care
-CAI,Caris Life Sciences Inc. Common Stock,18.0,5162121072.0,1483305,Health Care
-IONS,Ionis Pharmaceuticals Inc. Common Stock,29.16,4856455116.0,2170793,Health Care
-GRAL,GRAIL Inc. Common Stock ,106.54,4790269698.0,206093,Health Care
-OPCH,Option Care Health Inc. Common Stock,31.68,4745654623.0,488923,Health Care
-ADPT,Adaptive Biotechnologies Corporation Common Stock,28.86,4671761389.0,463647,Health Care
-SHC,Sotera Health Company Common Stock,16.35,4670064332.0,976174,Health Care
-BLLN,BillionToOne Inc. Class A Common Stock,96.39,4605017599.0,191593,Health Care
-DFTX,Definium Therapeutics Inc. Common Shares,33.33,4562874834.0,2237838,Health Care
-ICUI,ICU Medical Inc. Common Stock,178.11,4454548733.0,74161,Health Care
-VRDN,Viridian Therapeutics Inc. Common Stock,38.82,4408338990.0,1551337,Health Care
-TNGX,Tango Therapeutics Inc.,24.85,4210960726.0,897608,Health Care
-HTFL,Heartflow Inc. Common Stock,47.65,4187842282.0,333496,Health Care
-RLAY,Relay Therapeutics Inc. Common Stock,18.62,4114265331.0,1256759,Health Care
-IRON,Disc Medicine Inc. Common Stock,89.95,4096398738.0,329269,Health Care
-PBLS,Parabilis Medicines Inc. Common Stock,33.07,4089985658.0,244052,Health Care
-AMLX,Amylyx Pharmaceuticals Inc. Common Stock,31.56,4057445250.0,483216,Health Care
-CDNA,CareDx Inc. Common Stock,77.16,4054201368.0,360429,Health Care
-VKTX,Viking Therapeutics Inc. Common Stock,31.41,4005471956.0,1964054,Health Care
-NVST,Envista Holdings Corporation Common Stock,24.79,3974951013.0,844576,Health Care
-TARS,Tarsus Pharmaceuticals Inc. Common Stock,79.62,3925708050.0,163343,Health Care
-ARQT,Arcutis Biotherapeutics Inc. Common Stock,30.29,3830322950.0,645804,Health Care
-ELVN,Enliven Therapeutics Inc. Common Stock,50.87,3743784365.0,340984,Health Care
-OGN,Organon & Co. Common Stock ,13.85,3637308938.0,1603330,Health Care
-AXGN,Axogen Inc. Common Stock,60.62,3620875943.0,648912,Health Care
-PLSE,Pulse Biosciences Inc Common Stock (DE),48.91,3597277873.0,107630,Health Care
-HIMS,Hims & Hers Health Inc. Class A Common Stock,15.1,3539627572.0,8735876,Health Care
-LEGN,Legend Biotech Corporation American Depositary Shares,18.11,3522185159.0,1527360,Health Care
-SGRY,Surgery Partners Inc. Common Stock,26.75,3501072715.0,402217,Health Care
-CELC,Celcuity Inc. Common Stock,70.93,3484529452.0,503023,Health Care
-DNLI,Denali Therapeutics Inc. Common Stock,20.97,3361292750.0,872105,Health Care
-DYN,Dyne Therapeutics Inc. Common Stock,17.93,3359848247.0,946959,Health Care
-ACHC,Acadia Healthcare Company Inc. Common Stock,36.11,3357026995.0,664065,Health Care
-TMDX,TransMedics Group Inc. Common Stock,96.18,3340704867.0,464017,Health Care
-IRTC,iRhythm Holdings Inc. Common Stock,98.98,3327524091.0,249249,Health Care
-PRVA,Privia Health Group Inc. Common Stock,25.97,3318142387.0,619247,Health Care
-IOVA,Iovance Biotherapeutics Inc. Common Stock,7.12,3294104675.0,4368485,Health Care
-XERS,Xeris Biopharma Holdings Inc. Common Stock,17.93,3275811681.0,1162050,Health Care
-ACAD,ACADIA Pharmaceuticals Inc. Common Stock,18.35,3171411636.0,621495,Health Care
-ADMA,ADMA Biologics Inc Common Stock,14.21,3152550868.0,1141588,Health Care
-VCEL,Vericel Corporation Common Stock,61.37,3131696985.0,256844,Health Care
-NHC,National HealthCare Corporation Common Stock,192.895,3021565920.0,45413,Health Care
-MBX,MBX Biosciences Inc. Common Stock,59.8,2969444647.0,130666,Health Care
-XNCR,Xencor Inc. Common Stock,38.75,2907787949.0,882561,Health Care
-WRBY,Warby Parker Inc. Class A Common Stock,23.215,2885962882.0,1412543,Health Care
-IDYA,IDEAYA Biosciences Inc. Common Stock,29.48,2850556071.0,311665,Health Care
-ATRC,AtriCure Inc. Common Stock,55.27,2814474581.0,238735,Health Care
-SLS,SELLAS Life Sciences Group Inc. Common Stock,13.66,2784716003.0,5232041,Health Care
-PGNY,Progyny Inc. Common Stock,36.41,2681499431.0,505944,Health Care
-AVAH,Aveanna Healthcare Holdings Inc. Common Stock,12.12,2647124340.0,789947,Health Care
-RCUS,Arcus Biosciences Inc. Common Stock,17.695,2547913915.0,498967,Health Care
-BEAM,Beam Therapeutics Inc. Common Stock,24.04,2488035282.0,1003355,Health Care
-VERA,Vera Therapeutics Inc. Class A Common Stock,34.26,2476955860.0,2804004,Health Care
-PBH,Prestige Consumer Healthcare Inc. Common Stock,52.04,2466545396.0,277283,Health Care
-CLDX,Celldex Therapeutics Inc.,31.4,2466314601.0,527448,Health Care
-UFPT,UFP Technologies Inc. Common Stock,312.46,2420623246.0,38787,Health Care
-STOK,Stoke Therapeutics Inc. Common Stock,36.87,2411529101.0,539260,Health Care
-MD,Pediatrix Medical Group Inc. Common Stock,30.67,2396085040.0,314761,Health Care
-PVLA,Palvella Therapeutics Inc. Common Stock,162.99,2382662306.0,91011,Health Care
-ARDT,Ardent Health Inc. Common Stock,16.465,2320517711.0,315560,Health Care
-ADUS,Addus HomeCare Corporation Common Stock,123.58,2302705191.0,71171,Health Care
-BKD,Brookdale Senior Living Inc. Common Stock,9.475,2267519612.0,3090555,Health Care
-PRGO,Perrigo Company plc Ordinary Shares,16.325,2265940560.0,723014,Health Care
-NEOG,Neogen Corporation Common Stock,10.37,2263833573.0,775993,Health Care
-BHVN,Biohaven Ltd. Common Shares ,14.94,2256818188.0,753541,Health Care
-IMNM,Immunome Inc. Common Stock,18.88,2229217164.0,573765,Health Care
-TRVI,Trevi Therapeutics Inc. Common Stock,15.34,2186861196.0,830265,Health Care
-SEPN,Septerna Inc. Common Stock,45.75,2175376952.0,206914,Health Care
-BRVE,Braveheart Bio Inc. Common Stock,23.84,2142509192.0,176560,Health Care
-REPL,Replimune Group Inc. Common Stock,22.49,2132061086.0,779443,Health Care
-TRAX,First Tracks Biotherapeutics Inc. Ordinary Shares ,50.6,2126105791.0,199261,Health Care
-VCYT,Veracyte Inc. Common Stock,26.03,2100503344.0,955917,Health Care
-HRMY,Harmony Biosciences Holdings Inc. Common Stock,35.5,2084673565.0,228588,Health Care
-COAG,Hemab Therapeutics Holdings Inc. Common Stock,43.73,2043529488.0,176062,Health Care
-ZYME,Zymeworks Inc. Common Stock,29.14,2011554336.0,598172,Health Care
-MAZE,Maze Therapeutics Inc. Common Stock,36.69,2006331928.0,346304,Health Care
-CLOV,Clover Health Investments Corp. Class A Common Stock,3.73,1997119427.0,2074783,Health Care
-FTRE,Fortrea Holdings Inc. Common Stock,20.66,1993690000.0,476906,Health Care
-XRAY,DENTSPLY SIRONA Inc. Common Stock,9.86,1953795265.0,2102161,Health Care
-BCRX,BioCryst Pharmaceuticals Inc. Common Stock,7.58,1950328459.0,2160539,Health Care
-ETON,Eton Pharmaceuticals Inc. Common Stock,66.88,1928967339.0,377397,Health Care
-NEO,NeoGenomics Inc. Common Stock,14.89,1926609134.0,752586,Health Care
-AGIO,Agios Pharmaceuticals Inc. Common Stock,32.09,1919291701.0,249098,Health Care
-ZBIO,Zenas BioPharma Inc. Common Stock,27.61,1872449265.0,164606,Health Care
-RARE,Ultragenyx Pharmaceutical Inc. Common Stock,18.35,1870306648.0,811483,Health Care
-SDGR,Schrodinger Inc. Common Stock,24.51,1840156731.0,570396,Health Care
-KRSA,Korsana Biosciences Inc. Common Stock,40.37,1838504622.0,247618,Health Care
-MRVI,Maravai LifeSciences Holdings Inc. Class A Common Stock,6.93,1801374131.0,1322852,Health Care
-SNDA,Sonida Senior Living Inc. Common Stock,35.64,1750921564.0,235104,Health Care
-TRLV,Trulieve Cannabis Corp. Subordinate Voting Shares,8.98,1731469316.0,1157177,Health Care
-LMAT,LeMaitre Vascular Inc. Common Stock,75.64,1730709082.0,63201,Health Care
-HCSG,Healthcare Services Group Inc. Common Stock,25.47,1717493218.0,171785,Health Care
-PGEN,Precigen Inc. Common Stock,4.785,1715661654.0,2090952,Health Care
-VIR,Vir Biotechnology Inc. Common Stock,9.96,1705856899.0,1416716,Health Care
-RVMDW,Revolution Medicines Inc. Warrant,7.86,1700057659.0,44470,Health Care
-ENOV,Enovis Corporation Common Stock,29.44,1698535089.0,369990,Health Care
-RXRX,Recursion Pharmaceuticals Inc. Class A Common Stock,2.71,1687677592.0,10138359,Health Care
-LYCA,Lycia Therapeutics Inc. Common Stock,32.31,1683175201.0,44957,Health Care
-TRUP,Trupanion Inc. Common Stock,38.77,1677420184.0,297455,Health Care
-KLRA,Kailera Therapeutics Inc. Common Stock,12.84,1667280176.0,510786,Health Care
-ABSI,Absci Corporation Common Stock,9.565,1652313673.0,2042498,Health Care
-KMTS,Kestra Medical Technologies Ltd. Common Stock,27.22,1621272060.0,229125,Health Care
-NRIX,Nurix Therapeutics Inc. Common stock,14.72,1608157262.0,1623347,Health Care
-ANIP,ANI Pharmaceuticals Inc.,70.47,1601003068.0,75837,Health Care
-PSNL,Personalis Inc. Common Stock,14.72,1600662088.0,2382361,Health Care
-SRPT,Sarepta Therapeutics Inc. Common Stock (DE),14.91,1598886494.0,890485,Health Care
-INSP,Inspire Medical Systems Inc. Common Stock,55.02,1593715867.0,247728,Health Care
-ADRX,ADARx Pharmaceuticals Inc. Common Stock,14.0,1556708244.0,151150,Health Care
-BFLY,Butterfly Network Inc. Class A Common Stock,5.795,1549941902.0,1903924,Health Care
-TYRA,Tyra Biosciences Inc. Common Stock,22.43,1549526015.0,149148,Health Care
-NUVB,Nuvation Bio Inc. Class A Common Stock,4.335,1530331461.0,2063242,Health Care
-RAPP,Rapport Therapeutics Inc. Common Stock,25.69,1522893695.0,176599,Health Care
-ANAB,AnaptysBio Inc. Common Stock,51.2,1522168166.0,94486,Health Care
-USPH,U.S. Physical Therapy Inc. Common Stock,101.57,1516283784.0,102487,Health Care
-GENB,Generate Biomedicines Inc. Common Stock,11.53,1488484559.0,363924,Health Care
-WGS,GeneDx Holdings Corp. Class A Common Stock,49.13,1472548581.0,314768,Health Care
-TDOC,Teladoc Health Inc. Common Stock,8.015,1461083805.0,2374926,Health Care
-PRCT,PROCEPT BioRobotics Corporation Common Stock,25.36,1459116029.0,415016,Health Care
-CNMD,CONMED Corporation Common Stock,48.8,1454402162.0,130958,Health Care
-NTLA,Intellia Therapeutics Inc. Common Stock,10.32,1448499844.0,2096367,Health Care
-AGL,agilon health inc. Common Stock,85.28,1432343607.0,114560,Health Care
-LMRI,Lumexa Imaging Holdings Inc. Common Stock,14.82,1424542667.0,141783,Health Care
-PAHC,Phibro Animal Health Corporation Class A Common Stock,34.22,1389386855.0,86881,Health Care
-ALHC,Alignment Healthcare Inc. Common Stock,6.63,1387449452.0,1296063,Health Care
-AVLN,Avalyn Pharma Inc. Common Stock,31.08,1383728034.0,173640,Health Care
-OPK,OPKO Health Inc. Common Stock,1.84,1366211918.0,3076288,Health Care
-CDRE,Cadre Holdings Inc. Common Stock,31.72,1361449457.0,324501,Health Care
-MLYS,Mineralys Therapeutics Inc. Common Stock,15.31,1355809155.0,413046,Health Care
-TSHA,Taysha Gene Therapies Inc. Common Stock,4.14,1349828494.0,1563885,Health Care
-TNDM,Tandem Diabetes Care Inc. Common Stock,19.32,1348417105.0,1200577,Health Care
-LBRX,LB Pharmaceuticals Inc Common Stock,41.6,1346302464.0,170833,Health Care
-EYE,National Vision Holdings Inc. Common Stock,17.22,1344315789.0,658334,Health Care
-INVA,Innoviva Inc. Common Stock,18.84,1339175027.0,386750,Health Care
-NVAX,Novavax Inc. Common Stock,7.93,1308521441.0,1827927,Health Care
-VOR,Vor Biopharma Inc. Common Stock,21.21,1303022436.0,1021828,Health Care
-GPCR,Structure Therapeutics Inc. American Depositary Shares,18.19,1302228557.0,674971,Health Care
-MNKD,MannKind Corporation Common Stock,4.035,1297817876.0,1274050,Health Care
-OCUL,Ocular Therapeutix Inc. Common Stock,5.87,1291534071.0,1685155,Health Care
-AMPH,Amphastar Pharmaceuticals Inc. Common Stock,30.2,1288095051.0,237905,Health Care
-INNV,InnovAge Holding Corp. Common Stock,9.42,1285420287.0,162210,Health Care
-KARD,Kardigan Inc. Common Stock,13.73,1285092275.0,267456,Health Care
-ANRO,Alto Neuroscience Inc. Common Stock,31.07,1246236963.0,417043,Health Care
-STAA,STAAR Surgical Company Common Stock,24.68,1238980893.0,139854,Health Care
-PNTG,The Pennant Group Inc. Common Stock ,35.16,1235253918.0,103123,Health Care
-JBIO,Jade Biosciences Inc. Common Stock,17.8,1231572174.0,862631,Health Care
-HROW,Harrow Inc. Common Stock,32.55,1221704358.0,205083,Health Care
-INBX,Inhibrx Biosciences Inc. Common Stock,80.08,1182707606.0,83774,Health Care
-CBLL,CeriBell Inc. Common Stock,30.0,1165050300.0,194217,Health Care
-MLTX,MoonLake Immunotherapeutics Class A Ordinary Shares,13.52,1150642381.0,507619,Health Care
-SIBN,SI-BONE Inc. Common Stock,25.03,1129180568.0,172744,Health Care
-ATEC,Alphatec Holdings Inc. Common Stock,7.27,1127866520.0,905579,Health Care
-CTY,City Therapeutics Inc. Common Stock,21.02,1127400763.0,100634,Health Care
-SGP,SpyGlass Pharma Inc. Common Stock,33.59,1123970106.0,57255,Health Care
-NKTR,Nektar Therapeutics  Common Stock,32.62,1116082959.0,376334,Health Care
-IART,Integra LifeSciences Holdings Corporation Common Stock,14.22,1106329879.0,370166,Health Care
-SPTX,Seaport Therapeutics Inc. Common Stock,20.48,1096305664.0,124979,Health Care
-OMER,Omeros Corporation Common Stock,14.7,1094614494.0,411836,Health Care
-IRMD,iRadimed Corporation Common Stock,85.52,1093642845.0,33335,Health Care
-FRNM,Freenome Inc. Common stock,9.71,1082674283.0,524897,Health Care
-AHCO,AdaptHealth Corp. Common Stock,7.64,1043053659.0,521469,Health Care
-SVRA,Savara Inc. Common Stock,4.66,1028105561.0,1664056,Health Care
-CSTL,Castle Biosciences Inc. Common Stock,32.88,1013305408.0,106225,Health Care
-VSTM,Verastem Inc. Common Stock,7.76,977874879.0,916561,Health Care
-CRVS,Corvus Pharmaceuticals Inc. Common Stock,11.52,971748012.0,647805,Health Care
-CYRX,CryoPort Inc. Common Stock,19.02,964322160.0,204121,Health Care
-AORT,Artivion Inc. Common Stock,19.625,957499276.0,223782,Health Care
-AKTS,Aktis Oncology Inc. Common stock,16.94,945215494.0,95835,Health Care
-ODTX,Odyssey Therapeutics Inc. Common Stock,19.35,930113420.0,341394,Health Care
-BVS,Bioventus Inc. Class A Common Stock,10.78,908333106.0,190047,Health Care
-OBX,Obsidian Therapeutics Inc. Common Stock,14.68,906842995.0,462943,Health Care
-SNDX,Syndax Pharmaceuticals Inc. Common Stock,10.03,902593150.0,2193475,Health Care
-LTGO,Latigo Biotherapeutics Inc. Common Stock,13.59,901008126.0,123122,Health Care
-BBNX,Beta Bionics Inc. Common Stock,16.56,900318630.0,425259,Health Care
-KIDS,OrthoPediatrics Corp. Common Stock,33.69,879661936.0,113752,Health Care
-IRWD,Ironwood Pharmaceuticals Inc. Class A Common Stock,5.31,879074536.0,1852245,Health Care
-MGTX,MeiraGTx Holdings plc Ordinary Shares,8.97,876642944.0,262116,Health Care
-ORIC,Oric Pharmaceuticals Inc. Common Stock,8.34,866789519.0,1031279,Health Care
-RIGL,Rigel Pharmaceuticals Inc. Common Stock,45.68,860153121.0,85888,Health Care
-LXRX,Lexicon Pharmaceuticals Inc. Common Stock,1.85,823683956.0,990542,Health Care
-AURA,Aura Biosciences Inc. Common Stock,7.86,818024014.0,255554,Health Care
-SLDB,Solid Biosciences Inc. Common Stock,7.28,812524666.0,828226,Health Care
-ARDX,Ardelyx Inc. Common Stock,3.09,776741189.0,2115876,Health Care
-LFMDP,LifeMD Inc. 8.875% Series A Cumulative Perpetual Preferred Stock,15.99,772858054.0,5044,Health Care
-KURA,Kura Oncology Inc. Common Stock,8.41,772699817.0,612296,Health Care
-GLUE,Monte Rosa Therapeutics Inc. Common Stock,8.98,767342069.0,1220418,Health Care
-COLL,Collegium Pharmaceutical Inc. Common Stock,24.64,765698447.0,300869,Health Care
-OMDA,Omada Health Inc. Common Stock,12.25,759962131.0,746858,Health Care
-OABI,OmniAb Inc. Common Stock,5.21,759932257.0,561111,Health Care
-ATTO,Attovia Therapeutics Inc. Common Stock,16.61,759285223.0,87897,Health Care
-IAM,Iambic Therapeutics Inc. Common Stock,15.37,752113705.0,229745,Health Care
-PRME,Prime Medicine Inc. Common Stock,4.13,751335403.0,2575870,Health Care
-NVCT,Nuvectis Pharma Inc. Common Stock,21.79,749334305.0,122784,Health Care
-OLMA,Olema Oncology Inc. Common Stock,8.47,742025048.0,797992,Health Care
-SGMT,Sagimet Biosciences Inc. Series A Common Stock,10.33,737230169.0,424830,Health Care
-ANNX,Annexon Inc. Common Stock,3.64,694380902.0,1993883,Health Care
-JANX,Janux Therapeutics Inc. Common Stock,11.21,685866105.0,283089,Health Care
-DCTH,Delcath Systems Inc. Common Stock,19.46,676975803.0,226052,Health Care
-QUIT,Achieve Life Sciences Inc. Common Shares,6.1,671210188.0,328297,Health Care
-BBTX,Bambusa Therapeutics Inc. Common stock,16.54,667998913.0,199060,Health Care
-SRZN,Surrozen Inc. Common Stock,31.8,666407224.0,300620,Health Care
-CGEM,Cullinan Therapeutics Inc. Common Stock,10.24,664790262.0,228104,Health Care
-BCAX,Bicara Therapeutics Inc. Common Stock,9.98,662544226.0,521103,Health Care
-IMMX,Immix Biopharma Inc. Common Stock,7.85,657927780.0,503183,Health Care
-FLGT,Fulgent Genetics Inc. Common Stock,23.48,656007720.0,159986,Health Care
-AVBP,ArriVent BioPharma Inc. Common Stock,12.68,655848578.0,1735797,Health Care
-DSGN,Design Therapeutics Inc. Common Stock,10.21,653810419.0,172655,Health Care
-FDMT,4D Molecular Therapeutics Inc. Common Stock,11.49,647799329.0,567522,Health Care
-APMD,Apnimed Inc. Common Stock,15.31,637367226.0,250706,Health Care
-SGHT,Sight Sciences Inc. Common Stock,11.37,631932968.0,149530,Health Care
-TCMD,Tactile Systems Technology Inc. Common Stock,28.14,630374636.0,137977,Health Care
-GERN,Geron Corporation Common Stock,0.9547,615054839.0,10466866,Health Care
-ACRS,Aclaris Therapeutics Inc. Common Stock,3.86,612242895.0,866029,Health Care
-DMAC,DiaMedica Therapeutics Inc. Common Stock,9.4,608222056.0,155560,Health Care
-SBC,SBC Medical Group Holdings Incorporated Common Stock,5.86,602683086.0,131248,Health Care
-AVR,Anteris Technologies Global Corp. Common Stock,6.18,602509391.0,591543,Health Care
-CLYM,Climb Bio Inc. Common Stock,10.07,591493452.0,190068,Health Care
-SANA,Sana Biotechnology Inc. Common Stock,1.96,587284504.0,1643612,Health Care
-ALMS,Alumis Inc. Common Stock,4.52,586790784.0,904500,Health Care
-QDEL,QuidelOrtho Corporation Common Stock,8.305,569827543.0,652376,Health Care
-MNPR,Monopar Therapeutics Inc. Common Stock,83.77,567690274.0,76545,Health Care
-AVZO,Avenzo Therapeutics Inc. Common Stock,5.385,561312906.0,56955,Health Care
-ZVRA,Zevra Therapeutics Inc. Common Stock,9.35,556368206.0,359079,Health Care
-RZLT,Rezolute Inc. Common Stock (NV),4.68,555812286.0,1156533,Health Care
-ETRA,Electra Therapeutics Inc. Common stock,8.835,555428107.0,136394,Health Care
-NRC,NRC Health Common Stock,25.66,544544665.0,61510,Health Care
-CARL,Carlsmed Inc. Common Stock,19.87,544519229.0,97482,Health Care
-MYGN,Myriad Genetics Inc. Common Stock,5.55,532368188.0,660349,Health Care
-RGNX,REGENXBIO Inc. Common Stock,7.99,528319574.0,420845,Health Care
-OBIO,Orchestra BioMed Holdings Inc. Ordinary Shares,6.68,525749113.0,180578,Health Care
-STTK,Shattuck Labs Inc. Common Stock,5.03,512268037.0,427942,Health Care
-ASMB,Assembly Biosciences Inc. Common Stock,24.99,511726328.0,116829,Health Care
-OVID,Ovid Therapeutics Inc. Common Stock,2.71,511463487.0,1593265,Health Care
-RCEL,Avita Medical Inc. Common Stock,16.12,510806562.0,189026,Health Care
-TKNO,Alpha Teknova Inc. Common Stock,8.09,508886322.0,160840,Health Care
-CBIO,Crescent Biopharma Inc. Common Stock,13.055,507779995.0,91761,Health Care
-BLSM,BlossomHill Therapeutics Inc. Common Stock,15.72,499658769.0,113016,Health Care
-GYRE,Gyre Therapeutics Inc. Common Stock,4.33,499340004.0,170342,Health Care
-LYEL,Lyell Immunopharma Inc. Common Stock,15.41,493362168.0,100428,Health Care
-AQST,Aquestive Therapeutics Inc. Common Stock,3.88,487668295.0,719296,Health Care
-CTMX,CytomX Therapeutics Inc. Common Stock,2.23,486150972.0,1400413,Health Care
-SENS,Senseonics Holdings Inc. Common Stock,8.85,484807496.0,326758,Health Care
-ARVN,Arvinas Inc. Common Stock,7.38,483279344.0,507945,Health Care
-DNA,Ginkgo Bioworks Holdings Inc. Class A Common Stock,7.45,482946347.0,739954,Health Care
-FENC,Fennec Pharmaceuticals Inc. Common Stock,13.625,481032219.0,103377,Health Care
-AVTX,Avalo Therapeutics Inc. Common Stock,8.31,480509820.0,605835,Health Care
-MOBI,Mobia Medical Inc. Common Stock,14.4,479921933.0,86603,Health Care
-EOLS,Evolus Inc. Common Stock,7.17,474570584.0,391673,Health Care
-CADL,Candel Therapeutics Inc. Common Stock,6.0,470675622.0,437220,Health Care
-INDP,Indaptus Therapeutics Inc. Common Stock,3.05,468487878.0,195024,Health Care
-FBIOP,Fortress Biotech Inc. 9.375% Series A Cumulative Redeemable Perpetual Preferred Stock,13.87,468005659.0,132,Health Care
-ANGO,AngioDynamics Inc. Common Stock,11.09,466383851.0,141683,Health Care
-CCCC,C4 Therapeutics Inc. Common Stock,3.54,464863908.0,3505921,Health Care
-TVGN,Tevogen Inc. Common Stock,6.74,462894728.0,3233,Health Care
-EMBC,Embecta Corp. Common Stock,8.145,461492434.0,590530,Health Care
-MDXG,MiMedx Group Inc Common Stock,3.16,461124868.0,821743,Health Care
-CRMD,CorMedix Inc. Common Stock,5.72,454955221.0,631050,Health Care
-SI,Shoulder Innovations Inc. Common Stock,21.73,454647816.0,47572,Health Care
-PHAT,Phathom Pharmaceuticals Inc. Common Stock,5.585,454013139.0,382308,Health Care
-IRLA,IRulya Therapeutics Inc. Common Stock,41.61,451113567.0,49401,Health Care
-PRTA,Prothena Corporation plc Ordinary Shares,8.71,447256723.0,170495,Health Care
-TECX,Tectonic Therapeutic Inc. Common Stock,22.04,439654735.0,224113,Health Care
-ASPE,Aspen Neuroscience Inc. Common Stock,15.0,436179000.0,325421,Health Care
-SRTA,Strata Critical Medical Inc. Class A Common Stock,4.8,428735314.0,513808,Health Care
-CERS,Cerus Corporation Common Stock,2.09,422084245.0,965164,Health Care
-IRD,Opus Genetics Inc. Common Stock,4.36,421412905.0,314839,Health Care
-ALEC,Alector Inc. Common Stock,2.77,412389495.0,1177295,Health Care
-PBYI,Puma Biotechnology Inc Common Stock,7.97,412035897.0,206931,Health Care
-MPLT,MapLight Therapeutics Inc. Common Stock,7.595,406183524.0,263934,Health Care
-PEPG,PepGen Inc. Common Stock,4.24,399666873.0,1145893,Health Care
-CTNM,Contineum Therapeutics Inc. Class A Common Stock,9.94,390302181.0,102391,Health Care
-PROK,ProKidney Corp. Class A Ordinary Shares,1.25,377977140.0,839075,Health Care
-PRLD,Prelude Therapeutics Incorporated Common Stock,4.51,361118704.0,497903,Health Care
-YDES,YD Bio Limited Ordinary Shares,5.05,357698297.0,5890,Health Care
-VMD,Viemed Healthcare Inc. Common Shares,9.15,346721810.0,120076,Health Care
-STLN,Starling Oncology Inc. Common Stock,3.37,343709751.0,2289176,Health Care
-EVMN,Evommune Inc. Common Stock,8.3,343203838.0,138862,Health Care
-LRMR,Larimar Therapeutics Inc. Common Stock,3.26,341108858.0,563475,Health Care
-LXEO,Lexeo Therapeutics Inc. Common Stock,4.01,331982282.0,977237,Health Care
-SPRY,ARS Pharmaceuticals Inc. Common Stock,3.29,330738436.0,1294117,Health Care
-BNTC,Benitec Biopharma Inc. Common Stock,9.04,326516149.0,44684,Health Care
-DTIL,Precision BioSciences Inc. Common Stock,8.56,326376896.0,137314,Health Care
-INO,Inovio Pharmaceuticals Inc. Common Stock,1.73,324040909.0,5393031,Health Care
-CV,CapsoVision Inc. Common Stock,5.92,317369536.0,82659,Health Care
-XFOR,X4 Pharmaceuticals Inc. Common Stock,3.09,315530882.0,348879,Health Care
-AVIR,Atea Pharmaceuticals Inc. Common Stock,3.89,312383124.0,129567,Health Care
-NPCE,Neuropace Inc. Common Stock,8.99,309719614.0,196393,Health Care
-GALT,Galectin Therapeutics Inc. Common Stock,3.0,302625318.0,110638,Health Care
-RLMD,Relmada Therapeutics Inc. Common Stock,2.83,301946414.0,626840,Health Care
-SMTI,Sanara MedTech Inc. Common Stock,32.88,301931253.0,11473,Health Care
-KYTX,Kyverna Therapeutics Inc. Common Stock,4.75,300304358.0,392540,Health Care
-ALT,Altimmune Inc. Common Stock,1.54,299667755.0,3566614,Health Care
-IPSC,Century Therapeutics Inc. Common Stock,1.65,299635053.0,361427,Health Care
-TRXB,TRex Bio Inc. Common stock,10.32,297098909.0,13987,Health Care
-QTTB,Q32 Bio Inc. Common Stock,9.92,296844909.0,208960,Health Care
-EIKN,Eikon Therapeutics Inc. Common Stock,5.47,296397940.0,142889,Health Care
-INFU,InfuSystems Holdings Inc. Common Stock,14.775,295994785.0,39029,Health Care
-GLSI,Greenwich LifeSciences Inc. Common Stock,19.96,292977032.0,60970,Health Care
-YARW,Yarrow Bioscience Inc. Common Stock,19.06,290378033.0,87400,Health Care
-FULC,Fulcrum Therapeutics Inc. Common Stock,3.78,288723763.0,396323,Health Care
-EBS,Emergent BioSolutions Inc. Common Stock,5.53,284325956.0,263681,Health Care
-SABS,SAB Biotherapeutics Inc. Common Stock,3.15,283779818.0,124444,Health Care
-EDIT,Editas Medicine Inc. Common Stock,1.82,280898341.0,1406396,Health Care
-TLRY,Tilray Brands Inc. Common Stock ,1.9,280796294.0,2929662,Health Care
-ENTA,Enanta Pharmaceuticals Inc. Common Stock,9.6,279924624.0,175462,Health Care
-RCKT,Rocket Pharmaceuticals Inc. Common Stock,2.5,279150708.0,1024977,Health Care
-TMCI,Treace Medical Concepts Inc. Common Stock,4.22,276661499.0,157048,Health Care
-AGEN,Agenus Inc. Common Stock,6.11,276456176.0,370300,Health Care
-OCGN,Ocugen Inc. Common Stock,0.783,265677070.0,6165465,Health Care
-IMRX,Immuneering Corporation Class A Common Stock,4.09,264881304.0,355793,Health Care
-CYH,Community Health Systems Inc. Common Stock,1.85,260899314.0,471568,Health Care
-KROS,Keros Therapeutics Inc. Common Stock,13.24,259826712.0,215637,Health Care
-CAMP,CAMP4 Therapeutics Corporation Common Stock,4.11,257919762.0,52192,Health Care
-PYXS,Pyxis Oncology Inc. Common Stock,2.12,253568653.0,748125,Health Care
-ALLO,Allogene Therapeutics Inc. Common Stock,0.7312,253336895.0,9894990,Health Care
-TTRX,Turn Therapeutics Inc. Common Stock,8.21,251001900.0,109050,Health Care
-CYPH,Cypherpunk Technologies Inc. Common Stock,1.66,247409044.0,4865889,Health Care
-FTH,Faeth Therapeutics Inc. Common Stock,9.56,247068114.0,158611,Health Care
-BIOA,BioAge Labs Inc. Common Stock,5.35,245878023.0,318566,Health Care
-RXST,RxSight Inc. Common Stock,5.79,242770195.0,164693,Health Care
-VNDA,Vanda Pharmaceuticals Inc. Common Stock,4.01,242483445.0,834107,Health Care
-OSUR,OraSure Technologies Inc. Common Stock,3.51,242355904.0,226108,Health Care
-CLPT,ClearPoint Neuro Inc. Common Stock,7.56,242330266.0,359831,Health Care
-LFCR,Lifecore Biomedical Inc. Common Stock,6.38,241839297.0,175916,Health Care
-SCTX,Scribe Therapeutics Inc. Common Stock,12.75,241453367.0,159210,Health Care
-USNA,USANA Health Sciences Inc. Common Stock,12.99,240168875.0,95538,Health Care
-CABA,Cabaletta Bio Inc. Common Stock,1.1,237292431.0,1436145,Health Care
-IKT,Inhibikase Therapeutics Inc. Common Stock,1.65,231444894.0,207769,Health Care
-TRDA,Entrada Therapeutics Inc. Common Stock,5.79,226680434.0,142089,Health Care
-PDEX,Pro-Dex Inc. Common Stock,67.36,215552067.0,21407,Health Care
-RNAC,Cartesian Therapeutics Inc. Common Stock,7.06,215351215.0,70691,Health Care
-VOGX,Vogenx Inc Common Stock,14.435,214433181.0,86208,Health Care
-UTMD,Utah Medical Products Inc. Common Stock,73.62,209783208.0,11602,Health Care
-ELMD,Electromed Inc. Common Stock,24.815,202838009.0,28611,Health Care
-ANTX,AN2 Therapeutics Inc. Common Stock,5.33,202239655.0,92526,Health Care
-LCTX,Lineage Cell Therapeutics Inc. Common Stock,0.7994,202212038.0,803601,Health Care
-NUS,Nu Skin Enterprises Inc. Common Stock,4.105,199823424.0,234928,Health Care
-ARTV,Artiva Biotherapeutics Inc. Common Stock,3.96,195752110.0,298223,Health Care
-SIGA,SIGA Technologies Inc. Common Stock,2.69,193289990.0,406416,Health Care
-ANIK,Anika Therapeutics Inc. Common Stock,14.29,191419023.0,54134,Health Care
-NATR,Nature's Sunshine Products Inc. Common Stock,10.8,187150781.0,105878,Health Care
-WHWK,Whitehawk Therapeutics Inc. Common Stock,3.16,186468383.0,113691,Health Care
-STRO,Sutro Biopharma Inc. Common Stock,11.22,186267831.0,157634,Health Care
-ALXO,ALX Oncology Holdings Inc. Common Stock,1.42,183569887.0,506705,Health Care
-BBOT,BridgeBio Oncology Therapeutics Inc. Common Stock  ,2.26,181367863.0,238206,Health Care
-PALI,Palisade Bio Inc. Common Stock,1.01,181070598.0,567612,Health Care
-ABEO,Abeona Therapeutics Inc. Common Stock,2.61,178283593.0,435154,Health Care
-IVVD,Invivyd Inc. Common Stock,0.5848,172885680.0,3989063,Health Care
-KRRO,Korro Bio Inc. Common Stock,12.51,171707831.0,151062,Health Care
-TARA,Protara Therapeutics Inc.  Common Stock,2.74,168702762.0,318306,Health Care
-KRMD,KORU Medical Systems Inc. Common Stock (DE),3.61,167414385.0,96743,Health Care
-STIM,Neuronetics Inc. Common Stock,1.73,166907478.0,2505956,Health Care
-ELDN,Eledon Pharmaceuticals Inc. Common Stock,1.935,163429545.0,183431,Health Care
-ZNTL,Zentalis Pharmaceuticals Inc. Common Stock,1.66,163121333.0,674421,Health Care
-RNA,Atrium Therapeutics Inc. Common Stock,7.32,157903431.0,115594,Health Care
-NAGE,Niagen Bioscience Inc. Common Stock,1.975,156413883.0,177412,Health Care
-MGNX,MacroGenics Inc. Common Stock,2.35,150186023.0,397737,Health Care
-HUMA,Humacyte Inc. Common Stock,0.522,145010611.0,1606978,Health Care
-SION,Sionna Therapeutics Inc. Common Stock,3.185,144075284.0,190534,Health Care
-MXCT,MaxCyte Inc. Common Stock,1.38,142485403.0,368362,Health Care
-FHTX,Foghorn Therapeutics Inc. Common Stock,2.35,140912228.0,289357,Health Care
-TLSI,TriSalus Life Sciences Inc. Common Stock,2.28,140673798.0,127778,Health Care
-INGN,Inogen Inc Common Stock,5.35,139111139.0,48646,Health Care
-IMUX,Immunic Inc. Common Stock,8.71,138321960.0,145645,Health Care
-SPRB,Spruce Biosciences Inc. Common Stock,47.69,137061680.0,33604,Health Care
-CMPX,Compass Therapeutics Inc. Common Stock,0.7451,134183505.0,582337,Health Care
-VANI,Vivani Medical Inc. Common Stock (DE),1.37,130496421.0,188961,Health Care
-FATE,Fate Therapeutics Inc. Common Stock,1.06,128862880.0,1011541,Health Care
-OKUR,OnKure Therapeutics Inc. Class A Common Stock,3.18,128799839.0,50781,Health Care
-CPIX,Cumberland Pharmaceuticals Inc. Common Stock,8.32,124762951.0,89778,Health Care
-AKBA,Akebia Therapeutics Inc. Common Stock,0.4469,124087986.0,3045915,Health Care
-NERV,Minerva Neurosciences Inc Common Stock,2.44,121597988.0,51206,Health Care
-LUNG,Pulmonx Corporation Common Stock,2.71,118022302.0,324012,Health Care
-UNCY,Unicycive Therapeutics Inc. Common Stock,3.96,115570656.0,460082,Health Care
-ARMP,Armata Pharmaceuticals Inc. Common Stock,3.075,114367343.0,93671,Health Care
-OTLK,Outlook Therapeutics Inc. Common Stock,0.4683,114006490.0,3119827,Health Care
-UPB,Upstream Bio Inc. Common Stock,2.045,112089295.0,447247,Health Care
-VYGR,Voyager Therapeutics Inc. Common Stock,1.8,112012528.0,439755,Health Care
-XGN,Exagen Inc. Common Stock,4.33,110473442.0,285655,Health Care
-CATX,Perspective Therapeutics Inc. Common Stock,0.9056,109359183.0,995936,Health Care
-CAPR,Capricor Therapeutics Inc. Common Stock,1.88,109307174.0,4640595,Health Care
-APYX,Apyx Medical Corporation Common Stock,2.51,105731298.0,39515,Health Care
-CNTN,Canton Strategic Holdings Inc. Common Stock,1.29,105313981.0,306228,Health Care
-GNLX,Genelux Corporation Common Stock,2.19,105260563.0,148973,Health Care
-EQ,Equillium Inc. Common Stock,1.27,104552369.0,457246,Health Care
-ORGO,Organogenesis Holdings Inc. Class A Common Stock,0.8045,104425484.0,418557,Health Care
-ICCC,ImmuCell Corporation Common Stock,11.4,103641515.0,8070,Health Care
-DERM,Journey Medical Corporation Common Stock,3.62,102194935.0,105225,Health Care
-HSDT,Solana Company Class A Common Stock (DE),1.62,101876250.0,151701,Health Care
-RTSN,Retension Pharmaceuticals Inc. Common Stock,11.25,100063654.0,124389,Health Care
-AGPU,Axe Compute Inc. Common Stock,7.21,98418764.0,122960,Health Care
-LENZ,LENZ Therapeutics Inc. Common Stock,3.09,97089601.0,121901,Health Care
-TNYA,Tenaya Therapeutics Inc. Common Stock,0.4176,95182833.0,2175150,Health Care
-PARK,Park Dental Partners Inc. Common Stock,17.1,94648996.0,8377,Health Care
-NRXP,NRX Pharmaceuticals Inc. Common Stock,2.12,93975322.0,408478,Health Care
-STXS,Stereotaxis Inc. Common Stock,0.9238,93170525.0,220507,Health Care
-BDSX,Biodesix Inc. Common Stock,8.37,92810837.0,68924,Health Care
-ANIX,Anixa Biosciences Inc. Common Stock,2.655,92297894.0,164767,Health Care
-PMVP,PMV Pharmaceuticals Inc. Common Stock,1.16,87620301.0,3532604,Health Care
-SKYA,SkyAI Inc. Common Stock,1.72,87469222.0,202401,Health Care
-NTHI,NeOnc Technologies Holdings Inc. Common Stock,3.03,87417282.0,83126,Health Care
-ATRA,Atara Biotherapeutics Inc. Common Stock,8.52,86805492.0,14805,Health Care
-SKIN,SkinHealth Systems Inc. Class A Common Stock,13.24,86622276.0,24689,Health Care
-BDTX,Black Diamond Therapeutics Inc. Common Stock,1.48,85053017.0,502671,Health Care
-LUCD,Lucid Diagnostics Inc. Common Stock,0.4096,84778107.0,1151756,Health Care
-COYA,Coya Therapeutics Inc. Common Stock,3.61,84682835.0,65763,Health Care
-LAKE,Lakeland Industries Inc. Common Stock,8.46,84019187.0,28920,Health Care
-RANI,Rani Therapeutics Holdings Inc. Class A Common Stock,0.6012,83843906.0,243017,Health Care
-AVXL,Anavex Life Sciences Corp. Common Stock,0.8931,82787550.0,739848,Health Care
-SBCWW,SBC Medical Group Holdings Incorporated Warrants,0.7966,81927875.0,63632,Health Care
-HURA,TuHURA Biosciences Inc. Common Stock,1.23,80882853.0,263852,Health Care
-GOSS,Gossamer Bio Inc. Common Stock,13.18,80614020.0,171485,Health Care
-CUE,Cue Biopharma Inc. Common Stock,9.5,79415469.0,624240,Health Care
-NKTX,Nkarta Inc. Common Stock,1.1,78874844.0,748301,Health Care
-CGTX,Cognition Therapeutics Inc. Common Stock,0.8028,76346940.0,511335,Health Care
-MNOV,Medicinova Inc Common Stock,1.49,76336675.0,40166,Health Care
-CING,Cingulate Inc. Common Stock,5.07,75862816.0,313629,Health Care
-LFMD,LifeMD Inc. Common Stock,1.55,74917447.0,877141,Health Care
-SERA,Sera Prognostics Inc. Class A Common Stock,1.88,74767297.0,25259,Health Care
-ISPR,Ispire Technology Inc. Common Stock,1.27,73362864.0,7964,Health Care
-FBIO,Fortress Biotech Inc. Common Stock,2.14,72208516.0,60550,Health Care
-NMRA,Neumora Therapeutics Inc. Common Stock,0.382,72081379.0,1684201,Health Care
-VTVT,vTv Therapeutics Inc. Class A Common Stock,17.785,71345541.0,15582,Health Care
-NRXS,Neuraxis Inc. Common Stock,4.98,70682181.0,90278,Health Care
-CLNN,Clene Inc. Common Stock,4.84,69696847.0,57879,Health Care
-IMDX,Insight Molecular Diagnostics Inc. Common Stock,2.125,69609547.0,65780,Health Care
-IBIO,iBio Inc. Common Stock,0.9701,68349180.0,491197,Health Care
-CRDF,Cardiff Oncology Inc. Common Stock,0.876,68148638.0,141383,Health Care
-PDSB,PDS Biotechnology Corporation Common Stock,0.5908,67857249.0,885475,Health Care
-ALDX,Aldeyra Therapeutics Inc. Common Stock,1.12,67599326.0,560995,Health Care
-NAKA,Nakamoto Inc. Common Stock,3.55,65129979.0,188392,Health Care
-TENX,Tenax Therapeutics Inc. Common Stock,1.4,63751027.0,531658,Health Care
-FTLF,FitLife Brands Inc. Common Stock,6.69,62826272.0,13557,Health Care
-CSBR,Champions Oncology Inc. Common Stock,4.5,62633561.0,2708,Health Care
-CRBP,Corbus Pharmaceuticals Holdings Inc. Common Stock,3.0,61820280.0,277779,Health Care
-HRTX,Heron Therapeutics Inc. Common Stock,0.3207,61020739.0,1001849,Health Care
-OM,Outset Medical Inc. Common Stock,3.22,60769762.0,58964,Health Care
-HYPR,Hyperfine Inc. Class A Common Stock,0.5718,60724687.0,265443,Health Care
-PLYX,Polaryx Therapeutics Inc. Common Stock,1.21,60313652.0,11931,Health Care
-NTRB,Nutriband Inc. Common Stock,4.86,59076619.0,4597,Health Care
-XBIT,XBiotech Inc. Common Stock,1.93,58841321.0,27574,Health Care
-VRCA,Verrica Pharmaceuticals Inc. Common Stock,3.41,58579660.0,64886,Health Care
-BOLD,Boundless Bio Inc. Common Stock,2.45,57847945.0,19071,Health Care
-LFVN,Lifevantage Corporation Common Stock (Delaware),4.49,56943172.0,70777,Health Care
-XLO,Xilio Therapeutics Inc. Common Stock,8.0,56511856.0,6794,Health Care
-CHRS,Coherus Oncology Inc. Common Stock,0.3634,56159210.0,1217566,Health Care
-COCH,Envoy Medical Inc. Class A Common Stock,7.19,55682869.0,46156,Health Care
-ANVS,Annovis Bio Inc. Common Stock,0.8925,55355099.0,1784462,Health Care
-TNXP,Tonix Pharmaceuticals Holding Corp. Common Stock,2.84,55185505.0,630640,Health Care
-BMEA,Biomea Fusion Inc. Common Stock,0.7371,53571013.0,479301,Health Care
-AZR,Azora Therapeutics Inc. Common Stock,3.745,53502235.0,4485,Health Care
-NMAD,Nomad Power Solutions Inc. Common Stock,2.88,53048540.0,411895,Health Care
+LLY,Eli Lilly and Company Common Stock,1394.23,1311614944571.0,4965142,Health Care
+JNJ,Johnson & Johnson Common Stock,270.91,652164424162.0,13930158,Health Care
+ABBV,AbbVie Inc. Common Stock,290.97,514323316557.0,11579857,Health Care
+MRK,Merck & Company Inc. Common Stock (new),142.065,350225128666.0,28709350,Health Care
+UNH,UnitedHealth Group Incorporated Common Stock (DE),355.05,318132828036.0,7224754,Health Care
+PM,Philip Morris International Inc Common Stock,182.84,284984595206.0,7523748,Health Care
+AMGN,Amgen Inc. Common Stock,466.52,252346028315.0,5331263,Health Care
+GILD,Gilead Sciences Inc. Common Stock,175.06,217133677767.0,12814444,Health Care
+ABT,Abbott Laboratories Common Stock,106.19,183914878610.0,9172412,Health Care
+PFE,Pfizer Inc. Common Stock,28.56,162787822614.0,39421450,Health Care
+ISRG,Intuitive Surgical Inc. Common Stock,428.83,148651225590.0,3432982,Health Care
+VRTX,Vertex Pharmaceuticals Incorporated Common Stock,517.73,131264059960.0,2696272,Health Care
+MO,Altria Group Inc.,76.38,127053311568.0,7129931,Health Care
+BMY,Bristol-Myers Squibb Company Common Stock,62.14,127019493538.0,21965582,Health Care
+SYK,Stryker Corporation Common Stock,326.71,124375557917.0,3562948,Health Care
+MCK,McKesson Corporation Common Stock,1075.98,124229061331.0,1016793,Health Care
+MDT,Medtronic plc. Ordinary Shares,94.71,121147149562.0,15515284,Health Care
+HCA,HCA Healthcare Inc. Common Stock,490.76,102516083300.0,2362080,Health Care
+REGN,Regeneron Pharmaceuticals Inc. Common Stock,969.6,100303044086.0,1006215,Health Care
+MRNA,Moderna Inc. Common Stock,243.8,98646593705.0,37225422,Health Care
+MMM,3M Company Common Stock,189.99,98173451764.0,5538228,Health Care
+ELV,Elevance Health Inc. Common Stock,390.3,84326614257.0,1854358,Health Care
+CI,The Cigna Group Common Stock,271.33,71496149876.0,2618446,Health Care
+COR,Cencora Inc. Common Stock,348.89,66421600398.0,1541822,Health Care
+CAH,Cardinal Health Inc. Common Stock,280.94,64935531856.0,2378406,Health Care
+BSX,Boston Scientific Corporation Common Stock,44.77,64892916149.0,20949500,Health Care
+EW,Edwards Lifesciences Corporation Common Stock,104.93,60334750000.0,5318941,Health Care
+BDX,Becton Dickinson and Company Common Stock,216.62,58726298284.0,2058576,Health Care
+IDXX,IDEXX Laboratories Inc. Common Stock,709.235,55877976657.0,1229932,Health Care
+MDLN,Medline Inc. Class A Common Stock,40.24,52928534504.0,21967311,Health Care
+HUM,Humana Inc. Common Stock,412.92,49593033990.0,1629807,Health Care
+NTRA,Natera Inc. Common Stock,319.99,46399996675.0,3086019,Health Care
+BTSGU,BrightSpring Health Services Inc. Tangible Equity Unit,214.6,42702097735.0,83196,Health Care
+IQV,IQVIA Holdings Inc. Common Stock,254.655,41967144000.0,1884683,Health Care
+RPRX,Royalty Pharma plc Class A Ordinary Shares ,69.5,39865568559.0,7522588,Health Care
+RVMD,Revolution Medicines Inc. Common Stock,179.38,38798516900.0,3369977,Health Care
+BIIB,Biogen Inc. Common Stock,260.89,38564817978.0,1841903,Health Care
+GEHC,GE HealthCare Technologies Inc. Common Stock ,83.2,37617867539.0,3321204,Health Care
+INSM,Insmed Incorporated Common Stock,170.55,37415311700.0,9882400,Health Care
+RMD,ResMed Inc. Common Stock,239.245,33651500951.0,2129393,Health Care
+ZTS,Zoetis Inc. Class A Common Stock,81.37,33061944881.0,5434400,Health Care
+CNC,Centene Corporation Common Stock,66.535,32939349380.0,6886104,Health Care
+ILMN,Illumina Inc. Common Stock,212.99,32204088000.0,1824289,Health Care
+DXCM,DexCom Inc. Common Stock,82.51,30772180574.0,4471523,Health Care
+LH,Labcorp Holdings Inc. Common Stock,370.34,30071608000.0,1115164,Health Care
+DGX,Quest Diagnostics Incorporated Common Stock,262.87,28920713720.0,1296185,Health Care
+WST,West Pharmaceutical Services Inc. Common Stock,370.75,25826829097.0,1669752,Health Care
+STE,STERIS plc (Ireland) Ordinary Shares,257.77,25031276545.0,1282289,Health Care
+INCY,Incyte Corp. Common Stock,120.67,24596466810.0,2561223,Health Care
+UTHR,United Therapeutics Corporation Common Stock,554.35,23609060258.0,850875,Health Care
+VTRS,Viatris Inc. Common Stock,20.24,23204243715.0,17622807,Health Care
+THC,Tenet Healthcare Corporation Common Stock,281.45,22400042600.0,898781,Health Care
+GH,Guardant Health Inc. Common Stock,164.89,22307304418.0,1479942,Health Care
+ALNY,Alnylam Pharmaceuticals Inc. Common Stock,162.63,21782267985.0,2167447,Health Care
+ZBH,Zimmer Biomet Holdings Inc. Common Stock,108.7,20571897626.0,2422531,Health Care
+BBIO,BridgeBio Pharma Inc. Common Stock,89.11,17358697684.0,3385853,Health Care
+KYMR,Kymera Therapeutics Inc. Common Stock,173.0,17076692119.0,3150471,Health Care
+NBIX,Neurocrine Biosciences Inc. Common Stock,166.82,16885294025.0,9854823,Health Care
+MEDP,Medpace Holdings Inc. Common Stock,601.23,16817416774.0,357425,Health Care
+CRL,Charles River Laboratories International Inc. Common Stock,346.82,16618735905.0,840732,Health Care
+EXEL,Exelixis Inc. Common Stock,67.38,16441454105.0,2153189,Health Care
+SMMT,Summit Therapeutics Inc. Common Stock ,20.41,16323181566.0,63258861,Health Care
+ULS,UL Solutions Inc. Class A Common Stock,77.61,15669687717.0,659160,Health Care
+GKOS,Glaukos Corporation Common Stock,262.09,15514907658.0,942380,Health Care
+SOLV,Solventum Corporation Common Stock,86.07,14609464563.0,1319805,Health Care
+BAX,Baxter International Inc. Common Stock,26.635,13779568987.0,6607500,Health Care
+EHC,Encompass Health Corporation Common Stock,136.595,13403194918.0,999487,Health Care
+BTSG,BrightSpring Health Services Inc. Common Stock,66.22,13176761007.0,1853274,Health Care
+ELAN,Elanco Animal Health Incorporated Common Stock,26.31,13150450133.0,7726076,Health Care
+PEN,Penumbra Inc. Common Stock,322.68,12718233752.0,369707,Health Care
+BMRN,BioMarin Pharmaceutical Inc. Common Stock,65.05,12599842447.0,4825167,Health Care
+COO,The Cooper Companies Inc. Common Stock,60.82,11565244981.0,16943562,Health Care
+TECH,Bio-Techne Corp Common Stock,72.88,11448772184.0,3082201,Health Care
+ALGN,Align Technology Inc. Common Stock,161.7,11397756470.0,1161683,Health Care
+RGEN,Repligen Corporation Common Stock,173.23,11073509134.0,1677874,Health Care
+MOH,Molina Healthcare Inc Common Stock,208.64,10891008000.0,886422,Health Care
+HALO,Halozyme Therapeutics Inc. Common Stock,94.79,10807007900.0,1488520,Health Care
+UHS,Universal Health Services Inc. Common Stock,186.31,10741165918.0,789279,Health Care
+ENSG,The Ensign Group Inc. Common Stock,183.9,10728848477.0,614110,Health Care
+TGTX,TG Therapeutics Inc. Common Stock,68.89,10412573802.0,2056407,Health Care
+DVA,DaVita Inc. Common Stock,165.3,10397370000.0,841884,Health Care
+KRYS,Krystal Biotech Inc. Common Stock,349.03,10342970732.0,258304,Health Care
+PRAX,Praxis Precision Medicines Inc. Common Stock,369.48,10327539802.0,718661,Health Care
+PCVX,Vaxcyte Inc. Common Stock,65.04,10295830764.0,1996155,Health Care
+SYRE,Spyre Therapeutics Inc. Common Stock,106.2,10085727341.0,1253172,Health Care
+MDGL,Madrigal Pharmaceuticals Inc. Common Stock,433.86,10078377335.0,469940,Health Care
+GMED,Globus Medical Inc. Class A Common Stock,73.29,9708850380.0,1809977,Health Care
+PODD,Insulet Corporation Common Stock,137.79,9558636015.0,1757038,Health Care
+HSIC,Henry Schein Inc. Common Stock,85.88,9493049987.0,2194960,Health Care
+PTGX,Protagonist Therapeutics Inc. Common Stock,140.66,9180894235.0,875774,Health Care
+CYTK,Cytokinetics Incorporated Common Stock,61.56,8575514288.0,2688832,Health Care
+OSCR,Oscar Health Inc. Class A Common Stock,27.19,8447552340.0,3672644,Health Care
+RYTM,Rhythm Pharmaceuticals Inc. Common Stock,117.8,8167180727.0,947957,Health Care
+CGON,CG Oncology Inc. Common stock,90.06,8044061575.0,2666208,Health Care
+KNSA,Kiniksa Pharmaceuticals International plc Class A Ordinary Shares,102.2,8030028251.0,593516,Health Care
+TWST,Twist Bioscience Corporation Common Stock,116.55,7946226553.0,1466542,Health Care
+AXSM,Axsome Therapeutics Inc. Common Stock,149.42,7859489759.0,954495,Health Care
+IMVT,Immunovant Inc. Common Stock,37.66,7793652566.0,1216715,Health Care
+KOD,Kodiak Sciences Inc Common Stock,118.26,7733678098.0,883398,Health Care
+AMRX,Amneal Pharmaceuticals Inc. Class A Common Stock,21.74,7574492663.0,1942240,Health Care
+CORT,Corcept Therapeutics Incorporated Common Stock,67.18,7352388063.0,1072350,Health Care
+ORKA,Oruka Therapeutics Inc. Common Stock,107.0,7256992413.0,1095272,Health Care
+PACS,PACS Group Inc. Common Stock,45.56,7231444163.0,714523,Health Care
+ARWR,Arrowhead Pharmaceuticals Inc. Common Stock,51.01,7211181884.0,2596109,Health Care
+CHE,Chemed Corp,546.21,7108876722.0,214392,Health Care
+MIRM,Mirum Pharmaceuticals Inc. Common Stock,108.08,7055683316.0,1203870,Health Care
+MSA,MSA Safety Incorporated Common Stock,179.7,6922326848.0,323346,Health Care
+LNTH,Lantheus Holdings Inc. Common Stock,102.06,6674868211.0,913004,Health Care
+COGT,Cogent Biosciences Inc. Common Stock,38.1,6629188621.0,4491529,Health Care
+TFX,Teleflex Incorporated Common Stock,166.4,6599633830.0,837259,Health Care
+SRRK,Scholar Rock Holding Corporation Common Stock,53.53,6530899707.0,1796978,Health Care
+LGND,Ligand Pharmaceuticals Incorporated Common Stock,308.17,6164320196.0,206655,Health Care
+ERAS,Erasca Inc. Common Stock,17.26,6057507740.0,5852664,Health Care
+IBRX,ImmunityBio Inc. Common Stock,5.62,5978702530.0,12702829,Health Care
+RDNT,RadNet Inc. Common Stock,72.89,5741901878.0,1303363,Health Care
+BLTE,Belite Bio Inc American Depositary Shares,141.46,5696897490.0,156759,Health Care
+DNTH,Dianthus Therapeutics Inc. Common Stock,99.88,5624513675.0,966509,Health Care
+MANE,Veradermics Incorporated Common Stock,131.365,5543008179.0,426924,Health Care
+HAE,Haemonetics Corporation Common Stock,120.66,5494556077.0,522162,Health Care
+CON,Concentra Group Holdings Parent Inc. Common Stock,43.05,5412148535.0,1287326,Health Care
+TVTX,Travere Therapeutics Inc. Common Stock,56.01,5376520602.0,1911076,Health Care
+MMED,MiniMed Group Inc. Common Stock,18.92,5323140695.0,5641270,Health Care
+LFST,LifeStance Health Group Inc. Common Stock,13.99,5318868229.0,32502725,Health Care
+EWTX,Edgewise Therapeutics Inc. Common Stock,48.01,5256267452.0,1622403,Health Care
+CAI,Caris Life Sciences Inc. Common Stock,18.18,5213742283.0,4099311,Health Care
+PTCT,PTC Therapeutics Inc. Common Stock,61.46,5134631695.0,1529919,Health Care
+MMSI,Merit Medical Systems Inc. Common Stock,85.4,5116744758.0,440167,Health Care
+LQDA,Liquidia Corporation Common Stock,56.76,5114441648.0,1125978,Health Care
+BLLN,BillionToOne Inc. Class A Common Stock,105.66,5047890440.0,665220,Health Care
+ADPT,Adaptive Biotechnologies Corporation Common Stock,30.89,5000371078.0,3649474,Health Care
+GRAL,GRAIL Inc. Common Stock ,110.675,4976188275.0,400035,Health Care
+IONS,Ionis Pharmaceuticals Inc. Common Stock,28.93,4818149743.0,3538284,Health Care
+OPCH,Option Care Health Inc. Common Stock,31.63,4738164638.0,3932735,Health Care
+DFTX,Definium Therapeutics Inc. Common Shares,33.64,4605313813.0,2416228,Health Care
+SHC,Sotera Health Company Common Stock,16.11,4601512929.0,3761322,Health Care
+TNGX,Tango Therapeutics Inc.,26.17,4434641537.0,3323493,Health Care
+PBLS,Parabilis Medicines Inc. Common Stock,35.725,4418347071.0,603398,Health Care
+ICUI,ICU Medical Inc. Common Stock,174.1,4354258236.0,254311,Health Care
+VRDN,Viridian Therapeutics Inc. Common Stock,37.52,4260713006.0,4473680,Health Care
+HTFL,Heartflow Inc. Common Stock,47.77,4198388789.0,1765906,Health Care
+RLAY,Relay Therapeutics Inc. Common Stock,18.99,4196020335.0,3121593,Health Care
+VKTX,Viking Therapeutics Inc. Common Stock,32.59,4155948140.0,3323384,Health Care
+CDNA,CareDx Inc. Common Stock,78.83,4141947820.0,1334998,Health Care
+IRON,Disc Medicine Inc. Common Stock,89.37,4069985050.0,828350,Health Care
+AMLX,Amylyx Pharmaceuticals Inc. Common Stock,30.88,3970022476.0,1704346,Health Care
+NVST,Envista Holdings Corporation Common Stock,24.6,3944485475.0,2702324,Health Care
+TARS,Tarsus Pharmaceuticals Inc. Common Stock,78.8,3885277498.0,632936,Health Care
+ARQT,Arcutis Biotherapeutics Inc. Common Stock,30.39,3842968453.0,1307228,Health Care
+ELVN,Enliven Therapeutics Inc. Common Stock,52.07,3832098523.0,735271,Health Care
+OGN,Organon & Co. Common Stock ,13.92,3655692449.0,4443209,Health Care
+AXGN,Axogen Inc. Common Stock,61.11,3650143994.0,1084718,Health Care
+HIMS,Hims & Hers Health Inc. Class A Common Stock,15.4,3609951299.0,11516185,Health Care
+CELC,Celcuity Inc. Common Stock,72.43,3558218923.0,664596,Health Care
+PLSE,Pulse Biosciences Inc Common Stock (DE),47.88,3521522481.0,367443,Health Care
+SGRY,Surgery Partners Inc. Common Stock,26.4,3455264287.0,1996664,Health Care
+LEGN,Legend Biotech Corporation American Depositary Shares,17.7,3442444910.0,10204736,Health Care
+DYN,Dyne Therapeutics Inc. Common Stock,18.34,3436676901.0,2538723,Health Care
+DNLI,Denali Therapeutics Inc. Common Stock,21.37,3425408968.0,1854975,Health Care
+TMDX,TransMedics Group Inc. Common Stock,95.97,3333410752.0,783155,Health Care
+IRTC,iRhythm Holdings Inc. Common Stock,99.03,3329204998.0,951089,Health Care
+IOVA,Iovance Biotherapeutics Inc. Common Stock,7.19,3326490536.0,9897316,Health Care
+PRVA,Privia Health Group Inc. Common Stock,25.9,3309198607.0,1499867,Health Care
+XERS,Xeris Biopharma Holdings Inc. Common Stock,17.96,3281292682.0,3025433,Health Care
+ACHC,Acadia Healthcare Company Inc. Common Stock,35.25,3277075646.0,2907699,Health Care
+ACAD,ACADIA Pharmaceuticals Inc. Common Stock,18.06,3121291234.0,1776587,Health Care
+VCEL,Vericel Corporation Common Stock,61.05,3115367459.0,770098,Health Care
+ADMA,ADMA Biologics Inc Common Stock,13.67,3032749498.0,3373234,Health Care
+XNCR,Xencor Inc. Common Stock,39.98,3000086766.0,1406189,Health Care
+MBX,MBX Biosciences Inc. Common Stock,60.14,2986327777.0,560126,Health Care
+NHC,National HealthCare Corporation Common Stock,190.015,2976452725.0,102141,Health Care
+SLS,SELLAS Life Sciences Group Inc. Common Stock,14.56,2968189239.0,8346195,Health Care
+IDYA,IDEAYA Biosciences Inc. Common Stock,29.48,2850556071.0,1228895,Health Care
+WRBY,Warby Parker Inc. Class A Common Stock,22.69,2820697729.0,3764871,Health Care
+ATRC,AtriCure Inc. Common Stock,53.79,2739109603.0,982593,Health Care
+PGNY,Progyny Inc. Common Stock,36.7,2702857158.0,1354702,Health Care
+BEAM,Beam Therapeutics Inc. Common Stock,25.59,2648453530.0,3354449,Health Care
+AVAH,Aveanna Healthcare Holdings Inc. Common Stock,12.04,2629651572.0,2544328,Health Care
+RCUS,Arcus Biosciences Inc. Common Stock,18.26,2629268612.0,2650958,Health Care
+VERA,Vera Therapeutics Inc. Class A Common Stock,34.92,2524673048.0,1880052,Health Care
+CLDX,Celldex Therapeutics Inc.,31.365,2463565525.0,1095583,Health Care
+PBH,Prestige Consumer Healthcare Inc. Common Stock,51.49,2440476988.0,570683,Health Care
+STOK,Stoke Therapeutics Inc. Common Stock,37.11,2427226605.0,1823962,Health Care
+PVLA,Palvella Therapeutics Inc. Common Stock,165.95,2425932939.0,261308,Health Care
+UFPT,UFP Technologies Inc. Common Stock,311.26,2411326862.0,71957,Health Care
+MD,Pediatrix Medical Group Inc. Common Stock,29.87,2333585267.0,828092,Health Care
+BHVN,Biohaven Ltd. Common Shares ,15.4,2326305227.0,1597355,Health Care
+REPL,Replimune Group Inc. Common Stock,24.32,2305545825.0,4184479,Health Care
+ARDT,Ardent Health Inc. Common Stock,16.295,2296558524.0,1081510,Health Care
+ADUS,Addus HomeCare Corporation Common Stock,122.22,2277363882.0,143133,Health Care
+IMNM,Immunome Inc. Common Stock,19.27,2275265612.0,1308603,Health Care
+BKD,Brookdale Senior Living Inc. Common Stock,9.44,2259143550.0,4948810,Health Care
+PRGO,Perrigo Company plc Ordinary Shares,16.06,2229158064.0,1909316,Health Care
+NEOG,Neogen Corporation Common Stock,10.19,2224538486.0,2863064,Health Care
+VCYT,Veracyte Inc. Common Stock,27.39,2210249197.0,2766270,Health Care
+SEPN,Septerna Inc. Common Stock,45.82,2178705398.0,440422,Health Care
+TRVI,Trevi Therapeutics Inc. Common Stock,15.22,2169754068.0,2336946,Health Care
+BRVE,Braveheart Bio Inc. Common Stock,24.09,2164976780.0,374681,Health Care
+TRAX,First Tracks Biotherapeutics Inc. Ordinary Shares ,51.23,2152577068.0,930460,Health Care
+NEO,NeoGenomics Inc. Common Stock,16.34,2114223858.0,2350913,Health Care
+HRMY,Harmony Biosciences Holdings Inc. Common Stock,35.3,2072928925.0,661970,Health Care
+ZYME,Zymeworks Inc. Common Stock,30.0,2070920730.0,1253856,Health Care
+CLOV,Clover Health Investments Corp. Class A Common Stock,3.835,2053338607.0,4094330,Health Care
+KRSA,Korsana Biosciences Inc. Common Stock,44.66,2033877048.0,810518,Health Care
+COAG,Hemab Therapeutics Holdings Inc. Common Stock,42.95,2007079614.0,668293,Health Care
+MAZE,Maze Therapeutics Inc. Common Stock,36.41,1991020591.0,630339,Health Care
+FTRE,Fortrea Holdings Inc. Common Stock,20.35,1963775000.0,1699448,Health Care
+SDGR,Schrodinger Inc. Common Stock,26.03,1954274978.0,2725667,Health Care
+BCRX,BioCryst Pharmaceuticals Inc. Common Stock,7.54,1940036488.0,4058977,Health Care
+AGIO,Agios Pharmaceuticals Inc. Common Stock,32.08,1918693604.0,1129288,Health Care
+RXRX,Recursion Pharmaceuticals Inc. Class A Common Stock,3.04,1893188147.0,36108406,Health Care
+ETON,Eton Pharmaceuticals Inc. Common Stock,65.13,1878493463.0,858813,Health Care
+RARE,Ultragenyx Pharmaceutical Inc. Common Stock,18.28,1863171963.0,3714263,Health Care
+MRVI,Maravai LifeSciences Holdings Inc. Class A Common Stock,7.15,1858560611.0,2341346,Health Care
+XRAY,DENTSPLY SIRONA Inc. Common Stock,9.23,1828958448.0,4554991,Health Care
+RVMDW,Revolution Medicines Inc. Warrant,8.35,1806040897.0,25962,Health Care
+LYCA,Lycia Therapeutics Inc. Common Stock,34.625,1803774105.0,540239,Health Care
+ZBIO,Zenas BioPharma Inc. Common Stock,26.35,1786998846.0,763709,Health Care
+TRLV,Trulieve Cannabis Corp. Subordinate Voting Shares,9.195,1772924316.0,4024752,Health Care
+VIR,Vir Biotechnology Inc. Common Stock,10.07,1724696684.0,2967382,Health Care
+SNDA,Sonida Senior Living Inc. Common Stock,34.91,1715058131.0,657442,Health Care
+HCSG,Healthcare Services Group Inc. Common Stock,25.21,1699960896.0,529521,Health Care
+PGEN,Precigen Inc. Common Stock,4.725,1694148656.0,4795645,Health Care
+LMAT,LeMaitre Vascular Inc. Common Stock,73.93,1691582793.0,402150,Health Care
+KLRA,Kailera Therapeutics Inc. Common Stock,13.0,1688056253.0,890650,Health Care
+KMTS,Kestra Medical Technologies Ltd. Common Stock,27.97,1665943406.0,443195,Health Care
+ADRX,ADARx Pharmaceuticals Inc. Common Stock,14.98,1665677821.0,529923,Health Care
+PSNL,Personalis Inc. Common Stock,15.27,1660469435.0,3744242,Health Care
+TRUP,Trupanion Inc. Common Stock,37.61,1627231703.0,586475,Health Care
+ABSI,Absci Corporation Common Stock,9.38,1620355698.0,5080765,Health Care
+TYRA,Tyra Biosciences Inc. Common Stock,23.43,1618608762.0,671135,Health Care
+WGS,GeneDx Holdings Corp. Class A Common Stock,53.94,1616716272.0,1095373,Health Care
+ENOV,Enovis Corporation Common Stock,27.94,1611992880.0,1840436,Health Care
+BFLY,Butterfly Network Inc. Class A Common Stock,6.01,1607446217.0,5124822,Health Care
+NRIX,Nurix Therapeutics Inc. Common stock,14.7,1605972266.0,4805620,Health Care
+GENB,Generate Biomedicines Inc. Common Stock,12.34,1593052858.0,649902,Health Care
+SRPT,Sarepta Therapeutics Inc. Common Stock (DE),14.79,1586018192.0,2202527,Health Care
+RAPP,Rapport Therapeutics Inc. Common Stock,26.67,1580987732.0,964584,Health Care
+NUVB,Nuvation Bio Inc. Class A Common Stock,4.47,1577988842.0,5210807,Health Care
+ANIP,ANI Pharmaceuticals Inc.,69.42,1577148190.0,612555,Health Care
+INSP,Inspire Medical Systems Inc. Common Stock,54.17,1569094666.0,888030,Health Care
+ANAB,AnaptysBio Inc. Common Stock,52.21,1552195312.0,306734,Health Care
+USPH,U.S. Physical Therapy Inc. Common Stock,99.025,1478290851.0,173723,Health Care
+NTLA,Intellia Therapeutics Inc. Common Stock,10.5,1473764376.0,4239549,Health Care
+AGL,agilon health inc. Common Stock,87.58,1470973887.0,242896,Health Care
+PRCT,PROCEPT BioRobotics Corporation Common Stock,25.37,1459691390.0,1162827,Health Care
+TDOC,Teladoc Health Inc. Common Stock,7.99,1456526463.0,5174897,Health Care
+AVLN,Avalyn Pharma Inc. Common Stock,32.0,1424687808.0,437364,Health Care
+CNMD,CONMED Corporation Common Stock,47.605,1418787191.0,372221,Health Care
+LMRI,Lumexa Imaging Holdings Inc. Common Stock,14.66,1409162989.0,268910,Health Care
+ALHC,Alignment Healthcare Inc. Common Stock,6.73,1408376292.0,6763331,Health Care
+MLYS,Mineralys Therapeutics Inc. Common Stock,15.85,1403629987.0,1303738,Health Care
+OPK,OPKO Health Inc. Common Stock,1.88,1395912177.0,5097947,Health Care
+CDRE,Cadre Holdings Inc. Common Stock,32.14,1379476215.0,1684609,Health Care
+GPCR,Structure Therapeutics Inc. American Depositary Shares,19.21,1375250720.0,1813677,Health Care
+PAHC,Phibro Animal Health Corporation Class A Common Stock,33.7,1368274021.0,156353,Health Care
+TSHA,Taysha Gene Therapies Inc. Common Stock,4.19,1366130771.0,2179212,Health Care
+NVAX,Novavax Inc. Common Stock,8.26,1362974414.0,4966342,Health Care
+OCUL,Ocular Therapeutix Inc. Common Stock,6.15,1353140466.0,2731887,Health Care
+CTY,City Therapeutics Inc. Common Stock,25.13,1347839257.0,272257,Health Care
+LBRX,LB Pharmaceuticals Inc Common Stock,40.88,1323001075.0,534507,Health Care
+MNKD,MannKind Corporation Common Stock,4.11,1321940885.0,3437524,Health Care
+INVA,Innoviva Inc. Common Stock,18.56,1319272213.0,1018208,Health Care
+VOR,Vor Biopharma Inc. Common Stock,21.34,1311008901.0,1989146,Health Care
+AMPH,Amphastar Pharmaceuticals Inc. Common Stock,30.36,1294919395.0,556350,Health Care
+INNV,InnovAge Holding Corp. Common Stock,9.43,1286784852.0,277663,Health Care
+EYE,National Vision Holdings Inc. Common Stock,16.29,1271713369.0,2561607,Health Care
+HROW,Harrow Inc. Common Stock,33.42,1254358207.0,596775,Health Care
+INBX,Inhibrx Biosciences Inc. Common Stock,84.81,1252565336.0,431884,Health Care
+TNDM,Tandem Diabetes Care Inc. Common Stock,17.77,1240236643.0,2709405,Health Care
+PNTG,The Pennant Group Inc. Common Stock ,35.11,1233497300.0,339813,Health Care
+STAA,STAAR Surgical Company Common Stock,24.47,1228438511.0,404853,Health Care
+ANRO,Alto Neuroscience Inc. Common Stock,30.27,1214148467.0,1080660,Health Care
+JBIO,Jade Biosciences Inc. Common Stock,17.39,1203204501.0,816507,Health Care
+KARD,Kardigan Inc. Common Stock,12.74,1192430851.0,745694,Health Care
+MLTX,MoonLake Immunotherapeutics Class A Ordinary Shares,13.69,1165110518.0,2740755,Health Care
+CBLL,CeriBell Inc. Common Stock,29.71,1153788147.0,871193,Health Care
+NKTR,Nektar Therapeutics  Common Stock,33.41,1143112559.0,523038,Health Care
+ATEC,Alphatec Holdings Inc. Common Stock,7.3,1132520715.0,2074522,Health Care
+SIBN,SI-BONE Inc. Common Stock,24.95,1125571521.0,453614,Health Care
+IART,Integra LifeSciences Holdings Corporation Common Stock,14.22,1106329879.0,1004410,Health Care
+SPTX,Seaport Therapeutics Inc. Common Stock,20.63,1104335247.0,371165,Health Care
+FRNM,Freenome Inc. Common stock,9.89,1102744455.0,963660,Health Care
+OMER,Omeros Corporation Common Stock,14.76,1099082308.0,977228,Health Care
+IRMD,iRadimed Corporation Common Stock,84.11,1075611549.0,109100,Health Care
+CSTL,Castle Biosciences Inc. Common Stock,34.83,1073401076.0,1237873,Health Care
+SGP,SpyGlass Pharma Inc. Common Stock,32.01,1071101015.0,113042,Health Care
+AHCO,AdaptHealth Corp. Common Stock,7.77,1060801954.0,2289972,Health Care
+VSTM,Verastem Inc. Common Stock,8.38,1056004058.0,4096612,Health Care
+SVRA,Savara Inc. Common Stock,4.55,1003836975.0,6472361,Health Care
+CRVS,Corvus Pharmaceuticals Inc. Common Stock,11.84,998741012.0,1767956,Health Care
+OBX,Obsidian Therapeutics Inc. Common Stock,16.15,997650843.0,688046,Health Care
+AKTS,Aktis Oncology Inc. Common stock,17.79,992643663.0,342612,Health Care
+CYRX,CryoPort Inc. Common Stock,19.51,989165370.0,428612,Health Care
+AORT,Artivion Inc. Common Stock,19.39,946033679.0,526223,Health Care
+ODTX,Odyssey Therapeutics Inc. Common Stock,19.67,945495141.0,191286,Health Care
+ORIC,Oric Pharmaceuticals Inc. Common Stock,9.04,939541637.0,1370445,Health Care
+SNDX,Syndax Pharmaceuticals Inc. Common Stock,10.0,899893470.0,4704684,Health Care
+IRWD,Ironwood Pharmaceuticals Inc. Class A Common Stock,5.38,890663089.0,4193027,Health Care
+LTGO,Latigo Biotherapeutics Inc. Common Stock,13.39,887748256.0,243508,Health Care
+KIDS,OrthoPediatrics Corp. Common Stock,33.84,883578508.0,292778,Health Care
+MGTX,MeiraGTx Holdings plc Ordinary Shares,9.0,879574860.0,908711,Health Care
+BBNX,Beta Bionics Inc. Common Stock,16.16,878571803.0,887628,Health Care
+BVS,Bioventus Inc. Class A Common Stock,10.39,875471333.0,1451404,Health Care
+RIGL,Rigel Pharmaceuticals Inc. Common Stock,46.4,873710701.0,253354,Health Care
+IAM,Iambic Therapeutics Inc. Common Stock,17.39,850960138.0,424025,Health Care
+AURA,Aura Biosciences Inc. Common Stock,7.97,829472187.0,597857,Health Care
+ARDX,Ardelyx Inc. Common Stock,3.21,806905895.0,5199585,Health Care
+LXRX,Lexicon Pharmaceuticals Inc. Common Stock,1.8,801422228.0,2699468,Health Care
+PRME,Prime Medicine Inc. Common Stock,4.36,793177326.0,6360018,Health Care
+OABI,OmniAb Inc. Common Stock,5.41,789104320.0,1385690,Health Care
+GLUE,Monte Rosa Therapeutics Inc. Common Stock,9.23,788704598.0,2057839,Health Care
+LFMDP,LifeMD Inc. 8.875% Series A Cumulative Perpetual Preferred Stock,16.08,777208099.0,21182,Health Care
+KURA,Kura Oncology Inc. Common Stock,8.44,775456177.0,1529362,Health Care
+COLL,Collegium Pharmaceutical Inc. Common Stock,24.51,761658642.0,564267,Health Care
+SLDB,Solid Biosciences Inc. Common Stock,6.82,761183821.0,3152290,Health Care
+OMDA,Omada Health Inc. Common Stock,12.22,758101000.0,2615002,Health Care
+NVCT,Nuvectis Pharma Inc. Common Stock,21.92,753804863.0,146144,Health Care
+ATTO,Attovia Therapeutics Inc. Common Stock,16.48,753342593.0,159823,Health Care
+SGMT,Sagimet Biosciences Inc. Series A Common Stock,10.4,742225921.0,867610,Health Care
+CBIO,Crescent Biopharma Inc. Common Stock,18.97,737846535.0,4520127,Health Care
+OLMA,Olema Oncology Inc. Common Stock,8.41,736768672.0,1079541,Health Care
+DCTH,Delcath Systems Inc. Common Stock,20.27,705154138.0,748946,Health Care
+CGEM,Cullinan Therapeutics Inc. Common Stock,10.75,697899933.0,1033848,Health Care
+FLGT,Fulgent Genetics Inc. Common Stock,24.93,696519270.0,388265,Health Care
+JANX,Janux Therapeutics Inc. Common Stock,11.37,695655451.0,895178,Health Care
+FDMT,4D Molecular Therapeutics Inc. Common Stock,12.31,694030439.0,2376114,Health Care
+ANNX,Annexon Inc. Common Stock,3.63,692473262.0,3963114,Health Care
+AVBP,ArriVent BioPharma Inc. Common Stock,13.22,683779038.0,1914628,Health Care
+SRZN,Surrozen Inc. Common Stock,32.17,674161018.0,307393,Health Care
+QUIT,Achieve Life Sciences Inc. Common Shares,6.12,673410877.0,1106607,Health Care
+BCAX,Bicara Therapeutics Inc. Common Stock,10.07,668519074.0,974426,Health Care
+IMMX,Immix Biopharma Inc. Common Stock,7.88,660442153.0,1348748,Health Care
+APMD,Apnimed Inc. Common Stock,15.86,660264155.0,622697,Health Care
+BBTX,Bambusa Therapeutics Inc. Common stock,16.31,658709931.0,204643,Health Care
+GERN,Geron Corporation Common Stock,1.02,657123636.0,15522211,Health Care
+DSGN,Design Therapeutics Inc. Common Stock,10.23,655091144.0,706843,Health Care
+SANA,Sana Biotechnology Inc. Common Stock,2.16,647211494.0,4201946,Health Care
+ETRA,Electra Therapeutics Inc. Common stock,10.09,634325931.0,463116,Health Care
+SGHT,Sight Sciences Inc. Common Stock,11.34,630265599.0,360560,Health Care
+TCMD,Tactile Systems Technology Inc. Common Stock,27.9,624998307.0,249878,Health Care
+ACRS,Aclaris Therapeutics Inc. Common Stock,3.94,624931867.0,2148651,Health Care
+SBC,SBC Medical Group Holdings Incorporated Common Stock,5.97,613996250.0,415302,Health Care
+CLYM,Climb Bio Inc. Common Stock,10.38,609702288.0,599318,Health Care
+AVR,Anteris Technologies Global Corp. Common Stock,6.23,607384063.0,1498436,Health Care
+DMAC,DiaMedica Therapeutics Inc. Common Stock,9.33,603692742.0,182042,Health Care
+ALMS,Alumis Inc. Common Stock,4.59,595878252.0,1988959,Health Care
+QDEL,QuidelOrtho Corporation Common Stock,8.63,592126634.0,3923317,Health Care
+MNPR,Monopar Therapeutics Inc. Common Stock,86.27,584632207.0,125167,Health Care
+ZVRA,Zevra Therapeutics Inc. Common Stock,9.36,556963253.0,909715,Health Care
+RZLT,Rezolute Inc. Common Stock (NV),4.66,553437020.0,1793187,Health Care
+AVZO,Avenzo Therapeutics Inc. Common Stock,5.3,552452814.0,228573,Health Care
+MYGN,Myriad Genetics Inc. Common Stock,5.7,546756517.0,748603,Health Care
+BLSM,BlossomHill Therapeutics Inc. Common Stock,17.08,542886246.0,200578,Health Care
+NRC,NRC Health Common Stock,25.54,541998081.0,190719,Health Care
+CARL,Carlsmed Inc. Common Stock,19.61,537394166.0,319340,Health Care
+RGNX,REGENXBIO Inc. Common Stock,8.08,534270608.0,1932553,Health Care
+OBIO,Orchestra BioMed Holdings Inc. Ordinary Shares,6.77,532832559.0,385233,Health Care
+RCEL,Avita Medical Inc. Common Stock,16.64,527284193.0,442928,Health Care
+LYEL,Lyell Immunopharma Inc. Common Stock,16.43,526018197.0,162842,Health Care
+TKNO,Alpha Teknova Inc. Common Stock,8.32,523354042.0,263574,Health Care
+GYRE,Gyre Therapeutics Inc. Common Stock,4.5,518944577.0,263678,Health Care
+STTK,Shattuck Labs Inc. Common Stock,5.03,512268037.0,1032441,Health Care
+FENC,Fennec Pharmaceuticals Inc. Common Stock,14.43,509452838.0,512926,Health Care
+CTMX,CytomX Therapeutics Inc. Common Stock,2.32,505771414.0,2933688,Health Care
+OVID,Ovid Therapeutics Inc. Common Stock,2.67,503914210.0,1766887,Health Care
+PHAT,Phathom Pharmaceuticals Inc. Common Stock,6.19,503194509.0,1820596,Health Care
+ASMB,Assembly Biosciences Inc. Common Stock,24.34,498416119.0,265624,Health Care
+AVTX,Avalo Therapeutics Inc. Common Stock,8.56,494965590.0,1501064,Health Care
+FBIOP,Fortress Biotech Inc. 9.375% Series A Cumulative Redeemable Perpetual Preferred Stock,14.52,489938152.0,3091,Health Care
+DNA,Ginkgo Bioworks Holdings Inc. Class A Common Stock,7.55,489428848.0,2932452,Health Care
+EOLS,Evolus Inc. Common Stock,7.3,483175072.0,668882,Health Care
+INDP,Indaptus Therapeutics Inc. Common Stock,3.14,482312111.0,295498,Health Care
+MOBI,Mobia Medical Inc. Common Stock,14.47,482254887.0,171984,Health Care
+SENS,Senseonics Holdings Inc. Common Stock,8.8,482068470.0,767525,Health Care
+ARVN,Arvinas Inc. Common Stock,7.31,478695394.0,1807261,Health Care
+AQST,Aquestive Therapeutics Inc. Common Stock,3.75,471328894.0,3722238,Health Care
+MDXG,MiMedx Group Inc Common Stock,3.22,469880403.0,2325852,Health Care
+ANGO,AngioDynamics Inc. Common Stock,11.05,464701673.0,474221,Health Care
+TVGN,Tevogen Inc. Common Stock,6.62,454653279.0,4595,Health Care
+IRLA,IRulya Therapeutics Inc. Common Stock,41.62,451221981.0,247967,Health Care
+EMBC,Embecta Corp. Common Stock,7.95,450443812.0,1923947,Health Care
+SI,Shoulder Innovations Inc. Common Stock,21.43,448371039.0,150111,Health Care
+CCCC,C4 Therapeutics Inc. Common Stock,3.41,447792634.0,3435083,Health Care
+PRTA,Prothena Corporation plc Ordinary Shares,8.66,444689233.0,340345,Health Care
+TECX,Tectonic Therapeutic Inc. Common Stock,22.12,441250578.0,236494,Health Care
+CERS,Cerus Corporation Common Stock,2.14,432181954.0,2114929,Health Care
+IRD,Opus Genetics Inc. Common Stock,4.45,430111795.0,1142109,Health Care
+SRTA,Strata Critical Medical Inc. Class A Common Stock,4.81,429628512.0,2348911,Health Care
+PBYI,Puma Biotechnology Inc Common Stock,8.21,424443503.0,491795,Health Care
+CRMD,CorMedix Inc. Common Stock,5.32,423140170.0,2029474,Health Care
+ALEC,Alector Inc. Common Stock,2.84,422810890.0,2090912,Health Care
+PEPG,PepGen Inc. Common Stock,4.41,415691253.0,1521401,Health Care
+ASPE,Aspen Neuroscience Inc. Common Stock,14.25,414370050.0,183201,Health Care
+CTNM,Contineum Therapeutics Inc. Class A Common Stock,10.2,400511293.0,171062,Health Care
+MPLT,MapLight Therapeutics Inc. Common Stock,7.48,400033280.0,769308,Health Care
+YDES,YD Bio Limited Ordinary Shares,5.26,372572880.0,23007,Health Care
+TRXB,TRex Bio Inc. Common stock,12.94,372525183.0,131125,Health Care
+PRLD,Prelude Therapeutics Incorporated Common Stock,4.61,369125770.0,702009,Health Care
+SPRY,ARS Pharmaceuticals Inc. Common Stock,3.63,364918092.0,2750036,Health Care
+PROK,ProKidney Corp. Class A Ordinary Shares,1.19,359834237.0,1413503,Health Care
+STLN,Starling Oncology Inc. Common Stock,3.41,347789392.0,3954325,Health Care
+EVMN,Evommune Inc. Common Stock,8.4,347338824.0,358022,Health Care
+LRMR,Larimar Therapeutics Inc. Common Stock,3.29,344247897.0,1199414,Health Care
+VMD,Viemed Healthcare Inc. Common Shares,9.08,344069294.0,230455,Health Care
+GLSI,Greenwich LifeSciences Inc. Common Stock,22.94,336718092.0,257656,Health Care
+CV,CapsoVision Inc. Common Stock,6.22,333452452.0,111438,Health Care
+AVIR,Atea Pharmaceuticals Inc. Common Stock,4.15,333262202.0,499681,Health Care
+LXEO,Lexeo Therapeutics Inc. Common Stock,3.97,328670738.0,2651135,Health Care
+BNTC,Benitec Biopharma Inc. Common Stock,9.06,327238530.0,187487,Health Care
+RLMD,Relmada Therapeutics Inc. Common Stock,3.06,326486229.0,1873164,Health Care
+GALT,Galectin Therapeutics Inc. Common Stock,3.17,319774086.0,201405,Health Care
+DTIL,Precision BioSciences Inc. Common Stock,8.23,313794609.0,305108,Health Care
+XFOR,X4 Pharmaceuticals Inc. Common Stock,3.07,313488611.0,674332,Health Care
+INO,Inovio Pharmaceuticals Inc. Common Stock,1.67,312802496.0,10192961,Health Care
+NPCE,Neuropace Inc. Common Stock,9.03,311097677.0,366060,Health Care
+QTTB,Q32 Bio Inc. Common Stock,10.36,310011418.0,412330,Health Care
+IPSC,Century Therapeutics Inc. Common Stock,1.69,306898933.0,965108,Health Care
+ALT,Altimmune Inc. Common Stock,1.57,305505438.0,4841900,Health Care
+KYTX,Kyverna Therapeutics Inc. Common Stock,4.78,302201017.0,1081149,Health Care
+SMTI,Sanara MedTech Inc. Common Stock,32.9,302114910.0,27594,Health Care
+EDIT,Editas Medicine Inc. Common Stock,1.94,299419111.0,2350195,Health Care
+EIKN,Eikon Therapeutics Inc. Common Stock,5.52,299107244.0,315547,Health Care
+INFU,InfuSystems Holdings Inc. Common Stock,14.795,296395455.0,219937,Health Care
+FULC,Fulcrum Therapeutics Inc. Common Stock,3.88,296361958.0,2999870,Health Care
+YARW,Yarrow Bioscience Inc. Common Stock,19.0,289463936.0,91590,Health Care
+SABS,SAB Biotherapeutics Inc. Common Stock,3.19,287383371.0,501069,Health Care
+TLRY,Tilray Brands Inc. Common Stock ,1.94,286707795.0,5720137,Health Care
+TMCI,Treace Medical Concepts Inc. Common Stock,4.34,284528651.0,370163,Health Care
+SCTX,Scribe Therapeutics Inc. Common Stock,15.0,284062785.0,328482,Health Care
+AGEN,Agenus Inc. Common Stock,6.27,283695618.0,714787,Health Care
+RCKT,Rocket Pharmaceuticals Inc. Common Stock,2.53,282500516.0,1440743,Health Care
+ENTA,Enanta Pharmaceuticals Inc. Common Stock,9.56,278758271.0,557978,Health Care
+EBS,Emergent BioSolutions Inc. Common Stock,5.38,276613679.0,932284,Health Care
+IMRX,Immuneering Corporation Class A Common Stock,4.18,270709988.0,499038,Health Care
+CYH,Community Health Systems Inc. Common Stock,1.885,265835247.0,2113723,Health Care
+PYXS,Pyxis Oncology Inc. Common Stock,2.2,263137281.0,1050566,Health Care
+CYPH,Cypherpunk Technologies Inc. Common Stock,1.74,259332372.0,10803134,Health Care
+BIOA,BioAge Labs Inc. Common Stock,5.55,255069725.0,1001523,Health Care
+VNDA,Vanda Pharmaceuticals Inc. Common Stock,4.21,254577382.0,1375517,Health Care
+TTRX,Turn Therapeutics Inc. Common Stock,8.27,252836262.0,125841,Health Care
+ALLO,Allogene Therapeutics Inc. Common Stock,0.7261,251569912.0,7635587,Health Care
+KROS,Keros Therapeutics Inc. Common Stock,12.8,251191987.0,466124,Health Care
+IKT,Inhibikase Therapeutics Inc. Common Stock,1.79,251082643.0,1957296,Health Care
+CAMP,CAMP4 Therapeutics Corporation Common Stock,4.0,251016800.0,130390,Health Care
+OSUR,OraSure Technologies Inc. Common Stock,3.62,249951103.0,444196,Health Care
+OCGN,Ocugen Inc. Common Stock,0.7366,249933244.0,22366445,Health Care
+RXST,RxSight Inc. Common Stock,5.81,243608780.0,573155,Health Care
+LFCR,Lifecore Biomedical Inc. Common Stock,6.41,242976473.0,222479,Health Care
+CABA,Cabaletta Bio Inc. Common Stock,1.12,241606839.0,3218728,Health Care
+FTH,Faeth Therapeutics Inc. Common Stock,9.32,240865567.0,489144,Health Care
+USNA,USANA Health Sciences Inc. Common Stock,12.96,239614213.0,161528,Health Care
+CLPT,ClearPoint Neuro Inc. Common Stock,7.47,239445382.0,588789,Health Care
+TRDA,Entrada Therapeutics Inc. Common Stock,5.53,216501347.0,524635,Health Care
+RNAC,Cartesian Therapeutics Inc. Common Stock,7.0,213521035.0,260898,Health Care
+STRO,Sutro Biopharma Inc. Common Stock,12.67,210339877.0,299423,Health Care
+VOGX,Vogenx Inc Common Stock,14.1,209456727.0,65310,Health Care
+UTMD,Utah Medical Products Inc. Common Stock,72.74,207275612.0,15024,Health Care
+PDEX,Pro-Dex Inc. Common Stock,63.22,202304063.0,35862,Health Care
+NUS,Nu Skin Enterprises Inc. Common Stock,4.12,200553595.0,913536,Health Care
+LCTX,Lineage Cell Therapeutics Inc. Common Stock,0.7919,200314878.0,1222499,Health Care
+ELMD,Electromed Inc. Common Stock,24.455,199895366.0,35908,Health Care
+ARTV,Artiva Biotherapeutics Inc. Common Stock,3.97,196246433.0,492780,Health Care
+ANIK,Anika Therapeutics Inc. Common Stock,14.6,195571570.0,179075,Health Care
+SIGA,SIGA Technologies Inc. Common Stock,2.7,194008541.0,825265,Health Care
+ABEO,Abeona Therapeutics Inc. Common Stock,2.82,192628250.0,1805599,Health Care
+ANTX,AN2 Therapeutics Inc. Common Stock,5.0,189718250.0,225075,Health Care
+TARA,Protara Therapeutics Inc.  Common Stock,3.08,189636681.0,7970463,Health Care
+BBOT,BridgeBio Oncology Therapeutics Inc. Common Stock  ,2.35,188590477.0,630381,Health Care
+CADL,Candel Therapeutics Inc. Common Stock,2.39,187485789.0,31026691,Health Care
+WHWK,Whitehawk Therapeutics Inc. Common Stock,3.16,186468383.0,240370,Health Care
+NATR,Nature's Sunshine Products Inc. Common Stock,10.76,186457630.0,282441,Health Care
+ALXO,ALX Oncology Holdings Inc. Common Stock,1.42,183569887.0,796095,Health Care
+IVVD,Invivyd Inc. Common Stock,0.6036,178443564.0,5788549,Health Care
+PALI,Palisade Bio Inc. Common Stock,0.9805,175781903.0,1165067,Health Care
+KRRO,Korro Bio Inc. Common Stock,12.37,169786241.0,247387,Health Care
+ELDN,Eledon Pharmaceuticals Inc. Common Stock,1.99,168074829.0,892818,Health Care
+KRMD,KORU Medical Systems Inc. Common Stock (DE),3.62,167878137.0,240634,Health Care
+ZNTL,Zentalis Pharmaceuticals Inc. Common Stock,1.67,164103991.0,747712,Health Care
+STIM,Neuronetics Inc. Common Stock,1.69,163048346.0,1991005,Health Care
+IMUX,Immunic Inc. Common Stock,9.99,158649412.0,667829,Health Care
+NAGE,Niagen Bioscience Inc. Common Stock,1.95,154433961.0,436164,Health Care
+RNA,Atrium Therapeutics Inc. Common Stock,7.08,152726270.0,169447,Health Care
+MXCT,MaxCyte Inc. Common Stock,1.46,150745426.0,1122051,Health Care
+HUMA,Humacyte Inc. Common Stock,0.53,147232996.0,2391900,Health Care
+SION,Sionna Therapeutics Inc. Common Stock,3.23,146110885.0,1184796,Health Care
+MGNX,MacroGenics Inc. Common Stock,2.27,145073307.0,742731,Health Care
+FHTX,Foghorn Therapeutics Inc. Common Stock,2.39,143310734.0,557260,Health Care
+TLSI,TriSalus Life Sciences Inc. Common Stock,2.28,140673798.0,318549,Health Care
+CMPX,Compass Therapeutics Inc. Common Stock,0.7774,140000345.0,1639536,Health Care
+NERV,Minerva Neurosciences Inc Common Stock,2.78,138541970.0,320067,Health Care
+INGN,Inogen Inc Common Stock,5.3,137811035.0,136405,Health Care
+SPRB,Spruce Biosciences Inc. Common Stock,47.9,137665223.0,66519,Health Care
+VANI,Vivani Medical Inc. Common Stock (DE),1.39,132401478.0,391634,Health Care
+FATE,Fate Therapeutics Inc. Common Stock,1.07,130078568.0,1127172,Health Care
+OKUR,OnKure Therapeutics Inc. Class A Common Stock,3.15,127584746.0,261409,Health Care
+CPIX,Cumberland Pharmaceuticals Inc. Common Stock,8.37,125512728.0,275422,Health Care
+LUNG,Pulmonx Corporation Common Stock,2.82,122812875.0,451916,Health Care
+XGN,Exagen Inc. Common Stock,4.8,122464786.0,741814,Health Care
+OTLK,Outlook Therapeutics Inc. Common Stock,0.4945,120384815.0,2963429,Health Care
+CAPR,Capricor Therapeutics Inc. Common Stock,2.02,117447070.0,11613209,Health Care
+ARMP,Armata Pharmaceuticals Inc. Common Stock,3.15,117156791.0,73944,Health Care
+UNCY,Unicycive Therapeutics Inc. Common Stock,3.99,116446191.0,501667,Health Care
+VYGR,Voyager Therapeutics Inc. Common Stock,1.84,114501695.0,684848,Health Care
+CNTN,Canton Strategic Holdings Inc. Common Stock,1.39,113477856.0,584034,Health Care
+APYX,Apyx Medical Corporation Common Stock,2.63,110786180.0,54663,Health Care
+UPB,Upstream Bio Inc. Common Stock,2.0,109622782.0,816841,Health Care
+AKBA,Akebia Therapeutics Inc. Common Stock,0.3933,109205202.0,18896965,Health Care
+ICCC,ImmuCell Corporation Common Stock,11.94,108550850.0,31506,Health Care
+CATX,Perspective Therapeutics Inc. Common Stock,0.882,106509275.0,1796166,Health Care
+GNLX,Genelux Corporation Common Stock,2.21,106221847.0,803422,Health Care
+ORGO,Organogenesis Holdings Inc. Class A Common Stock,0.8048,104464424.0,700705,Health Care
+DERM,Journey Medical Corporation Common Stock,3.635,102618395.0,375991,Health Care
+LENZ,LENZ Therapeutics Inc. Common Stock,3.24,101802689.0,431412,Health Care
+EQ,Equillium Inc. Common Stock,1.23,101259381.0,581533,Health Care
+RTSN,Retension Pharmaceuticals Inc. Common Stock,11.33,100775218.0,57957,Health Care
+HSDT,Solana Company Class A Common Stock (DE),1.59,99989653.0,370253,Health Care
+AVXL,Anavex Life Sciences Corp. Common Stock,1.06,98258653.0,2293490,Health Care
+AGPU,Axe Compute Inc. Common Stock,7.19,98145758.0,282013,Health Care
+LAKE,Lakeland Industries Inc. Common Stock,9.65,95837489.0,231413,Health Care
+BDSX,Biodesix Inc. Common Stock,8.57,95028539.0,207191,Health Care
+STXS,Stereotaxis Inc. Common Stock,0.9402,94824559.0,625463,Health Care
+PARK,Park Dental Partners Inc. Common Stock,17.125,94787372.0,21086,Health Care
+SBCWW,SBC Medical Group Holdings Incorporated Warrants,0.91,93590718.0,31134,Health Care
+PMVP,PMV Pharmaceuticals Inc. Common Stock,1.23,92907733.0,4172637,Health Care
+NRXP,NRX Pharmaceuticals Inc. Common Stock,2.08,92202203.0,708876,Health Care
+TNYA,Tenaya Therapeutics Inc. Common Stock,0.4039,92060216.0,3371034,Health Care
+CGTX,Cognition Therapeutics Inc. Common Stock,0.96,91296789.0,2932648,Health Care
+NTHI,NeOnc Technologies Holdings Inc. Common Stock,3.16,91167858.0,177036,Health Care
+COYA,Coya Therapeutics Inc. Common Stock,3.87,90781876.0,422215,Health Care
+LUCD,Lucid Diagnostics Inc. Common Stock,0.4298,88959058.0,1370722,Health Care
+BDTX,Black Diamond Therapeutics Inc. Common Stock,1.54,88501113.0,607439,Health Care
+ANIX,Anixa Biosciences Inc. Common Stock,2.52,87604781.0,244657,Health Care
+NKTX,Nkarta Inc. Common Stock,1.2,86045285.0,1974016,Health Care
+RANI,Rani Therapeutics Holdings Inc. Class A Common Stock,0.613,85489545.0,574757,Health Care
+SERA,Sera Prognostics Inc. Class A Common Stock,2.11,83914360.0,200293,Health Care
+ISPR,Ispire Technology Inc. Common Stock,1.45,83760751.0,25013,Health Care
+SKIN,SkinHealth Systems Inc. Class A Common Stock,12.62,82565946.0,101119,Health Care
+MNOV,Medicinova Inc Common Stock,1.61,82484595.0,109904,Health Care
+ATRA,Atara Biotherapeutics Inc. Common Stock,8.09,82424463.0,44041,Health Care
+LFMD,LifeMD Inc. Common Stock,1.64,79267493.0,826857,Health Care
+VTVT,vTv Therapeutics Inc. Class A Common Stock,19.68,78947442.0,61965,Health Care
+HURA,TuHURA Biosciences Inc. Common Stock,1.2,78910100.0,579231,Health Care
+CRDF,Cardiff Oncology Inc. Common Stock,0.9794,76192667.0,1796341,Health Care
+CING,Cingulate Inc. Common Stock,4.97,74366508.0,380968,Health Care
+NRXS,Neuraxis Inc. Common Stock,5.105,72456332.0,70318,Health Care
+GOSS,Gossamer Bio Inc. Common Stock,11.75,71867583.0,300813,Health Care
+NMRA,Neumora Therapeutics Inc. Common Stock,0.3786,71439817.0,1443535,Health Care
+CHRS,Coherus Oncology Inc. Common Stock,0.457,70623993.0,4467832,Health Care
+FBIO,Fortress Biotech Inc. Common Stock,2.06,69509132.0,190363,Health Care
+CUE,Cue Biopharma Inc. Common Stock,8.16,68213708.0,690456,Health Care
+AIRS,AirSculpt Technologies Inc. Common Stock,0.9187,67915813.0,999534,Health Care
+NAKA,Nakamoto Inc. Common Stock,3.69,67698485.0,336651,Health Care
+FTLF,FitLife Brands Inc. Common Stock,7.06,66300968.0,15023,Health Care
+OM,Outset Medical Inc. Common Stock,3.48,65676638.0,113167,Health Care
+TENX,Tenax Therapeutics Inc. Common Stock,1.44,65572485.0,979550,Health Care
+CSBR,Champions Oncology Inc. Common Stock,4.63,64442974.0,14752,Health Care
+XBIT,XBiotech Inc. Common Stock,2.11,64329112.0,88600,Health Care
+CLNN,Clene Inc. Common Stock,4.38,63072767.0,79623,Health Care
+HYPR,Hyperfine Inc. Class A Common Stock,0.5914,62806190.0,355107,Health Care
+PDSB,PDS Biotechnology Corporation Common Stock,0.5441,62493448.0,2388630,Health Care
+IMDX,Insight Molecular Diagnostics Inc. Common Stock,1.89,61911550.0,212861,Health Care
+IBIO,iBio Inc. Common Stock,0.8718,61423374.0,813834,Health Care
+CRBP,Corbus Pharmaceuticals Holdings Inc. Common Stock,2.98,61408145.0,504259,Health Care
+TNXP,Tonix Pharmaceuticals Holding Corp. Common Stock,3.16,61403591.0,1072731,Health Care
+HRTX,Heron Therapeutics Inc. Common Stock,0.3116,59289250.0,4220271,Health Care
+BOLD,Boundless Bio Inc. Common Stock,2.5,59028515.0,72427,Health Care
+XLO,Xilio Therapeutics Inc. Common Stock,8.33,58842970.0,9767,Health Care
+PLYX,Polaryx Therapeutics Inc. Common Stock,1.17,58319812.0,86427,Health Care
+ANVS,Annovis Bio Inc. Common Stock,0.9355,58022067.0,3058845,Health Care
+ALDX,Aldeyra Therapeutics Inc. Common Stock,0.9594,57906065.0,1277924,Health Care
+LFVN,Lifevantage Corporation Common Stock (Delaware),4.51,57196817.0,64720,Health Care
+NTRB,Nutriband Inc. Common Stock,4.66,56645483.0,20625,Health Care
+ELOX,Eloxx Pharmaceuticals Inc. Common Stock,13.62,55660922.0,12570,Health Care
+NMAD,Nomad Power Solutions Inc. Common Stock,3.02,55627289.0,327329,Health Care
+COCH,Envoy Medical Inc. Class A Common Stock,7.09,54908420.0,13217,Health Care
+VRCA,Verrica Pharmaceuticals Inc. Common Stock,3.19,54800327.0,99480,Health Care
+GRML,Greenland Mines Ltd. Common Stock,3.63,53793729.0,2384831,Health Care
+AZR,Azora Therapeutics Inc. Common Stock,3.745,53502235.0,60164,Health Care
 OABIW,OmniAb Inc. Warrant,0.3563,51970031.0,2316,Health Care
-ELOX,Eloxx Pharmaceuticals Inc. Common Stock,12.51,51124680.0,10662,Health Care
-ACRV,Acrivon Therapeutics Inc. Common Stock,1.17,50206666.0,443272,Health Care
-LNSR,LENSAR Inc. Common Stock,4.065,49976090.0,31683,Health Care
-IMA,ImageneBio Inc. Common Stock,4.0,49825124.0,38913,Health Care
-SPRO,Spero Therapeutics Inc. Common Stock,0.8428,49105385.0,133277,Health Care
-AIRS,AirSculpt Technologies Inc. Common Stock,0.6583,48665484.0,423699,Health Care
-HOWL,Werewolf Therapeutics Inc. Common Stock,0.9974,48472708.0,71834,Health Care
-ECOR,electroCore Inc. Common Stock,5.25,48436532.0,158061,Health Care
-APLM,Apollomics Inc. Class A Ordinary Shares,16.595,48060000.0,7377,Health Care
-CTOR,Citius Oncology Inc. Common Stock,0.5112,47531991.0,71321,Health Care
-CNXU,Conexeu Sciences Inc. Common Stock,1.51,46945696.0,675654,Health Care
-RNXT,RenovoRx Inc. Common Stock,0.9725,46923701.0,133515,Health Care
-POCI,Precision Optics Corporation Inc. Common stock,4.23,46506439.0,10163,Health Care
-TLPH,Talphera Inc. Common Stock,0.89,46242365.0,89814,Health Care
-GANX,Gain Therapeutics Inc. Common Stock,1.035,46083734.0,181555,Health Care
-ELTX,Elicio Therapeutics Inc. Common Stock,1.6,45291560.0,157219,Health Care
-GRML,Greenland Mines Ltd. Common Stock,3.0,44457627.0,312455,Health Care
-TLSIW,TriSalus Life Sciences Inc. Warrant,0.71,43806314.0,50,Health Care
-DXR,Daxor Corporation Common Stock,7.21,42093595.0,2099,Health Care
-RNTX,Rein Therapeutics Inc. Common Stock,0.4858,41908524.0,155154,Health Care
-LONA,LeonaBio Inc. Common Stock,3.17,41452023.0,196680,Health Care
-FLNA,Filana Therapeutics Inc. Common Stock,0.8236,41402058.0,419795,Health Care
-RFL,Rafael Holdings Inc. Class B Common Stock,0.7902,41229883.0,31448,Health Care
-SDEV,Stablecoin Development Corporation Common Stock,0.5505,40628261.0,3003719,Health Care
-SER,Serina Therapeutics Inc. Common Stock,1.5,39854187.0,15331,Health Care
-TIL,Instil Bio Inc. Common Stock,5.86,39742379.0,43480,Health Care
-INKT,MiNK Therapeutics Inc. Common Stock,7.67,39375057.0,13614,Health Care
-MYO,Myomo Inc. Common Stock,0.9751,39100705.0,109158,Health Care
-ELUT,Elutia Inc. Class A Common Stock,0.879,39025534.0,26443,Health Care
-PLRX,Pliant Therapeutics Inc. Common Stock,0.6288,38979711.0,525506,Health Care
-CRBU,Caribou Biosciences Inc. Common Stock,0.3473,37521156.0,962105,Health Care
-VERU,Veru Inc. Common Stock,2.1,35805672.0,138264,Health Care
-BTMD,Biote Corp. Class A Common Stock,0.9894,35497167.0,20871,Health Care
-YDESW,YD Bio Limited Warrants,0.5,35415673.0,45034,Health Care
-NEPH,Nephros Inc. Common Stock,3.25,35327513.0,162899,Health Care
-SRTS,Sensus Healthcare Inc. Common Stock,2.12,34899565.0,112854,Health Care
-CCEL,Cryo-Cell International Inc. Common Stock,4.31,34750022.0,2673,Health Care
-DWTX,Dogwood Therapeutics Inc. Common Stock,0.8701,33262107.0,151542,Health Care
-CRVO,CervoMed Inc. Common Stock,2.18,32980217.0,325415,Health Care
-TELA,TELA Bio Inc. Common Stock,0.7201,32540044.0,62978,Health Care
-XTNT,Xtant Medical Holdings Inc. Common Stock,0.2279,32009025.0,185340,Health Care
-KLRS,Kalaris Therapeutics Inc. Common Stock,1.33,31660625.0,136276,Health Care
-EDSA,Edesa Biotech Inc. Common Shares,2.34,31598712.0,49820,Health Care
-ATNM,Actinium Pharmaceuticals Inc. (Delaware) Common Stock,0.9795,30796887.0,91771,Health Care
-INMB,INmune Bio Inc. Common stock,0.9801,30342993.0,114749,Health Care
-NXTC,NextCure Inc. Common Stock,6.605,30244447.0,4935,Health Care
-NNVC,NanoViricides Inc. Common Stock,1.16,29643800.0,175508,Health Care
-MDAI,Spectral AI Inc. Class A Common Stock,0.902,29030805.0,59903,Health Care
-AYTU,Aytu BioPharma Inc.  Common Stock,2.67,29018115.0,40495,Health Care
-MGX,Metagenomi Therapeutics Inc. Common Stock,0.752,28429863.0,296845,Health Care
-ESYN,EnerSyn Global Inc. Common Stock,0.81,27318384.0,2380,Health Care
-QTI,QT Imaging Holdings Inc. Common Stock,1.84,27033677.0,55917,Health Care
-LITS,Lite Strategy Inc. Common Stock,0.8713,26038498.0,64762,Health Care
-DCGO,DocGo Inc. Common Stock,0.2605,25787506.0,361562,Health Care
-TELO,Telomir Pharmaceuticals Inc. Common Stock,0.3447,25396016.0,122944,Health Care
-SCYX,SCYNEXIS Inc. Common Stock,2.54,25281014.0,57790,Health Care
-RMTI,Rockwell Medical Inc. Common Stock,6.24,24785080.0,8416,Health Care
-RNAZ,TransCode Therapeutics Inc. Common Stock,1.42,24571514.0,31849,Health Care
-CVM,Cel-Sci Corporation Common Stock,1.395,24536637.0,189711,Health Care
-EXOZ,eXoZymes Inc. Common Stock,2.53,23882985.0,5922,Health Care
-ABVC,ABVC BioPharma Inc. Common Stock,0.88,23739430.0,36798,Health Care
-AARD,Aardvark Therapeutics Inc. Common Stock,1.07,23423660.0,93674,Health Care
-ATOS,Atossa Therapeutics Inc. Common Stock,2.26,22553213.0,44536,Health Care
-IGC,IGC Pharma Inc. Common Stock,0.1891,22065544.0,185704,Health Care
-ACET,Adicet Bio Inc. Common Stock,2.3,21531671.0,206433,Health Care
-CTSO,Cytosorbents Corporation Common Stock,4.95,21094707.0,5422,Health Care
-TXMD,TherapeuticsMD Inc. Common Stock,1.79,20718108.0,5560,Health Care
-MLSS,Milestone Scientific Inc. Common Stock,0.228,20659324.0,128819,Health Care
-CVRX,CVRx Inc. Common Stock,0.7228,20588972.0,100231,Health Care
-CELU,Celularity Inc. Class A Common Stock,0.618,20054520.0,53642,Health Care
-BEAT,Heartbeam Inc. Common Stock,0.3127,19797911.0,258303,Health Care
-BYSI,BeyondSpring Inc. Ordinary Shares,0.4728,19578203.0,43353,Health Care
-SHPH,Shuttle Pharmaceuticals Holdings Inc. Common Stock,4.03,19201725.0,7530,Health Care
-MCRB,Seres Therapeutics Inc. Common Stock,1.86,18962758.0,113676,Health Care
-COCP,Cocrystal Pharma Inc. Common Stock,0.9695,18677314.0,17538,Health Care
-MODD,Modular Medical Inc. Common Stock,1.87,18208020.0,49693,Health Care
-LPCN,Lipocine Inc. Common Stock,1.64,18160440.0,43924,Health Care
-MRKR,Marker Therapeutics Inc. Common Stock,1.05,17506783.0,118626,Health Care
-ALGS,Aligos Therapeutics Inc. Common Stock,2.79,17433254.0,1347545,Health Care
-KTTA,Pasithea Therapeutics Corp. Common Stock,0.4743,17431734.0,77300,Health Care
-RVP,Retractable Technologies Inc. Common Stock,0.581,17393489.0,9050,Health Care
-CNTX,Context Therapeutics Inc. Common Stock,0.1873,17208970.0,252611,Health Care
-COSM,Cosmos Health Inc. Common Stock,2.97,16128243.0,86148,Health Care
-JSPR,Jasper Therapeutics Inc. Common Stock,14.02,15550045.0,26784,Health Care
-CTXR,Citius Pharmaceuticals Inc. Common Stock,0.5641,15485995.0,379341,Health Care
-ESLA,Estrella Immunopharma Inc. Common Stock,0.3501,15393927.0,371749,Health Care
-AEON,AEON Biopharma Inc. Class A Common Stock,0.1796,15108248.0,280219,Health Care
-ACTU,Actuate Therapeutics Inc. Common stock,0.246,14854175.0,140259,Health Care
-PIII,P3 Health Partners Inc. Class A Common Stock,2.03,14740392.0,23375,Health Care
-ABOS,Acumen Pharmaceuticals Inc. Common Stock,0.1983,14342508.0,1412971,Health Care
-BOLT,Bolt Biotherapeutics Inc. Common Stock,5.46,14236895.0,32468,Health Care
-SNWV,SANUWAVE Health Inc. Common Stock,1.64,14107787.0,12141,Health Care
-NEUP,Neuphoria Therapeutics Inc. Common Stock,2.53,13690675.0,4274,Health Care
-ALLR,Allarity Therapeutics Inc. Common Stock,0.8372,13392779.0,66242,Health Care
-TVRD,Tvardi Therapeutics Inc. Common Stock,0.9895,13223075.0,31186,Health Care
-RMTX,Remix Therapeutics Inc. Common Stock,23.9,12817618.0,16269,Health Care
-ASBP,Aspire-Lakewood Holdings Inc. Common Stock,7.715,12137724.0,2175,Health Care
-ATYR,aTyr Pharma Inc. Common Stock,4.41,11242104.0,6283,Health Care
-BCDA,BioCardia Inc. Common Stock,0.7234,10951395.0,54495,Health Care
-BSEM,BioStem Technologies Inc. Common Stock,0.5701,10933738.0,195113,Health Care
-DYAI,Dyadic International Inc. Common Stock,0.2701,10828634.0,34151,Health Care
-HSCS,HeartSciences Inc. Common Stock,1.89,10713501.0,39636,Health Care
-LSTA,Lisata Therapeutics Inc. Common Stock,14.5,10443930.0,5004,Health Care
-TCRX,TScan Therapeutics Inc. Common Stock,0.1636,10389036.0,133289,Health Care
-BIVI,BioVie Inc. Class A Common Stock,0.8718,9966320.0,238411,Health Care
-FEMY,Femasys Inc. Common Stock,1.13,9781593.0,70351,Health Care
-GUTS,Fractyl Health Inc. Common Stock,0.71,9418097.0,120651,Health Care
-PTN,Palatin Technologies Inc. Common Stock,5.21,9278692.0,5105,Health Care
-KYNB,Kyntra Bio Inc. Common Stock,2.29,9274466.0,792158,Health Care
-AEMD,Aethlon Medical Inc. Common Stock,5.72,9194139.0,2050,Health Care
-XCUR,Exicure Inc. Common Stock,1.4,9164393.0,3284027,Health Care
-MEDS,DataMeds AI Inc. Common Stock,1.6,9159771.0,5368376,Health Care
-PAVM,PAVmed Inc. Common Stock,1.12,8955428.0,2561,Health Care
-MIRA,MIRA Pharmaceuticals Inc. Common Stock,0.2111,8870863.0,377482,Health Care
-INTS,Intensity Therapeutics Inc. Common stock,2.65,8748114.0,4894,Health Care
-MBRX,Moleculin Biotech Inc. Common Stock,8.23,8736417.0,38917,Health Care
+LNSR,LENSAR Inc. Common Stock,4.17,51266985.0,58071,Health Care
+ECOR,electroCore Inc. Common Stock,5.51,50835293.0,183143,Health Care
+SPRO,Spero Therapeutics Inc. Common Stock,0.867,50515388.0,249649,Health Care
+IMA,ImageneBio Inc. Common Stock,4.05,50447938.0,12576,Health Care
+HOWL,Werewolf Therapeutics Inc. Common Stock,1.03,50057038.0,245061,Health Care
+CTOR,Citius Oncology Inc. Common Stock,0.5355,49791435.0,34109,Health Care
+BMEA,Biomea Fusion Inc. Common Stock,0.6575,47785838.0,1443510,Health Care
+ACRV,Acrivon Therapeutics Inc. Common Stock,1.11,47631965.0,570415,Health Care
+CNXU,Conexeu Sciences Inc. Common Stock,1.51,46945696.0,783380,Health Care
+APLM,Apollomics Inc. Class A Ordinary Shares,16.21,46945019.0,2951,Health Care
+GANX,Gain Therapeutics Inc. Common Stock,1.05,46751614.0,488858,Health Care
+LONA,LeonaBio Inc. Common Stock,3.56,46551799.0,120141,Health Care
+POCI,Precision Optics Corporation Inc. Common stock,4.12,45297052.0,43894,Health Care
+TLPH,Talphera Inc. Common Stock,0.8591,44636872.0,145629,Health Care
+RNXT,RenovoRx Inc. Common Stock,0.9189,44337469.0,328134,Health Care
+ELTX,Elicio Therapeutics Inc. Common Stock,1.52,43026982.0,171708,Health Care
+DXR,Daxor Corporation Common Stock,7.36,42969329.0,11518,Health Care
+RNTX,Rein Therapeutics Inc. Common Stock,0.4907,42331233.0,383886,Health Care
+FLNA,Filana Therapeutics Inc. Common Stock,0.84,42226480.0,549353,Health Care
+SDEV,Stablecoin Development Corporation Common Stock,0.5707,42119071.0,1330491,Health Care
+SER,Serina Therapeutics Inc. Common Stock,1.565,41581202.0,46613,Health Care
+ELUT,Elutia Inc. Class A Common Stock,0.9345,41489604.0,41488,Health Care
+RFL,Rafael Holdings Inc. Class B Common Stock,0.7935,41402065.0,69249,Health Care
+TIL,Instil Bio Inc. Common Stock,5.88,39878019.0,37486,Health Care
+PLRX,Pliant Therapeutics Inc. Common Stock,0.643,39859978.0,1203936,Health Care
+INKT,MiNK Therapeutics Inc. Common Stock,7.69,39477730.0,28232,Health Care
+MYO,Myomo Inc. Common Stock,0.9643,38667633.0,201420,Health Care
+CRBU,Caribou Biosciences Inc. Common Stock,0.355,38353039.0,1674769,Health Care
+SRTS,Sensus Healthcare Inc. Common Stock,2.21,36381150.0,301032,Health Care
+VERU,Veru Inc. Common Stock,2.12,36146678.0,113262,Health Care
+BTMD,Biote Corp. Class A Common Stock,1.0,35877468.0,70458,Health Care
+TELA,TELA Bio Inc. Common Stock,0.7926,35816191.0,53081,Health Care
+NEPH,Nephros Inc. Common Stock,3.29,35762313.0,96232,Health Care
+YDESW,YD Bio Limited Warrants,0.5,35415673.0,2137,Health Care
+DWTX,Dogwood Therapeutics Inc. Common Stock,0.922,35246136.0,378074,Health Care
+TLSIW,TriSalus Life Sciences Inc. Warrant,0.5674,35008032.0,2846,Health Care
+CCEL,Cryo-Cell International Inc. Common Stock,4.18,33701877.0,9750,Health Care
+XTNT,Xtant Medical Holdings Inc. Common Stock,0.2348,32978144.0,207368,Health Care
+INMB,INmune Bio Inc. Common stock,1.06,32816624.0,262849,Health Care
+EDSA,Edesa Biotech Inc. Common Shares,2.41,32543972.0,296738,Health Care
+NXTC,NextCure Inc. Common Stock,7.05,32282112.0,12783,Health Care
+QTI,QT Imaging Holdings Inc. Common Stock,2.12,31147498.0,53839,Health Care
+NNVC,NanoViricides Inc. Common Stock,1.215,31049325.0,281917,Health Care
+CRVO,CervoMed Inc. Common Stock,2.0,30257080.0,317425,Health Care
+MDAI,Spectral AI Inc. Class A Common Stock,0.9127,29375184.0,116222,Health Care
+AYTU,Aytu BioPharma Inc.  Common Stock,2.69,29235480.0,173057,Health Care
+ESYN,EnerSyn Global Inc. Common Stock,0.866,29207062.0,24515,Health Care
+ATNM,Actinium Pharmaceuticals Inc. (Delaware) Common Stock,0.8769,27570995.0,492840,Health Care
+EXOZ,eXoZymes Inc. Common Stock,2.89,27281354.0,16995,Health Care
+KLRS,Kalaris Therapeutics Inc. Common Stock,1.14,27137678.0,310515,Health Care
+LITS,Lite Strategy Inc. Common Stock,0.8995,26881245.0,188434,Health Care
+SCYX,SCYNEXIS Inc. Common Stock,2.625,26127032.0,117140,Health Care
+RMTI,Rockwell Medical Inc. Common Stock,6.36,25261716.0,16002,Health Care
+AARD,Aardvark Therapeutics Inc. Common Stock,1.15,25174962.0,243777,Health Care
+TELO,Telomir Pharmaceuticals Inc. Common Stock,0.34,25049740.0,353623,Health Care
+ABVC,ABVC BioPharma Inc. Common Stock,0.9236,24915611.0,36783,Health Care
+RNAZ,TransCode Therapeutics Inc. Common Stock,1.43,24744553.0,26778,Health Care
+MGX,Metagenomi Therapeutics Inc. Common Stock,0.6413,24244776.0,358228,Health Care
+CVM,Cel-Sci Corporation Common Stock,1.37,24096912.0,348610,Health Care
+DCGO,DocGo Inc. Common Stock,0.2395,23708667.0,872528,Health Care
+IGC,IGC Pharma Inc. Common Stock,0.2017,23535802.0,533603,Health Care
+MLSS,Milestone Scientific Inc. Common Stock,0.253,22924601.0,458409,Health Care
+CELU,Celularity Inc. Class A Common Stock,0.6907,22413684.0,63934,Health Care
+TXMD,TherapeuticsMD Inc. Common Stock,1.87,21644057.0,23219,Health Care
+CTSO,Cytosorbents Corporation Common Stock,4.99,21265169.0,10356,Health Care
+CVRX,CVRx Inc. Common Stock,0.7463,21258370.0,269634,Health Care
+ACET,Adicet Bio Inc. Common Stock,2.25,21063591.0,367342,Health Care
+ATOS,Atossa Therapeutics Inc. Common Stock,2.07,20657147.0,137928,Health Care
+BEAT,Heartbeam Inc. Common Stock,0.3252,20589321.0,355898,Health Care
+MODD,Modular Medical Inc. Common Stock,2.08,20252771.0,87769,Health Care
+SHPH,Shuttle Pharmaceuticals Holdings Inc. Common Stock,4.16,19821135.0,15989,Health Care
+COCP,Cocrystal Pharma Inc. Common Stock,0.985,18975920.0,69367,Health Care
+LPCN,Lipocine Inc. Common Stock,1.69,18714112.0,67892,Health Care
+BYSI,BeyondSpring Inc. Ordinary Shares,0.4481,18555399.0,158288,Health Care
+KTTA,Pasithea Therapeutics Corp. Common Stock,0.4935,18137382.0,339941,Health Care
+CNTX,Context Therapeutics Inc. Common Stock,0.1954,17953191.0,362614,Health Care
+RVP,Retractable Technologies Inc. Common Stock,0.5991,17935352.0,39391,Health Care
+MRKR,Marker Therapeutics Inc. Common Stock,1.04,17340052.0,263971,Health Care
+MCRB,Seres Therapeutics Inc. Common Stock,1.68,17127652.0,79456,Health Care
+SNWV,SANUWAVE Health Inc. Common Stock,1.98,17032572.0,69611,Health Care
+AEON,AEON Biopharma Inc. Class A Common Stock,0.19,15983113.0,1023076,Health Care
+ESLA,Estrella Immunopharma Inc. Common Stock,0.3624,15934759.0,358673,Health Care
+CTXR,Citius Pharmaceuticals Inc. Common Stock,0.58,15922491.0,113885,Health Care
+JSPR,Jasper Therapeutics Inc. Common Stock,14.1,15638775.0,42699,Health Care
+ACTU,Actuate Therapeutics Inc. Common stock,0.256,15458003.0,229216,Health Care
+COSM,Cosmos Health Inc. Common Stock,2.84,15422293.0,78664,Health Care
+PIII,P3 Health Partners Inc. Class A Common Stock,2.115,15357601.0,24091,Health Care
+NEUP,Neuphoria Therapeutics Inc. Common Stock,2.62,14177695.0,9989,Health Care
+RMTX,Remix Therapeutics Inc. Common Stock,26.31,14110106.0,13863,Health Care
+BOLT,Bolt Biotherapeutics Inc. Common Stock,5.3,13819697.0,69632,Health Care
+ABOS,Acumen Pharmaceuticals Inc. Common Stock,0.1904,13771122.0,2067935,Health Care
+TVRD,Tvardi Therapeutics Inc. Common Stock,0.9876,13197685.0,28790,Health Care
+ASBP,Aspire-Lakewood Holdings Inc. Common Stock,7.99,12570371.0,3953,Health Care
+ALGS,Aligos Therapeutics Inc. Common Stock,1.98,12371986.0,1019340,Health Care
+GUTS,Fractyl Health Inc. Common Stock,0.8999,11937107.0,252883,Health Care
+BCDA,BioCardia Inc. Common Stock,0.782,11838528.0,97225,Health Care
+ATYR,aTyr Pharma Inc. Common Stock,4.43,11293089.0,52113,Health Care
+XCUR,Exicure Inc. Common Stock,1.68,10997272.0,305553,Health Care
+TCRX,TScan Therapeutics Inc. Common Stock,0.173,10985961.0,440150,Health Care
+BSEM,BioStem Technologies Inc. Common Stock,0.569,10912641.0,226290,Health Care
+DYAI,Dyadic International Inc. Common Stock,0.2662,10672278.0,87968,Health Care
+PAVM,PAVmed Inc. Common Stock,1.33,10634571.0,26585,Health Care
+LSTA,Lisata Therapeutics Inc. Common Stock,14.44,10400713.0,4503,Health Care
+HSCS,HeartSciences Inc. Common Stock,1.81,10260019.0,74867,Health Care
+FEMY,Femasys Inc. Common Stock,1.17,10127844.0,62435,Health Care
+VESI,Vesicor Therapeutics Holdings Inc. Class A Common Stock,1.03,10019031.0,50694164,Health Care
+BIVI,BioVie Inc. Class A Common Stock,0.8552,9776551.0,218266,Health Care
+ARAY,Accuray Incorporated Common Stock,3.11,9342580.0,208853,Health Care
+INAB,IN8bio Inc. Common Stock,0.8608,9303778.0,23542,Health Care
+AEMD,Aethlon Medical Inc. Common Stock,5.77,9274508.0,7842,Health Care
+MIRA,MIRA Pharmaceuticals Inc. Common Stock,0.219,9202837.0,390344,Health Care
+SINT,SiNtx Technologies Inc. Common Stock,1.2,9069889.0,9529,Health Care
+KYNB,Kyntra Bio Inc. Common Stock,2.2,8909967.0,172482,Health Care
 MDAIW,Spectral AI Inc. Warrants,0.27,8689931.0,982,Health Care
-SINT,SiNtx Technologies Inc. Common Stock,1.14,8616395.0,23072,Health Care
-BFRI,Biofrontera Inc. Common Stock,0.4799,8613725.0,59020,Health Care
-INAB,IN8bio Inc. Common Stock,0.781,8441276.0,25337,Health Care
-CALC,CalciMedica Inc. Common Stock,1.215,8377606.0,21922,Health Care
-PHIO,Phio Pharmaceuticals Corp. Common Stock,0.68,8127110.0,38810,Health Care
-VTGN,Vistagen Therapeutics Inc. Common Stock,0.1743,8050228.0,378942,Health Care
-CLRB,Cellectar Biosciences Inc.  Common Stock,0.8005,8036366.0,50922,Health Care
-CNSY,Cerenome Inc. Common Stock ,0.8084,7903674.0,119069,Health Care
-SCLX,Scilex Holding Company Common Stock,0.909,7720137.0,446732,Health Care
-TCRT,Alaunos Therapeutics Inc. Common Stock,1.83,7701297.0,14551,Health Care
-VESI,Vesicor Therapeutics Holdings Inc. Class A Common Stock,0.7634,7425756.0,8276061,Health Care
-IRIX,IRIDEX Corporation Common Stock,0.4159,7406127.0,29924,Health Care
-ARAY,Accuray Incorporated Common Stock,2.45,7359910.0,81573,Health Care
-ENSC,Ensysce Biosciences Inc. Common Stock,0.3703,7204851.0,80342,Health Care
-RKTO,Rocket One Inc. Common Stock,0.2824,7031077.0,192349,Health Care
-HIND,Vyome Holdings Inc. Common Stock,0.9999,7017826.0,55267,Health Care
-GTBP,GT Biopharma Inc. Common Stock,3.15,6732306.0,52303,Health Care
-NMTC,NeuroOne Medical Technologies Corporation Common Stock,0.7289,6637191.0,14022,Health Care
-FBLG,FibroBiologics Inc. Common Stock,0.7381,6635131.0,6535,Health Care
-JAGX,Jaguar Health Inc. Common Stock,12.25,6539528.0,410295,Health Care
-AMS,American Shared Hospital Services Common Stock,0.95,6341250.0,5544,Health Care
-CURX,Curanex Pharmaceuticals Inc Common Stock,4.01,6288546.0,2829,Health Care
-ENVB,Enveric Biosciences Inc. Common Stock,1.39,6221479.0,26384,Health Care
-VIVS,VivoSim Labs Inc. Common Stock,0.3064,6214250.0,3576852,Health Care
-DARE,Dare Bioscience Inc. Common Stock,0.3154,6203629.0,1958751,Health Care
-ACXP,Acurx Pharmaceuticals Inc. Common Stock,1.02,6179298.0,59601,Health Care
-LUCY,Innovative Eyewear Inc. Common Stock,0.707,6159570.0,27869,Health Care
-CVKD,Cadrenal Therapeutics Inc. Common Stock,1.49,6141901.0,4909,Health Care
-MTVA,MetaVia Inc. Common Stock,0.9001,6069274.0,24793,Health Care
-CNSP,CNS Pharmaceuticals Inc. Common Stock,4.1,6050366.0,12212,Health Care
-LGVN,Longeveron Inc. Class A Common Stock,1.765,5953945.0,5809,Health Care
-SNGX,Soligenix Inc. Common Stock,0.2457,5741703.0,75814,Health Care
-NAII,Natural Alternatives International Inc. Common Stock,0.889,5564412.0,1906,Health Care
-NDRA,ENDRA Life Sciences Inc. Common Stock,3.63,5444412.0,13527,Health Care
-TPST,Tempest Therapeutics Inc. Common Stock,0.2715,5428740.0,157302,Health Care
-MTEX,Mannatech Incorporated Common Stock,2.81,5424399.0,9751,Health Care
-INBS,Intelligent Bio Solutions Inc. Common Stock,1.62,5373221.0,31223,Health Care
-TRAW,Traws Pharma Inc. Common Stock,0.345,5302056.0,546546,Health Care
-SKYE,Skye Bioscience Inc. Common Stock,1.17,5175459.0,38476,Health Care
-ALZN,Alzamend Neuro Inc. Common Stock,1.02,4922237.0,13600,Health Care
-ICU,SeaStar Medical Holding Corporation Common Stock,0.9069,4830898.0,18127,Health Care
-BMRA,Biomerica Inc. Common Stock,1.05,4828916.0,8484,Health Care
-SNOA,Sonoma Pharmaceuticals Inc. Common Stock,0.95,4808513.0,31122,Health Care
-LTRN,Lantern Pharma Inc. Common Stock,0.2951,4688129.0,385152,Health Care
-CDIO,Cardio Diagnostics Holdings Inc. Common stock,1.57,4646366.0,4372,Health Care
-SILO,Silo Pharma Inc. Common Stock,2.105,4538995.0,84364,Health Care
-PULM,Pulmatrix Inc. Common Stock,1.23,4492311.0,21516,Health Care
-LIMN,Liminatus Pharma Inc. Class A Common Stock,3.18,4271532.0,55792,Health Care
-ACON,Aclarion Inc. Common Stock,1.46,4208260.0,3082,Health Care
-GRMLW,Greenland Mines Ltd Warrant,0.2742,4063427.0,5557,Health Care
-BGMS,Bio Green Med Solution Inc. Common Stock,0.6102,4041229.0,25884,Health Care
-APRE,Aprea Therapeutics Inc. Common stock,0.2817,3997643.0,88188,Health Care
-NVNO,enVVeno Medical Corporation Common Stock,5.72,3974405.0,5675,Health Care
-CELZ,Creative Medical Technology Holdings Inc. Common Stock,0.5194,3946171.0,40158,Health Care
+INTS,Intensity Therapeutics Inc. Common stock,2.59,8550043.0,27610,Health Care
+CLRB,Cellectar Biosciences Inc.  Common Stock,0.84,8432914.0,76001,Health Care
+MBRX,Moleculin Biotech Inc. Common Stock,7.775,8253419.0,67008,Health Care
+PTN,Palatin Technologies Inc. Common Stock,4.62,8227938.0,19274,Health Care
+SCLX,Scilex Holding Company Common Stock,0.9622,8171965.0,91842,Health Care
+PHIO,Phio Pharmaceuticals Corp. Common Stock,0.6833,8166550.0,78163,Health Care
+VTGN,Vistagen Therapeutics Inc. Common Stock,0.174,8036373.0,470382,Health Care
+IRIX,IRIDEX Corporation Common Stock,0.4495,8004458.0,50106,Health Care
+TCRT,Alaunos Therapeutics Inc. Common Stock,1.87,7869631.0,29653,Health Care
+BFRI,Biofrontera Inc. Common Stock,0.4378,7858072.0,205861,Health Care
+CNSY,Cerenome Inc. Common Stock ,0.8013,7834258.0,280950,Health Care
+CALC,CalciMedica Inc. Common Stock,1.11,7653615.0,107793,Health Care
+SKYA,SkyAI Inc. Common Stock,2.11,7569501.0,554216,Health Care
+RKTO,Rocket One Inc. Common Stock,0.3017,7511600.0,272645,Health Care
+ALLR,Allarity Therapeutics Inc. Common Stock,0.4602,7361869.0,2213540,Health Care
+NMTC,NeuroOne Medical Technologies Corporation Common Stock,0.7905,7198106.0,102293,Health Care
+ENSC,Ensysce Biosciences Inc. Common Stock,0.366,7121187.0,131308,Health Care
+CNSP,CNS Pharmaceuticals Inc. Common Stock,4.8,7083355.0,10599,Health Care
+FBLG,FibroBiologics Inc. Common Stock,0.751,6751096.0,41493,Health Care
+MEDS,DataMeds AI Inc. Common Stock,1.17,6698083.0,7348075,Health Care
+ACXP,Acurx Pharmaceuticals Inc. Common Stock,1.09,6603367.0,59893,Health Care
+CURX,Curanex Pharmaceuticals Inc Common Stock,4.2,6586507.0,6124,Health Care
+GTBP,GT Biopharma Inc. Common Stock,3.0,6411720.0,70584,Health Care
+HIND,Vyome Holdings Inc. Common Stock,0.912,6400898.0,36208,Health Care
+MTVA,MetaVia Inc. Common Stock,0.943,6358544.0,47026,Health Care
+LGVN,Longeveron Inc. Class A Common Stock,1.86,6274412.0,21467,Health Care
+SNGX,Soligenix Inc. Common Stock,0.267,6239457.0,329926,Health Care
+LUCY,Innovative Eyewear Inc. Common Stock,0.7133,6214457.0,53019,Health Care
+AMS,American Shared Hospital Services Common Stock,0.9266,6185055.0,6095,Health Care
+TPST,Tempest Therapeutics Inc. Common Stock,0.3032,6062593.0,30202604,Health Care
+NAII,Natural Alternatives International Inc. Common Stock,0.966,6046369.0,5595,Health Care
+SKYE,Skye Bioscience Inc. Common Stock,1.36,6015918.0,53987,Health Care
+ENVB,Enveric Biosciences Inc. Common Stock,1.335,5975305.0,38354,Health Care
+VIVS,VivoSim Labs Inc. Common Stock,0.2924,5930309.0,3944157,Health Care
+CVKD,Cadrenal Therapeutics Inc. Common Stock,1.43,5894576.0,26291,Health Care
+DARE,Dare Bioscience Inc. Common Stock,0.299,5881056.0,432132,Health Care
+BMRA,Biomerica Inc. Common Stock,1.23,5656731.0,35333,Health Care
+NDRA,ENDRA Life Sciences Inc. Common Stock,3.74,5609394.0,5669,Health Care
+TRAW,Traws Pharma Inc. Common Stock,0.359,5517211.0,873610,Health Care
+INBS,Intelligent Bio Solutions Inc. Common Stock,1.63,5406389.0,20960,Health Care
+SNOA,Sonoma Pharmaceuticals Inc. Common Stock,1.03,5213441.0,97319,Health Care
+ALZN,Alzamend Neuro Inc. Common Stock,1.03,4970495.0,30571,Health Care
+CDIO,Cardio Diagnostics Holdings Inc. Common stock,1.66,4912719.0,26951,Health Care
+ACON,Aclarion Inc. Common Stock,1.7,4900029.0,28038,Health Care
+MTEX,Mannatech Incorporated Common Stock,2.49,4806674.0,24570,Health Care
+SILO,Silo Pharma Inc. Common Stock,2.22,4786968.0,34683,Health Care
+PULM,Pulmatrix Inc. Common Stock,1.29,4711448.0,17156,Health Care
+LTRN,Lantern Pharma Inc. Common Stock,0.284,4511788.0,413443,Health Care
+ICU,SeaStar Medical Holding Corporation Common Stock,0.844,4495841.0,130547,Health Care
+CELZ,Creative Medical Technology Holdings Inc. Common Stock,0.59,4482559.0,63067,Health Care
+LIMN,Liminatus Pharma Inc. Class A Common Stock,3.23,4338694.0,32816,Health Care
+APRE,Aprea Therapeutics Inc. Common stock,0.305,4328296.0,124082,Health Care
+GRMLW,Greenland Mines Ltd Warrant,0.288,4267932.0,32038,Health Care
+JAGX,Jaguar Health Inc. Common Stock,7.71,4115899.0,218368,Health Care
+KPRX,Kiora Pharmaceuticals Inc.  Common Stock,0.924,4088134.0,322782,Health Care
+XBIO,Xenetic Biosciences Inc. Common Stock,1.74,4077135.0,98829,Health Care
+NVNO,enVVeno Medical Corporation Common Stock,5.81,4036939.0,8905,Health Care
+PCSA,Processa Pharmaceuticals Inc. Common Stock,1.41,3945520.0,64566,Health Care
 TOVX,Theriva Biologics Inc. Common Stock,0.0854,3919234.0,861986,Health Care
-PCSA,Processa Pharmaceuticals Inc. Common Stock,1.4,3917537.0,55793,Health Care
-XBIO,Xenetic Biosciences Inc. Common Stock,1.56,3655362.0,14741,Health Care
-SCNX,Scienture Holdings Inc. Common Stock,2.04,3647424.0,5550,Health Care
-MGRX,Mangoceuticals Inc. Common Stock,0.153,3400336.0,24375,Health Care
-CRIS,Curis Inc. Common Stock,0.3524,3352111.0,628367,Health Care
-SNTI,Senti Biosciences Holdings Inc. Common Stock,1.27,3298392.0,28632,Health Care
-KPRX,Kiora Pharmaceuticals Inc.  Common Stock,0.7003,3098398.0,38145,Health Care
-ISPC,iSpecimen Inc. Common Stock,3.18,3068178.0,7566,Health Care
-TNON,Tenon Medical Inc. Common Stock,1.1,2951001.0,32525,Health Care
-IMNN,Imunon Inc. Common Stock,0.4327,2807049.0,1656608,Health Care
-ERNA,Ernexa Therapeutics Inc. Common Stock,1.62,2741931.0,3223,Health Care
-GRI,GRI Bio Inc. Common Stock,1.22,2667060.0,6373,Health Care
-BIAF,bioAffinity Technologies Inc. Common Stock,1.46,2657209.0,15792,Health Care
+MGRX,Mangoceuticals Inc. Common Stock,0.175,3889274.0,672284,Health Care
+BGMS,Bio Green Med Solution Inc. Common Stock,0.5736,3798835.0,5545,Health Care
+SNTI,Senti Biosciences Holdings Inc. Common Stock,1.4,3636023.0,42626,Health Care
+SCNX,Scienture Holdings Inc. Common Stock,1.93,3450749.0,23306,Health Care
+BFRG,Bullfrog AI Holdings Inc. Common Stock,1.77,3308711.0,322217,Health Care
+ISPC,iSpecimen Inc. Common Stock,3.38,3261146.0,21499,Health Care
+TNON,Tenon Medical Inc. Common Stock,1.17,3138792.0,107382,Health Care
+PMCB,PharmaCyte  Biotech Inc. Common Stock,4.82,2728539.0,40542,Health Care
+BIAF,bioAffinity Technologies Inc. Common Stock,1.48,2693609.0,43546,Health Care
 ESLAW,Estrella Immunopharma Inc. Warrant,0.0601,2642602.0,3000,Health Care
-BIVIW,BioVie Inc. Warrant,0.2209,2525304.0,484,Health Care
-QCLS,Q/C Technologies Inc. Common Stock,0.2889,2490087.0,54862,Health Care
-AIDX,20/20 Biolabs Inc. Common Stock,0.1752,2451428.0,113740,Health Care
-ONCO,Onconetix Inc. Common Stock,2.97,2437215.0,1104508,Health Care
-DRMA,Dermata Therapeutics Inc. Common Stock,0.49,2415801.0,46475,Health Care
-PMCB,PharmaCyte  Biotech Inc. Common Stock,4.11,2326618.0,2257,Health Care
-REVB,Revelation Biosciences Inc. Common Stock,3.35,2289531.0,2059,Health Care
-LABT,Lakewood-Amedex Biotherapeutics Inc. Common Stock,0.251,2246472.0,494319,Health Care
-TVGNW,Tevogen Inc. Warrant,0.0325,2232059.0,1349945,Health Care
-NUWE,Nuwellis Inc. Common Stock,4.0,2163648.0,8967,Health Care
-GNPX,Genprex Inc. Common Stock,1.6,2135605.0,52945,Health Care
-XAIR,Beyond Air Inc. Common Stock,1.27,2115952.0,23678,Health Care
-IVF,INVO Fertility Inc. Common Stock,1.77,2111362.0,4691,Health Care
-MBIO,Mustang Bio Inc. Common Stock,0.2673,2027224.0,14796,Health Care
-BJDX,Bluejay Diagnostics Inc. Common Stock,1.81,2021786.0,27882,Health Care
-HCWB,HCW Biologics Inc. Common Stock,0.634,1990721.0,34136,Health Care
-PFSA,Profusa Inc. Common Stock,2.45,1924749.0,172893,Health Care
-DCOY,Decoy Therapeutics Inc. Common Stock,0.8012,1911088.0,7856,Health Care
-AMIX,Autonomix Medical Inc. Common Stock,0.9344,1911028.0,75728,Health Care
-KALA,KALA BIO Inc. Common Stock,2.775,1788932.0,5693,Health Care
-NXGL,NexGel Inc Common Stock,3.24,1737003.0,6267,Health Care
-JUNS,Jupiter Neurosciences Inc. Common Stock,1.31,1727263.0,6819,Health Care
-NXL,Nexalin Technology Inc. Common Stock,1.37,1694087.0,2681,Health Care
-BRTX,BioRestorative Therapies Inc. Common Stock (NV),1.22,1684976.0,13970,Health Care
-ARTL,Artelo Biosciences Inc. Common Stock,1.65,1546342.0,6370,Health Care
-SXTP,60 Degrees Pharmaceuticals Inc. Common Stock,0.343,1538225.0,42658,Health Care
-ELAB,PMGC Holdings Inc. Common Stock,1.2,1402722.0,20548,Health Care
-GOVX,GeoVax Labs Inc. Common Stock,2.29,1246797.0,210736,Health Care
-VJET,Flyte Aviation Inc. Common Stock,0.3574,1214312.0,41020,Health Care
-CODX,Co-Diagnostics Inc. Common Stock,2.22,1158349.0,121470,Health Care
-APVO,Aptevo Therapeutics Inc. Common Stock,0.3328,1153126.0,787873,Health Care
-ADGM,Adagio Medical Holdings Inc Common Stock,1.17,1150587.0,11178,Health Care
-MTNB,Matinas Biopharma Holdings Inc. Common Stock,0.86,957634.0,9000,Health Care
-XXII,22nd Century Group Inc. Common Stock,0.2846,913625.0,3056460,Health Care
-BBLG,Bone Biologics Corp Common Stock,0.259,877766.0,121130,Health Care
-SCLXW,Scilex Holding Company Warrant,0.07,594510.0,17819,Health Care
-HSCSW,HeartSciences Inc. Warrant,0.09,510167.0,6,Health Care
-OGEN,Oragenics Inc. Common Stock,0.1067,481426.0,496375,Health Care
-BFRG,Bullfrog AI Holdings Inc. Common Stock,0.219,409383.0,1689061,Health Care
-CDT,CDT Equity Inc. Common Stock,0.1989,377939.0,966552,Health Care
-VBIO,Valion Bio Inc. Common Stock,0.4727,271141.0,103094,Health Care
-LUCYW,Innovative Eyewear Inc. Series A Warrants 8/16/27,0.0251,218678.0,34071,Health Care
-BIAFW,bioAffinity Technologies Inc. Warrant,0.1199,218219.0,576,Health Care
-COCHW,Envoy Medical Inc Warrant,0.026,201357.0,101,Health Care
-BFRGW,Bullfrog AI Holdings Inc. Warrants,0.079,147677.0,29670,Health Care
+QCLS,Q/C Technologies Inc. Common Stock,0.305,2628856.0,211353,Health Care
+GRI,GRI Bio Inc. Common Stock,1.2,2623338.0,27993,Health Care
+GNPX,Genprex Inc. Common Stock,1.96,2616116.0,184802,Health Care
+IMNN,Imunon Inc. Common Stock,0.4022,2609186.0,509141,Health Care
+NUWE,Nuwellis Inc. Common Stock,4.79,2590968.0,58936,Health Care
+AIDX,20/20 Biolabs Inc. Common Stock,0.179,2504598.0,187943,Health Care
+ERNA,Ernexa Therapeutics Inc. Common Stock,1.42,2403421.0,78477,Health Care
+TVGNW,Tevogen Inc. Warrant,0.0348,2390020.0,47430,Health Care
+BIVIW,BioVie Inc. Warrant,0.206,2354969.0,1652,Health Care
+XAIR,Beyond Air Inc. Common Stock,1.4,2332546.0,26122,Health Care
+REVB,Revelation Biosciences Inc. Common Stock,3.41,2330537.0,3740,Health Care
+HCWB,HCW Biologics Inc. Common Stock,0.7321,2298749.0,15199,Health Care
+ONCO,Onconetix Inc. Common Stock,2.8,2297711.0,292441,Health Care
+MBIO,Mustang Bio Inc. Common Stock,0.3,2275223.0,28366,Health Care
+DRMA,Dermata Therapeutics Inc. Common Stock,0.448,2208733.0,61465,Health Care
+LABT,Lakewood-Amedex Biotherapeutics Inc. Common Stock,0.2459,2200827.0,442589,Health Care
+AMIX,Autonomix Medical Inc. Common Stock,1.06,2167905.0,205166,Health Care
+IVF,INVO Fertility Inc. Common Stock,1.79,2135219.0,22119,Health Care
+BJDX,Bluejay Diagnostics Inc. Common Stock,1.86,2077637.0,27635,Health Care
+DCOY,Decoy Therapeutics Inc. Common Stock,0.8317,1983839.0,24878,Health Care
+KALA,KALA BIO Inc. Common Stock,2.77,1785708.0,17406,Health Care
+NXGL,NexGel Inc Common Stock,3.28,1758447.0,35138,Health Care
+NXL,Nexalin Technology Inc. Common Stock,1.4,1731184.0,15880,Health Care
+JUNS,Jupiter Neurosciences Inc. Common Stock,1.3,1714077.0,23006,Health Care
+PFSA,Profusa Inc. Common Stock,2.06,1618361.0,63155,Health Care
+ARTL,Artelo Biosciences Inc. Common Stock,1.69,1583829.0,12796,Health Care
+BRTX,BioRestorative Therapies Inc. Common Stock (NV),1.14,1574486.0,12039,Health Care
+ELAB,PMGC Holdings Inc. Common Stock,1.23,1437790.0,25688,Health Care
+SXTP,60 Degrees Pharmaceuticals Inc. Common Stock,0.3181,1426558.0,206365,Health Care
+CAPS,Capstone Holding Corp. Common Stock,1.5,1403078.0,3937,Health Care
+GOVX,GeoVax Labs Inc. Common Stock,2.4,1306687.0,96119,Health Care
+APVO,Aptevo Therapeutics Inc. Common Stock,0.3664,1269548.0,399255,Health Care
+VJET,Flyte Aviation Inc. Common Stock,0.3602,1223825.0,143935,Health Care
+VBIO,Valion Bio Inc. Common Stock,1.95,1118520.0,68749,Health Care
+CODX,Co-Diagnostics Inc. Common Stock,2.14,1116607.0,144280,Health Care
+ADGM,Adagio Medical Holdings Inc Common Stock,1.1,1081749.0,53774,Health Care
+MTNB,Matinas Biopharma Holdings Inc. Common Stock,0.9044,1007075.0,12091,Health Care
+BBLG,Bone Biologics Corp Common Stock,0.2445,828624.0,98993,Health Care
+XXII,22nd Century Group Inc. Common Stock,0.25,802552.0,981783,Health Care
+HSCSW,HeartSciences Inc. Warrant,0.09,510167.0,7,Health Care
+SCLXW,Scilex Holding Company Warrant,0.0598,507881.0,36981,Health Care
+OGEN,Oragenics Inc. Common Stock,0.103,464732.0,260261,Health Care
+CDT,CDT Equity Inc. Common Stock,0.1865,354377.0,1312919,Health Care
+CRIS,Curis Inc. Common Stock,0.3346,265233.0,948744,Health Care
+LUCYW,Innovative Eyewear Inc. Series A Warrants 8/16/27,0.0251,218678.0,1361,Health Care
+COCHW,Envoy Medical Inc Warrant,0.0262,202906.0,25475,Health Care
+BIAFW,bioAffinity Technologies Inc. Warrant,0.0905,164711.0,270,Health Care
+BFRGW,Bullfrog AI Holdings Inc. Warrants,0.07,130853.0,17170,Health Care
 SXTPW,60 Degrees Pharmaceuticals Inc. Warrant,0.0201,90141.0,4,Health Care
-ACONW,Aclarion Inc. Warrant,0.029,83589.0,3496,Health Care
-ERNAW,Ernexa Therapeutics Inc. Warrants,0.0383,64825.0,4878,Health Care
-CINGW,Cingulate Inc. Warrants,0.0037,55363.0,13738,Health Care
-ICUCW,SeaStar Medical Holding Corporation Warrant,0.0092,49007.0,8784,Health Care
-LIMNW,Liminatus Pharma Inc. Warrants,0.0352,47282.0,371,Health Care
-APLMW,Apollomics Inc. Warrant,0.0103,29829.0,31321,Health Care
-ASBPW,Aspire-Lakewood Holdings Inc. Warrant,0.017,26745.0,8061,Health Care
+ACONW,Aclarion Inc. Warrant,0.0206,59377.0,8120,Health Care
+ERNAW,Ernexa Therapeutics Inc. Warrants,0.035,59239.0,4947,Health Care
+LIMNW,Liminatus Pharma Inc. Warrants,0.0399,53596.0,612,Health Care
+ICUCW,SeaStar Medical Holding Corporation Warrant,0.0081,43147.0,2027,Health Care
+APLMW,Apollomics Inc. Warrant,0.0104,30119.0,1302,Health Care
+CINGW,Cingulate Inc. Warrants,0.0015,22445.0,59911,Health Care
+ASBPW,Aspire-Lakewood Holdings Inc. Warrant,0.0138,21711.0,750,Health Care
+PIIIW,P3 Health Partners Inc. Warrant,0.0026,18879.0,1632200,Health Care
 CDIOW,Cardio Diagnostics Holdings Inc Warrant,0.0059,17461.0,598,Health Care
-TNONW,Tenon Medical Inc. Warrant,0.0047,12609.0,3100,Health Care
-CDTTW,CDT Equity Inc. Warrant,0.0036,6841.0,75,Health Care
-PIIIW,P3 Health Partners Inc. Warrant,0.0008,5809.0,78888,Health Care
-NXGLW,NexGel Inc Warrant,0.0079,4235.0,17452,Health Care
-REVBW,Revelation Biosciences Inc. Warrant,0.0024,1640.0,20738,Health Care
+CDTTW,CDT Equity Inc. Warrant,0.0068,12921.0,2285,Health Care
+TNONW,Tenon Medical Inc. Warrant,0.0046,12341.0,601,Health Care
+NXGLW,NexGel Inc Warrant,0.0089,4771.0,29336,Health Care
+REVBW,Revelation Biosciences Inc. Warrant,0.0031,2119.0,3251,Health Care
 BLUWU,Blue Water Acquisition Corp. III Unit.,10.45,0.0,35,Health Care
-EMIS,Emmis Acquisition Corp. Class A Ordinary Shares,10.37,0.0,10,Health Care
+EMIS,Emmis Acquisition Corp. Class A Ordinary Shares,10.37,0.0,200022,Health Care
