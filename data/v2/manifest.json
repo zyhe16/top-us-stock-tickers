@@ -2,34 +2,34 @@
   "datasetContractVersion": "v2",
   "files": {
     "data/v2/tickers.csv": {
-      "rows": 7375,
-      "sha256": "a9dcc5358f3d7dd314dd9a16f6a34a07001865b7ba07ca096d97e7bc953bb925"
+      "rows": 7348,
+      "sha256": "a80f3287811bed72156f265f3baf51b4c6cd5dbe25bb9fb12bdf0a9eafc2d7c8"
     }
   },
-  "generatedAt": "2026-12-02T10:28:40Z",
+  "generatedAt": "2026-12-03T10:29:16Z",
   "provenance": {
     "note": null,
     "status": "generated-by-updater"
   },
   "quality": {
     "missingMarketCapRows": 388,
-    "rows": 7375,
-    "sp500Rows": 503,
-    "uncategorizedIndustryRows": 795,
-    "uncategorizedSectorRows": 795,
-    "unitedStatesDomicileRows": 5513
+    "rows": 7348,
+    "sp500Rows": 502,
+    "uncategorizedIndustryRows": 788,
+    "uncategorizedSectorRows": 788,
+    "unitedStatesDomicileRows": 5489
   },
   "schemaVersion": 1,
   "sources": {
     "nasdaq": {
-      "fetchedAt": "2026-12-02T10:28:39Z",
-      "rowsFetched": 7375,
+      "fetchedAt": "2026-12-03T10:29:15Z",
+      "rowsFetched": 7348,
       "url": "https://api.nasdaq.com/api/screener/stocks"
     },
     "wikipediaSp500": {
-      "fetchedAt": "2026-12-02T10:28:40Z",
+      "fetchedAt": "2026-12-03T10:29:16Z",
       "symbolsFetched": 503,
-      "symbolsMatched": 503,
+      "symbolsMatched": 502,
       "url": "https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&action=raw"
     }
   }
