@@ -3,98 +3,98 @@
   "files": {
     "by_industry/basic_materials.csv": {
       "rows": 51,
-      "sha256": "519068caedf78475513bb33babb6337618a35bf8bc5f3efb4d49e1201da0e1ca"
+      "sha256": "c8a6080beca386997912dae402f99761edbe5657ec554935983e256e21940499"
     },
     "by_industry/consumer_discretionary.csv": {
       "rows": 729,
-      "sha256": "71934f1eaf886197987c0cbf07fb5f6a2c80e3733bb30a207b4cc4a23cdacaca"
+      "sha256": "205b1fc355dbdc4157c9a12f23975168c9e65d1dd870b089a64430c7bf8d54b3"
     },
     "by_industry/consumer_staples.csv": {
       "rows": 102,
-      "sha256": "acaa2da0df7900e2f2372a1f119ad5e5f623ff8c889f134907b0b5a3223019c6"
+      "sha256": "44e2c99d88dca537774021e3ae766962ac4eb2435b8884b00026e59676be18d1"
     },
     "by_industry/energy.csv": {
       "rows": 141,
-      "sha256": "91e0cdb45c3c1832b2185944a8593acaa7f41390a3e6ec7d382febdbf530fac4"
+      "sha256": "901082d11ddec54fe720f1ff3bc50cc96f5e7b5d17fb885010eecf8cf1b6a579"
     },
     "by_industry/finance.csv": {
-      "rows": 1519,
-      "sha256": "f08b2c33175f5ec19dcf73d2b6951de1449601d4b6e1d9bfc8cea83ba8d121f1"
+      "rows": 1518,
+      "sha256": "cbdc4edaf59e93ec23a6528365f27876be4e5d1c39fa814d1afeb0c29c73bb4e"
     },
     "by_industry/health_care.csv": {
-      "rows": 822,
-      "sha256": "0432bd7b2a43fbc85f627347a1a723a11ea762c10daa6db42c4da9ae0cbfb21b"
+      "rows": 819,
+      "sha256": "462c908de2dae7c44b988b938790f179525173abe90e18480c017cb3b9e0fb44"
     },
     "by_industry/industrials.csv": {
       "rows": 466,
-      "sha256": "d1a61b3e66915065e9e0993a617ebb60b587f48a7622c12370c5e8878527a7eb"
+      "sha256": "296900d2a768f93c884692f969f22abc441d5d857ce37e7f229a9471b1a061dd"
     },
     "by_industry/miscellaneous.csv": {
       "rows": 56,
-      "sha256": "b216785912faec5a3d0175251a0ea158933d2cf0b261957fbc3327aa087a7a66"
+      "sha256": "140feb7233bc8fd8996fb3c327e32fd77445fc3ff4926ff37738990b1284cdb2"
     },
     "by_industry/real_estate.csv": {
       "rows": 242,
-      "sha256": "9f724be308fed51501345198fcf8b450812f06395ad4d62edc6e4cba7fa9f475"
+      "sha256": "32c70c3fd96a8d4f89ed13498c7baa7ebdd3e3f42c00f0c59a9236abb756e29a"
     },
     "by_industry/technology.csv": {
-      "rows": 530,
-      "sha256": "beb3ec35b89cb209fcf82c502fabe81973307afa9cb4a7c0447f512aa0a213f0"
+      "rows": 531,
+      "sha256": "bf52740e9eb7484e74a4356c231a9c8b933f448429af23a0bbd3a9bf5214dc04"
     },
     "by_industry/telecommunications.csv": {
       "rows": 61,
-      "sha256": "e11d02274bae48e009de462cdf3d2faded4e1a13a5d81d9bdd6feb5c0ce6d091"
+      "sha256": "cc2ad81bfd719529c0491965c5bbaed90c6213b84830f47566dcc67c3b8bde6e"
     },
     "by_industry/uncategorized.csv": {
-      "rows": 596,
-      "sha256": "49d0464894eaec439062f5c03cd73507962d12c0066a1b1c53fd1cfc2fdaaacc"
+      "rows": 597,
+      "sha256": "fb1c8713f72ea49ddf19582025293e05dac17b519dee890e10884b91636b6d5c"
     },
     "by_industry/utilities.csv": {
       "rows": 151,
-      "sha256": "c76c9c7a8c1dd24a3f0b62bed8be44af55d04b1a83b24b77eadf7e121f6cb205"
+      "sha256": "3a179bea50fc96bf2252f97aefe305a3af20cc721a2a4b6d733acac1ef31effa"
     },
     "tickers/all.csv": {
-      "rows": 5466,
-      "sha256": "7f58283498f766ad29c8bc35dcd662290d0b203ff811092de4aa18e2d6451924"
+      "rows": 5464,
+      "sha256": "0b85dcc4c700a95287b8c22ee26cd46287bb5229e595532534a873646c797ef5"
     },
     "tickers/sp500.csv": {
       "rows": 503,
-      "sha256": "366cd9b0e87ff64a430350adbe5d528d9fcf1e03dac5963de193e212cb4e824a"
+      "sha256": "4216cbbd211700cd5c91a3b9d719220e715a18f83e95725cc4e3a7dce5699e31"
     },
     "tickers/top_100.csv": {
       "rows": 100,
-      "sha256": "31a4fbd4c39a4ca7f035624a07bafafa3b598c60bd37b82dbecea55fa327818c"
+      "sha256": "2f94684081ffd6c63f3ea2daca6182df5238eae585422851f01c8a9524736f61"
     },
     "tickers/top_200.csv": {
       "rows": 200,
-      "sha256": "2d296e7ce200e744e481f6e5788ecd2257b9338f85e3e9777db04bd07227dd52"
+      "sha256": "fe9bdf944afc147643dcda68b3a851c89a2a541249560ab07a4f9460ac253f4f"
     },
     "tickers/top_50.csv": {
       "rows": 50,
-      "sha256": "bdb989ae817b7dd0c50ea709108b0640a69b8ea8f5ab676db6b89078062d8dd5"
+      "sha256": "de5efb865921855fde3631510998dfd35695831284b1c15dc43d6a33e7e39a6c"
     }
   },
-  "generatedAt": "2026-12-14T10:26:40Z",
+  "generatedAt": "2026-12-15T10:26:31Z",
   "provenance": {
     "note": null,
     "status": "generated-by-updater"
   },
   "quality": {
     "missingMarketCapRows": 341,
-    "nonPositiveMarketCapRows": 920,
+    "nonPositiveMarketCapRows": 919,
     "sp500MatchRate": 1.0,
-    "uncategorizedRows": 596
+    "uncategorizedRows": 597
   },
   "schemaVersion": 1,
   "sources": {
     "nasdaq": {
-      "fetchedAt": "2026-12-14T10:26:38Z",
-      "publishedUnitedStatesRows": 5466,
-      "rowsFetched": 7325,
+      "fetchedAt": "2026-12-15T10:26:29Z",
+      "publishedUnitedStatesRows": 5464,
+      "rowsFetched": 7327,
       "url": "https://api.nasdaq.com/api/screener/stocks"
     },
     "wikipediaSp500": {
-      "fetchedAt": "2026-12-14T10:26:40Z",
+      "fetchedAt": "2026-12-15T10:26:31Z",
       "symbolsFetched": 503,
       "symbolsMatched": 503,
       "url": "https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&action=raw"

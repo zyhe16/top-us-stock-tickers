@@ -1,531 +1,532 @@
 symbol,name,price,marketCap,volume,industry
-AAPL,Apple Inc. Common Stock,338.45,4918416997900.0,41328815,Technology
-GOOGL,Alphabet Inc. Class A Common Stock,268.765,3304196910000.0,44913763,Technology
-MSFT,Microsoft Corporation Common Stock,439.86,3266485935643.0,26952547,Technology
-GOOG,Alphabet Inc. Class C Capital Stock,264.76,3254959440000.0,29698891,Technology
-NVDA,NVIDIA Corporation Common Stock,127.41,3057840000000.0,273731713,Technology
-SPCX,Space Exploration Technologies Corp. Class A Common Stock,144.88,1967624510160.0,220859817,Technology
-META,Meta Platforms Inc. Class A Common Stock,687.68,1757875984863.0,22297686,Technology
-AVGO,Broadcom Inc. Common Stock,350.705,1674135861805.0,59666364,Technology
-ANT,Anthropic PBC Class A Common Stock,121.6817,1608588545536.0,138306098,Technology
-MU,Micron Technology Inc. Common Stock,756.45,856867949279.0,43555776,Technology
-AMD,Advanced Micro Devices Inc. Common Stock,420.4,696315880784.0,24161454,Technology
-GOOGM,Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock,40.39,496554660000.0,1147523,Technology
-GOOGN,Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series B Mandatory Convertible Preferred Stock,40.02,492005880000.0,4972660,Technology
-PLTR,Palantir Technologies Inc. Class A Common Stock,179.82,433275835775.0,18636362,Technology
-PANW,Palo Alto Networks Inc. Common Stock,439.77,361051170000.0,8212423,Technology
-GE,GE Aerospace Common Stock,346.18,357725768012.0,5490331,Technology
-ORCL,Oracle Corporation Common Stock,97.17,293816427120.0,29809443,Technology
-INTC,Intel Corporation Common Stock,54.635,290385025000.0,80294830,Technology
-IBM,International Business Machines Corporation Common Stock,275.53,260409135402.0,8828518,Technology
-TXN,Texas Instruments Incorporated Common Stock,275.54,251780272871.0,7148154,Technology
-AMAT,Applied Materials Inc. Common Stock,310.21,246181862793.0,7133843,Technology
-CRWD,CrowdStrike Holdings Inc. Class A Common Stock,231.35,238428505133.0,10153943,Technology
-LRCX,Lam Research Corporation Common Stock,181.98,227324138580.0,12369577,Technology
-DELL,Dell Technologies Inc. Class C Common Stock ,300.395,187305940800.0,14608742,Technology
-KLAC,KLA Corporation Common Stock,141.97,184981576897.0,9828110,Technology
-APH,Amphenol Corporation Common Stock,74.54,184058728954.0,13040052,Technology
-GEV,GE Vernova Inc. Common Stock,685.33,181391133642.0,5273697,Technology
-QCOM,QUALCOMM Incorporated Common Stock,155.66,166556200000.0,7747626,Technology
-ADI,Analog Devices Inc. Common Stock,338.82,163540422253.0,4840944,Technology
-APP,Applovin Corporation Class A Common Stock,448.54,148611200381.0,4815351,Technology
-METAM,Meta Platforms Inc. Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock,54.48,139264023463.0,2037512,Technology
-CRM,Salesforce Inc. Common Stock,164.595,131017620000.0,10538969,Technology
-MRVL,Marvell Technology Inc. Common Stock,149.06,130903335145.0,18825658,Technology
-FTNT,Fortinet Inc. Common Stock,173.08,127163561972.0,6740704,Technology
-ADP,Automatic Data Processing Inc. Common Stock,311.26,122872820804.0,2447719,Technology
-WDC,Western Digital Corporation Common Stock,303.83,113730638820.0,5123926,Technology
-NET,Cloudflare Inc. Class A Common Stock,309.3,110850724472.0,21111471,Technology
-SNDK,Sandisk Corporation Common Stock,85.53,109530194060.0,92422560,Technology
-SNOW,Snowflake Inc. Common Stock,264.725,94295045000.0,22606798,Technology
-MSI,Motorola Solutions Inc. Common Stock,549.05,90776599757.0,1253260,Technology
-EMR,Emerson Electric Company Common Stock,154.38,84692868000.0,2558990,Technology
-SNPS,Synopsys Inc. Common Stock,435.11,83383021041.0,2622752,Technology
-CDNS,Cadence Design Systems Inc. Common Stock,300.12,82346625480.0,2141649,Technology
-ADBE,Adobe Inc. Common Stock,207.89,80910788000.0,9048908,Technology
-NOW,ServiceNow Inc. Common Stock,75.55,78420900000.0,39524722,Technology
-INTU,Intuit Inc. Common Stock,277.49,73261522350.0,3808423,Technology
-MPWR,Monolithic Power Systems Inc. Common Stock,1361.23,66384464640.0,776921,Technology
-VRT,Vertiv Holdings LLC Class A Common Stock,172.25,66326657517.0,4852352,Technology
-DDOG,Datadog Inc. Class A Common Stock,165.2,59644228434.0,18723839,Technology
-HPE,Hewlett Packard Enterprise Company Common Stock,42.14,55939365787.0,21113901,Technology
-RBLX,Roblox Corporation Class A Common Stock,71.59,51237918583.0,14069372,Technology
-COHR,Coherent Corp. Common Stock,255.74,50370210010.0,8150430,Technology
-ADSK,Autodesk Inc. Common Stock,229.35,47704800000.0,1711756,Technology
-XYZ,Block Inc. Class A Common Stock,74.66,45133612520.0,3704047,Technology
-UI,Ubiquiti Inc. Common Stock,729.36,44111317180.0,85377,Technology
-TTWO,Take-Two Interactive Software Inc. Common Stock,231.93,43420424272.0,2621199,Technology
-VEEV,Veeva Systems Inc. Class A Common Stock,264.62,43336554632.0,1292519,Technology
-ZS,Zscaler Inc. Common Stock,257.98,42341924606.0,2309083,Technology
-WDAY,Workday Inc. Class A Common Stock,164.01,39034380000.0,2464336,Technology
-STRC,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,92.17,38928424127.0,1713731,Technology
-STRF,Strategy Inc 10.00% Series A Perpetual Strife Preferred Stock,89.59,37838749241.0,703304,Technology
-P,Everpure Inc. Class A common stock,105.21,35204862457.0,3404524,Technology
-OKTA,Okta Inc. Class A Common Stock,195.46,34198606908.0,4157031,Technology
-ALAB,Astera Labs Inc. Common Stock,187.08,32698230591.0,3777798,Technology
-MCHP,Microchip Technology Incorporated Common Stock,59.47,32364979098.0,12740282,Technology
-NTAP,NetApp Inc. Common Stock,164.14,32080728686.0,1616333,Technology
-VRSN,VeriSign Inc. Common Stock,324.61,29117517000.0,760845,Technology
-MCHPP,Microchip Technology Incorporated Depositary Shares Each Representing a 1/20th Interest in a Share of 7.50% Series A Mandatory Convertible Preferred Stock,51.775,28177178288.0,28225,Technology
-CTSH,Cognizant Technology Solutions Corporation Class A Common Stock,61.4,27447668095.0,3766806,Technology
-VRSK,Verisk Analytics Inc. Common Stock,211.06,27076131172.0,3660981,Technology
-OTIS,Otis Worldwide Corporation Common Stock ,70.96,27015218002.0,2741178,Technology
-TWLO,Twilio Inc. Class A Common Stock,165.495,25607708626.0,3188441,Technology
-CBRS,Cerebras Systems Inc. Class A Common Stock,105.38,25607694498.0,6160055,Technology
-MSTR,Strategy Inc Common Stock Class A,60.17,25413076703.0,29636297,Technology
-SMCIP,Super Micro Computer Inc. Depositary Shares representing a 1/20th Interest in a Share of 7% Series A Mandatory Convertible Preferred Stock,38.37,25294554072.0,373060,Technology
-ZM,Zoom Communications Inc. Class A Common Stock,87.289,25277793686.0,2511622,Technology
-HPQ,HP Inc. Common Stock,28.375,25134960815.0,12064186,Technology
-ON,ON Semiconductor Corporation Common Stock,63.77,24824671864.0,8849594,Technology
-STRD,Strategy Inc 10.00% Series A Perpetual Stride Preferred Stock,58.24,24597932312.0,82005,Technology
-STRK,Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock,56.85,24010859408.0,59653,Technology
-IOT,Samsara Inc. Class A Common Stock,40.85,23999365155.0,4965503,Technology
-JBL,Jabil Inc. Common Stock,233.03,23996140744.0,1746499,Technology
-U,Unity Software Inc. Common Stock,52.66,23372019816.0,7228457,Technology
-CRWV,CoreWeave Inc. Class A Common Stock,40.74,22941741996.0,54404971,Technology
-HUBB,Hubbell Inc Common Stock,429.295,22681816350.0,610238,Technology
-Q,Qnity Electronics Inc. Common Stock,106.18,22196223434.0,1952401,Technology
-RBRK,Rubrik Inc. Class A Common Stock,104.23,21802181213.0,3836328,Technology
-PTC,PTC Inc. Common Stock,196.28,21399561648.0,1046892,Technology
-LSCC,Lattice Semiconductor Corporation Common Stock,149.0,21191627959.0,6093680,Technology
-GFS,GlobalFoundries Inc. Ordinary Shares,36.89,20563172265.0,3106965,Technology
-MDB,MongoDB Inc. Class A Common Stock,252.43,20322875258.0,2029003,Technology
-TOST,Toast Inc. Class A Common Stock,33.17,19271770000.0,7719338,Technology
-GEN,Gen Digital Inc. Common Stock,31.32,18581406826.0,7043374,Technology
-SWKS,Skyworks Solutions Inc. Common Stock,78.23,18372676923.0,3965216,Technology
-RDDT,Reddit Inc. Class A Common Stock,94.775,18300458356.0,3312588,Technology
-SSNC,SS&C Technologies Holdings Inc. Common Stock,75.695,17774392654.0,2131689,Technology
-MTSI,MACOM Technology Solutions Holdings Inc. Common Stock,228.73,17563619056.0,1544268,Technology
-SNX,TD SYNNEX Corporation Common Stock,219.11,17480050435.0,725382,Technology
-CW,Curtiss-Wright Corporation Common Stock,480.83,17440790776.0,369126,Technology
-LDOS,Leidos Holdings Inc. Common Stock,141.59,17273229148.0,1201866,Technology
-CRDO,Credo Technology Group Holding Ltd Ordinary Shares,88.48,16730857329.0,6802326,Technology
-TYL,Tyler Technologies Inc. Common Stock,413.63,16445731912.0,581149,Technology
-CACI,CACI International Inc. Class A Common Stock,723.1,16061377889.0,258589,Technology
-FSLR,First Solar Inc. Common Stock,144.535,15534788160.0,1812635,Technology
-DOCU,DocuSign Inc. Common Stock,81.88,15170081513.0,2570282,Technology
-SMCI,Super Micro Computer Inc. Common Stock,21.58,14226126580.0,34381498,Technology
-MANH,Manhattan Associates Inc. Common Stock,244.0,14167101892.0,1085272,Technology
-SAIL,SailPoint Inc. Common Stock,24.61,14158666077.0,10727709,Technology
-NTSK,Netskope Inc. Class A Common Stock,33.5,13955385914.0,24533753,Technology
-QNT,Quantinuum Inc. Class A Common Stock,50.62,13455608805.0,3014941,Technology
-IONQ,IonQ Inc. Common Stock,28.97,13409688527.0,27009810,Technology
-SITM,SiTime Corporation Common Stock,147.53,13370538269.0,2614742,Technology
-LOGI,Logitech International S.A. Ordinary Shares,93.51,13261452049.0,749505,Technology
-DT,Dynatrace Inc. Common Stock,45.95,13185082911.0,6636478,Technology
-FROG,JFrog Ltd. Ordinary Shares,103.92,12950771759.0,18464816,Technology
-GDDY,GoDaddy Inc. Class A Common Stock,102.86,12474315745.0,4427576,Technology
-NTNX,Nutanix Inc. Class A Common Stock,44.78,12206609486.0,4083806,Technology
-BSY,Bentley Systems Incorporated Class B Common Stock,40.15,12142894653.0,2164724,Technology
-PINS,Pinterest Inc. Class A Common Stock,20.5,11756910720.0,13312339,Technology
-PCOR,Procore Technologies Inc. Common Stock,75.27,11260299719.0,2830490,Technology
-PAYC,Paycom Software Inc. Common Stock,244.185,10996819952.0,865398,Technology
-FDS,FactSet Research Systems Inc. Common Stock,308.16,10868763139.0,476021,Technology
-TEM,Tempus AI Inc. Class A Common Stock,55.03,10828416924.0,3853761,Technology
-S,SentinelOne Inc. Class A Common Stock,31.08,10782167679.0,11862753,Technology
-GWRE,Guidewire Software Inc. Common Stock,130.01,10742898303.0,2688373,Technology
-JKHY,Jack Henry & Associates Inc. Common Stock,153.41,10680206761.0,1899460,Technology
-NXT,Nextpower Inc. Common Stock,70.07,10550827737.0,1729700,Technology
-MTCH,Match Group Inc. Common Stock,43.5,9897531684.0,3816701,Technology
-SMTC,Semtech Corporation Common Stock,104.16,9767161945.0,1378801,Technology
-HNGE,Hinge Health Inc. Class A Common Stock,115.175,9360422208.0,3251872,Technology
-PCTY,Paylocity Holding Corporation Common Stock,179.95,9350797814.0,636560,Technology
-SNAP,Snap Inc. Class A Common Stock,5.41,9340780228.0,24968640,Technology
-ZETA,Zeta Global Holdings Corp. Class A Common Stock,34.22,9090850193.0,5256852,Technology
-RMBS,Rambus Inc. Common Stock,82.66,8852554120.0,1508112,Technology
-DOCN,DigitalOcean Holdings Inc. Common Stock,74.03,8735304214.0,2544751,Technology
-ARW,Arrow Electronics Inc. Common Stock,172.46,8719148175.0,498960,Technology
-AEIS,Advanced Energy Industries Inc. Common Stock,209.96,8499598830.0,660841,Technology
-SANM,Sanmina Corporation Common Stock,159.06,8395616580.0,712947,Technology
-NAVN,Navan Inc. Class A Common Stock,32.19,8382613770.0,11061697,Technology
-FIG,Figma Inc. Class A Common Stock,15.5769,8343522675.0,14093280,Technology
-DBX,Dropbox Inc. Class A Common Stock,36.56,8173243298.0,4157972,Technology
-HUBS,HubSpot Inc. Common Stock,167.19,8164967915.0,1117674,Technology
-ESTC,Elastic N.V. Ordinary Shares,77.04,8143074226.0,5148026,Technology
-QLYS,Qualys Inc. Common Stock,232.57,8118882879.0,686093,Technology
-GTLB,GitLab Inc. Class A Common Stock,48.67,8094635346.0,3451226,Technology
-EPAM,EPAM Systems Inc. Common Stock,155.14,7915760192.0,1182851,Technology
-DUOL,Duolingo Inc. Class A Common Stock,166.37,7849047116.0,1780675,Technology
-VIAV,Viavi Solutions Inc. Common Stock,31.37,7714576967.0,5157127,Technology
-AMKR,Amkor Technology Inc. Common Stock,30.54,7568123172.0,2971422,Technology
-SLAB,Silicon Laboratories Inc. Common Stock,224.76,7503444030.0,437040,Technology
-APPF,AppFolio Inc. Class A Common Stock,204.76,7259924694.0,352195,Technology
-TTD,The Trade Desk Inc. Class A Common Stock,14.845,7020019539.0,10854306,Technology
-TTAN,ServiceTitan Inc. Class A Common Stock,71.81,6986962199.0,2440931,Technology
-YOU,Clear Secure Inc. Class A Common Stock,53.13,6975856736.0,2641698,Technology
-CVLT,Commvault Systems Inc. Common Stock,169.3,6926501656.0,665389,Technology
-AUR,Aurora Innovation Inc. Class A Common Stock,3.425,6920033910.0,42116624,Technology
-SAIC,Science Applications International Corporation Common Stock,159.83,6707749436.0,573555,Technology
-TTMI,TTM Technologies Inc. Common Stock,61.29,6458465621.0,2709943,Technology
-PSN,Parsons Corporation Common Stock,60.35,6369271589.0,829773,Technology
-BOX,Box Inc. Class A Common Stock,45.91,6345381647.0,3055609,Technology
-AVT,Avnet Inc. Common Stock,74.71,6143769379.0,1405798,Technology
-FORM,FormFactor Inc. FormFactor Inc. Common Stock,76.65,5996738888.0,1233589,Technology
-PI,Impinj Inc. Common Stock,191.95,5923496573.0,403663,Technology
-VICR,Vicor Corporation Common Stock,127.08,5864564088.0,714112,Technology
-RNG,RingCentral Inc. Class A Common Stock,67.92,5736547040.0,1164463,Technology
-VRNS,Varonis Systems Inc. Common Stock,49.58,5716503001.0,6544162,Technology
-INGM,Ingram Micro Holding Corporation Common Stock,24.74,5670828456.0,3423148,Technology
-KVYO,Klaviyo Inc. Series A Common Stock,19.86,5591828827.0,8828011,Technology
-ALGM,Allegro MicroSystems Inc. Common Stock,29.81,5559068723.0,1604675,Technology
-MRCY,Mercury Systems Inc Common Stock,91.08,5548793976.0,565433,Technology
-TENB,Tenable Holdings Inc. Common Stock,52.81,5519047571.0,4354283,Technology
-DOCS,Doximity Inc. Class A Common Stock,30.38,5420079213.0,2562602,Technology
-OCTV,Octave Intelligence plc Class B Ordinary Shares,20.18,5417074562.0,14456692,Technology
-BRZE,Braze Inc. Class A Common Stock,46.55,5340179412.0,5117466,Technology
-CRUS,Cirrus Logic Inc. Common Stock,106.62,5316291984.0,830785,Technology
-BILL,BILL Holdings Inc. Common Stock,61.75,5303277844.0,2564934,Technology
-WAY,Waystar Holding Corp. Common Stock,26.645,5126275727.0,1649974,Technology
-PLXS,Plexus Corp. Common Stock,188.43,5005430401.0,350161,Technology
-NIQ,NIQ Global Intelligence plc Ordinary Shares,16.455,4859680096.0,1255787,Technology
-PATH,UiPath Inc. Class A Common Stock,9.1,4772048081.0,27403657,Technology
-SYNA,Synaptics Incorporated Common Stock $0.001 Par Value,116.49,4627974829.0,924185,Technology
-ACIW,ACI Worldwide Inc. Common Stock,45.49,4557849443.0,1737636,Technology
-CCC,CCC Intelligent Solutions Holdings Inc. Common Stock,7.71,4556927436.0,9535515,Technology
-LFTO,Liftoff Mobile Inc. Common Stock,26.85,4549578515.0,2977122,Technology
-MGNI,Magnite Inc. Common Stock,31.15,4471877428.0,3766675,Technology
-PEGA,Pegasystems Inc. Common Stock,27.31,4469651414.0,1797170,Technology
-PL,Planet Labs PBC Class A Common Stock,11.845,4309779430.0,36150148,Technology
-MXL,MaxLinear Inc. Common Stock,43.6,3967600349.0,1214960,Technology
-APPN,Appian Corporation Class A Common Stock,55.09,3932511175.0,1066229,Technology
-AVPT,AvePoint Inc. Class A Common Stock,17.6,3697349709.0,3520228,Technology
-VSH,Vishay Intertechnology Inc. Common Stock,23.5,3604535163.0,2145436,Technology
-QTWO,Q2 Holdings Inc. Common Stock,58.175,3594141206.0,1494735,Technology
-FA,First Advantage Corporation Common Stock,20.81,3578701194.0,1859049,Technology
-DIOD,Diodes Incorporated Common Stock,77.86,3558225592.0,576058,Technology
-KD,Kyndryl Holdings Inc. Common Stock,16.23,3535351329.0,3504630,Technology
-RGTI,Rigetti Computing Inc. Common Stock,10.275,3522095510.0,15993159,Technology
-WK,Workiva Inc. Class A Common Stock,62.915,3429030261.0,2101911,Technology
-OLED,Universal Display Corporation Common Stock,75.28,3389392417.0,806430,Technology
-VIA,Via Transportation Inc. Class A Common Stock,40.89,3364915341.0,628036,Technology
-ALRM,Alarm.com Holdings Inc. Common Stock,67.52,3311797393.0,448831,Technology
-QBTS,D-Wave Quantum Inc. Common Stock,8.64,3256302790.0,21053591,Technology
-OSIS,OSI Systems Inc. Common Stock (DE),205.86,3237798194.0,222104,Technology
-APLD,Applied Digital Corporation Common Stock,10.665,3224958848.0,31428966,Technology
-INTA,Intapp Inc. Common Stock,41.69,3195595907.0,727949,Technology
-PPLI,People Incorporated Common Stock,42.45,3185624804.0,1282696,Technology
-AAOI,Applied Optoelectronics Inc. Common Stock,34.97,3174279565.0,6698854,Technology
-AGYS,Agilysys Inc. Common Stock (DE),111.16,3136468884.0,267223,Technology
-ACLS,Axcelis Technologies Inc. Common Stock,100.44,3101960335.0,290347,Technology
-PRCH,Porch Group Inc. Common Stock,23.38,3101218731.0,2717610,Technology
-FRSH,Freshworks Inc. Class A Common Stock,11.68,3063989965.0,5842687,Technology
-LIF,Life360 Inc. Common Stock,37.17,3038845244.0,771265,Technology
-CARG,CarGurus Inc. Class A Common Stock ,33.49,2993871504.0,769068,Technology
-TDC,Teradata Corporation Common Stock,32.17,2940338000.0,1194529,Technology
-IPGP,IPG Photonics Corporation Common Stock,68.75,2922434625.0,430196,Technology
-VERX,Vertex Inc. Class A Common Stock,17.52,2842931453.0,3017692,Technology
-SLNHP,Soluna Holdings Inc 9.0% Series A Cumulative Perpetual Preferred Stock ,10.98,2841927487.0,33684,Technology
-FSLY,Fastly Inc. Class A Common Stock,17.535,2826642000.0,3916526,Technology
-SPSC,SPS Commerce Inc. Common Stock,76.46,2709813202.0,310634,Technology
-ENPH,Enphase Energy Inc. Common Stock,20.28,2683333538.0,3147761,Technology
-ACMR,ACM Research Inc. Class A Common Stock,38.19,2673726124.0,1489036,Technology
-PLUS,ePlus inc. Common Stock,96.89,2517065391.0,215518,Technology
-NTCT,NetScout Systems Inc. Common Stock,34.73,2468177262.0,638400,Technology
-ONDS,Ondas Inc. Common Stock,3.985,2364067892.0,36196657,Technology
-AMPL,Amplitude Inc. Class A Common Stock,18.47,2354887247.0,2545594,Technology
-VECO,Veeco Instruments Inc. Common Stock,38.45,2350839037.0,597567,Technology
-LASR,nLIGHT Inc. Common Stock,39.39,2293841317.0,762445,Technology
-GENVR,Gen Digital Inc. Contingent Value Rights,3.865,2293012049.0,2599,Technology
-DXC,DXC Technology Company Common Stock ,14.575,2265985015.0,3089046,Technology
-POWI,Power Integrations Inc. Common Stock,40.31,2252604992.0,655820,Technology
-AXTI,AXT Inc Common Stock,33.65,2211557111.0,4246364,Technology
-PENG,Penguin Solutions Inc. Common Stock,35.83,2171894247.0,4555215,Technology
-BHE,Benchmark Electronics Inc. Common Stock,58.12,2078681619.0,340516,Technology
-RUM,RUM Group Inc. Class A Common Stock,4.015,1991328214.0,8043066,Technology
-CRCT,Cricut Inc. Class A Common Stock,9.34,1945487096.0,1252944,Technology
-AZTA,Azenta Inc.,45.81,1921341031.0,796169,Technology
-INFQ,Infleqtion Inc. Common Stock,8.43,1907261746.0,20734720,Technology
-GLOB,Globant S.A. Common Shares,43.88,1894718917.0,710421,Technology
-NVTS,Navitas Semiconductor Corporation Common Stock,6.95,1873077320.0,7638484,Technology
-HAWK,HawkEye 360 Inc. Common Stock,18.8,1867165804.0,1386502,Technology
-NLST,Netlist Inc. Common Stock,4.81,1866480043.0,1987810,Technology
-FIVN,Five9 Inc. Common Stock,24.59,1851636246.0,1241084,Technology
-EPAC,Enerpac Tool Group Corp. Common Stock,35.9,1841874092.0,537500,Technology
-NCNO,nCino Inc. Common Stock,17.36,1829518667.0,4013268,Technology
-CNXC,Concentrix Corporation Common Stock,29.71,1815442622.0,621252,Technology
-BLKB,Blackbaud Inc. Common Stock,49.07,1814553396.0,353273,Technology
-ASAN,Asana Inc. Class A Common Stock,7.66,1772941707.0,4680651,Technology
-CTS,CTS Corporation Common Stock,60.62,1727525179.0,309881,Technology
-MQ,Marqeta Inc. Class A Common Stock,16.31,1693154849.0,1958599,Technology
-UCTT,Ultra Clean Holdings Inc. Common Stock,34.8,1669013533.0,1998646,Technology
-CERT,Certara Inc. Common Stock,10.145,1547552813.0,2807792,Technology
-PRGS,Progress Software Corporation Common Stock (DE),37.11,1516841265.0,405234,Technology
-OMCL,Omnicell Inc. Common Stock ($0.001 par value),32.25,1483339847.0,781384,Technology
-PDFS,PDF Solutions Inc. Common Stock,34.18,1444153809.0,469287,Technology
-BL,BlackLine Inc. Common Stock,24.7,1410589682.0,1041866,Technology
-CXM,Sprinklr Inc. Class A Common Stock,6.005,1398081728.0,3363166,Technology
-AMBA,Ambarella Inc. Ordinary Shares,30.95,1378208576.0,1238677,Technology
-PD,PagerDuty Inc. Common Stock,16.355,1276577946.0,1505427,Technology
-SOUN,SoundHound AI Inc Class A Common Stock,2.58,1260054995.0,13883667,Technology
-QUBT,Quantum Computing Inc. Common Stock,5.465,1240182057.0,6783958,Technology
-ALKT,Alkami Technology Inc. Common Stock,11.4,1220282437.0,2158981,Technology
-BAND,Bandwidth Inc. Class A Common Stock,37.61,1217940088.0,605824,Technology
-CRSR,Corsair Gaming Inc. Common Stock,11.09,1211604181.0,1551737,Technology
-RPD,Rapid7 Inc. Common Stock,17.2,1178815210.0,2112968,Technology
-GDYN,Grid Dynamics Holdings Inc. Class A Common Stock,14.53,1167788465.0,1728086,Technology
-PLAB,Photronics Inc. Common Stock,19.64,1158704360.0,2736047,Technology
-SHLS,Shoals Technologies Group Inc. Class A Common Stock,6.77,1140554763.0,3939117,Technology
-HLIT,Harmonic Inc. Common Stock,10.41,1118557508.0,925126,Technology
-RDVT,Red Violet Inc. Common Stock ,65.75,1055362258.0,574125,Technology
-LIME,Neutron Holdings Inc. Common Stock,16.01,1046092567.0,2249216,Technology
-PUBM,PubMatic Inc. Class A Common Stock,22.77,1043748360.0,725157,Technology
-AMBQ,Ambiq Micro Inc. Common Stock,41.75,1038776406.0,252684,Technology
-EVER,EverQuote Inc. Class A Common Stock,28.98,1027982356.0,792555,Technology
-EVCM,EverCommerce Inc. Common Stock,5.76,1011652825.0,334837,Technology
-INOD,Innodata Inc. Common Stock,29.29,1007947749.0,922145,Technology
-EVLV,Evolv Technologies Holdings Inc. Class A Common Stock,5.51,999433857.0,3850399,Technology
-ICHR,Ichor Holdings Ordinary Shares,25.83,970595984.0,1320621,Technology
-SHAZ,SharonAI Holdings Inc. Class A Common Stock,25.18,968884299.0,6003336,Technology
-WOLF,Wolfspeed Inc. Common Stock New,17.81,954293247.0,1896527,Technology
-UPWK,Upwork Inc. Common Stock,7.55,949617399.0,4660990,Technology
-NANO,Forge Nano Holdings Inc. Common Stock,4.19,940354284.0,371836,Technology
-TRIP,TripAdvisor Inc. Common Stock,7.95,936720301.0,4883004,Technology
-COUR,Coursera Inc. Common Stock,3.685,933410500.0,8401484,Technology
-BMBL,Bumble Inc. Class A Common Stock,6.0,929148090.0,5233593,Technology
-NABL,N-able Inc. Common Stock,5.23,924243079.0,1489295,Technology
-OSPN,OneSpan Inc. Common Stock,24.8,914990767.0,505656,Technology
-SBET,Sharplink Inc. Common Stock,4.17,897740114.0,7253295,Technology
-AIP,Arteris Inc. Common Stock,18.05,897717905.0,817959,Technology
-NXDR,Nextdoor Holdings Inc. Class A Common Stock,2.31,893474572.0,11185964,Technology
-TASK,TaskUs Inc. Class A Common Stock,9.73,892549178.0,182673,Technology
-DJT,Trump Media & Technology Group Corp. Common Stock,3.19,888186156.0,5651676,Technology
-SCSC,ScanSource Inc. Common Stock,41.41,841660321.0,329364,Technology
-BBAI,BigBear.ai Inc. Common Stock,1.705,820771582.0,24608312,Technology
-VISN,Vistance Networks Inc. Common Stock,4.01,816374013.0,4610128,Technology
-AI,C3.ai Inc. Class A Common Stock,4.965,798271985.0,8975800,Technology
-CLMB,Climb Global Solutions Inc. Common Stock,42.63,795388963.0,333148,Technology
-INFQ.WS,Infleqtion Inc. Warrants each whole warrant exercisable for one share of Common Stock at an exercise price of $11.50 per share,3.5,791864308.0,84978,Technology
-GTM,ZoomInfo Technologies Inc Common Stock,2.665,782023252.0,5059516,Technology
-VREX,Varex Imaging Corporation Common Stock,18.2,773500000.0,1149447,Technology
-PAYS,Paysign Inc. Common Stock,13.58,772081856.0,847296,Technology
-HSTM,HealthStream Inc. Common Stock,25.18,771338159.0,390862,Technology
-MITK,Mitek Systems Inc. Common Stock,16.73,754897317.0,1907630,Technology
-SABR,Sabre Corporation Common Stock,1.845,744990227.0,11110586,Technology
-TLS,Telos Corporation Common Stock,10.0,735329710.0,2762212,Technology
-CEVA,CEVA Inc. Common Stock,25.49,727160214.0,429724,Technology
-YEXT,Yext Inc. Common Stock,7.32,725286704.0,1853519,Technology
-GEGGL,Great Elm Group Inc.  7.25% Notes due 2027,24.95,723469836.0,3424,Technology
-DSP,Viant Technology Inc. Class A Common Stock,11.13,722710144.0,465890,Technology
-CCSI,Consensus Cloud Solutions Inc. Common Stock,40.55,722088245.0,240830,Technology
-CARS,Cars.com Inc. Common Stock ,13.59,707712120.0,1367299,Technology
-LZ,LegalZoom.com Inc. Common Stock,4.275,706055469.0,2295964,Technology
-GDRX,GoodRx Holdings Inc. Class A Common Stock,1.985,683518231.0,2246988,Technology
-BKSY,BlackSky Technology Inc. Class A Common Stock,16.5,683078682.0,2041905,Technology
-VPG,Vishay Precision Group Inc. Common Stock,47.73,635784124.0,304404,Technology
-OOMA,Ooma Inc. Common Stock,21.975,610905000.0,693098,Technology
-SPT,Sprout Social Inc Class A Common Stock,10.25,603106577.0,1459324,Technology
-ARRY,Array Technologies Inc. Common Stock,3.89,600107834.0,7480031,Technology
-QMCO,Quantum Corporation Common Stock,15.12,598107782.0,6898504,Technology
-RGTIW,Rigetti Computing Inc. Warrants,1.62,555308489.0,180891,Technology
-ZIP,ZipRecruiter Inc. Class A Common Stock,6.795,554943437.0,1195031,Technology
-UMAC,Unusual Machines Inc. Common Stock,10.68,554416977.0,2385175,Technology
-BLZE,Backblaze Inc. Class A Common Stock,8.75,553000000.0,1397370,Technology
-KOPN,Kopin Corporation Common Stock,2.668,496262978.0,4272172,Technology
-IIIV,i3 Verticals Inc. Class A Common Stock,19.7,495153038.0,417392,Technology
-NRDS,NerdWallet Inc. Class A Common Stock,7.7,488155137.0,1151681,Technology
-HUYA,HUYA Inc. American depositary shares each  representing one Class A ordinary share,2.03,463583169.0,516485,Technology
-SSYS,Stratasys Ltd. Ordinary Shares (Israel),5.055,445258099.0,647882,Technology
-XMAX,XMAX Inc. Common Stock,6.69,434017938.0,894036,Technology
-LPTH,LightPath Technologies Inc. Class A Common Stock,6.065,425083878.0,1667749,Technology
-KE,Kimball Electronics Inc. Common Stock,17.56,421022792.0,264715,Technology
-DJTWW,Trump Media & Technology Group Corp. Warrants,1.485,413465969.0,38278,Technology
-INDI,indie Semiconductor Inc. Class A Common Stock,1.68,404539761.0,7603401,Technology
-RXT,Rackspace Technology Inc. Common Stock,1.515,398519017.0,3531085,Technology
-CRNC,Cerence Inc. Common Stock,8.335,387581976.0,1986216,Technology
-LAW,CS Disco Inc. Common Stock,5.74,377049860.0,640094,Technology
-NVEC,NVE Corporation Common Stock,77.19,373914458.0,107842,Technology
-IA,Innovative Solutions and Support Inc. Common Stock,20.79,372123807.0,495699,Technology
-ERII,Energy Recovery Inc. Common Stock,7.15,362956830.0,1047942,Technology
-ASUR,Asure Software Inc Common Stock,11.27,340013060.0,688269,Technology
-RCAT,Red Cat Holdings Inc. Common Stock,2.085,318915245.0,4966508,Technology
-SMRT,SmartRent Inc. Class A Common Stock,1.67,316992354.0,3009956,Technology
-MKTW,MarketWise Inc. Class A Common Stock,19.25,301947069.0,34480,Technology
-EGHT,8x8 Inc Common Stock,2.03,296172778.0,3793335,Technology
-FIRY,Firy Inc. Class A Common Stock,17.425,293381379.0,847472,Technology
-MPTI,M-tron Industries Inc. Common Stock,66.7875,290218870.0,77253,Technology
-OPTX,Syntec Optics Holdings Inc. Class A Common Stock,7.055,284174539.0,280678,Technology
-CMRC,Commerce.com Inc. Series 1 Common Stock,3.37,280898501.0,1575688,Technology
-MRAM,Everspin Technologies Inc. Common Stock,11.26,276255013.0,500488,Technology
-XPER,Xperi Inc. Common Stock ,5.6,273389099.0,1626749,Technology
-BRUN,Boost Run Inc. Class A Common Stock,3.12,262645160.0,3591358,Technology
-KDK,Kodiak AI Inc. Common Stock ,1.23,251022832.0,19084519,Technology
-RELL,Richardson Electronics Ltd. Common Stock,16.22,241300771.0,256375,Technology
-ASYS,Amtech Systems Inc. Common Stock,13.195,231019393.0,652170,Technology
-SVCO,Silvaco Group Inc. Common Stock,6.75,230829156.0,475608,Technology
-DH,Definitive Healthcare Corp. Class A Common Stock,1.585,230621191.0,4439994,Technology
-AVNW,Aviat Networks Inc. Common Stock,17.8,229865854.0,190930,Technology
-DDD,3D Systems Corporation Common Stock,1.26,228421445.0,6596272,Technology
-IMMR,Immersion Corporation Common Stock,6.87,228125502.0,1191329,Technology
-BKTI,BK Technologies Corporation Common Stock,56.97,214894030.0,74273,Technology
-RBBN,Ribbon Communications Inc. Common Stock,1.175,211905450.0,3374390,Technology
-UIS,Unisys Corporation New Common Stock,2.75,200567763.0,2659254,Technology
-MEI,Methode Electronics Inc. Common Stock,5.455,194707115.0,7245122,Technology
-GUER,Guerrilla RF Inc. Common Stock,8.83,185684021.0,94782,Technology
-GLOO,Gloo Holdings Inc. Class A Common Stock,2.025,185350358.0,3985715,Technology
-BLND,Blend Labs Inc. Class A Common Stock,0.7591,180871121.0,5693696,Technology
-QUIK,QuickLogic Corporation Common Stock,9.56,179558167.0,490070,Technology
-KLTR,Kaltura Inc. Common Stock,1.16,178735445.0,907236,Technology
-RUMBW,RUM Group Inc. Warrant,0.36,178549977.0,34683,Technology
-SUPA,Superplanet Inc. Common Stock,3.35,163056892.0,42138,Technology
-NANOW,Forge Nano Holdings Inc. Warrants,0.72,161588326.0,32957,Technology
-AEYE,AudioEye Inc. Common Stock,12.64,160333053.0,1315642,Technology
-PDYN,Palladyne AI Corp. Common Stock,3.06,157226218.0,1056207,Technology
-RDNW,RideNow Group Inc. Class B Common Stock,3.815,148923935.0,953602,Technology
-HUCK,Huckleberry.ai Inc. Class B Common Stock,3.09,145341737.0,1113208,Technology
-DMRC,Digimarc Corporation Common Stock,4.89,135395205.0,811971,Technology
-XLAB,Exascale Labs Holdings Inc. Class A Common Stock,2.0899,134453276.0,1044629,Technology
-EXFY,Expensify Inc. Class A Common Stock,1.385,127965052.0,7504296,Technology
-MOVE,Corvex Inc. Common Stock,3.2101,125641243.0,2179604,Technology
-EGAN,eGain Corporation Common Stock,4.95,124848752.0,563828,Technology
-OSS,One Stop Systems Inc. Common Stock,4.93,123434604.0,3643997,Technology
-BNAI,Brand Engagement Network Inc. Common Stock,16.01,122554661.0,1997234,Technology
-ESP,Espey Mfg. & Electronics Corp. Common Stock,40.28,122437988.0,61779,Technology
-GSIT,GSI Technology Common Stock,3.085,118767873.0,1196276,Technology
-SWMR,Swarmer Inc Common Stock,6.08,117965826.0,1100555,Technology
-GCTS,GCT Semiconductor Holding Inc. Common Stock,1.27,117108849.0,1152151,Technology
-RSSS,Research Solutions Inc Common Stock,3.145,109872648.0,360456,Technology
-TRAK,ReposiTrak Inc. Common Stock,5.77,105046797.0,1850636,Technology
-HCAT,Health Catalyst Inc Common Stock,1.31,99763662.0,223513,Technology
-ALMU,Aeluma Inc. Common Stock,4.9,94804671.0,460339,Technology
-VELO,Velo3D Inc. Common stock,2.885,93072610.0,1479568,Technology
-XRX,Xerox Holdings Corporation Common Stock,0.6648,91131326.0,13504007,Technology
-VUZI,Vuzix Corporation Common Stock,1.07,91117857.0,2490418,Technology
-CCLD,CareCloud Inc. Common Stock,2.13,90629070.0,328208,Technology
-DUOT,Duos Technologies Group Inc. Common Stock,2.635,90336930.0,1217248,Technology
-INSE,Inspired Entertainment Inc. Common Stock,3.37,88855725.0,3608914,Technology
-WYY,WidePoint Corporation Common Stock,8.52,85350054.0,155093,Technology
-LGL,LGL Group Inc. (The) Common Stock,6.58,82994520.0,4245,Technology
-ATOM,Atomera Incorporated Common Stock,2.02,78948476.0,5558734,Technology
-SLNH,Soluna Holdings Inc. Common Stock,0.2991,77415347.0,213569798,Technology
-RFIL,RF Industries Ltd. Common Stock,7.13,77344536.0,1159141,Technology
-CSPI,CSP Inc. Common Stock,7.57,76310483.0,14061,Technology
-SSTK,Shutterstock Inc. Common Stock,1.945,72132797.0,936734,Technology
-MYPS,PLAYSTUDIOS Inc.  Class A Common Stock,5.96,70340540.0,103163,Technology
-SOUNW,SoundHound AI Inc. Warrant,0.1399,68326238.0,8107,Technology
-MRLN,Merlin Inc. Common Stock,0.6567,67258511.0,1197002,Technology
-WFCF,Where Food Comes From Inc. Common Stock,13.5,66956814.0,1970,Technology
-OPTXW,Syntec Optics Holdings Inc. Warrant,1.66,66864597.0,24355,Technology
-QMLS,QumulusAI Inc. Common Stock,1.9,66208911.0,164761,Technology
-ROC,Rank One Computing Corporation Common stock,3.36,65830656.0,85239,Technology
-SOTK,Sono-Tek Corporation Common Stock,4.1364,65155481.0,37978,Technology
-FATN,FatPipe Inc. Common Stock,4.445,62801040.0,16941,Technology
-SPWR,SunPower Inc. Common Stock,6.625,61965122.0,1500542,Technology
-GEG,Great Elm Group Inc. Common Stock,1.95,60154546.0,7029,Technology
-MRDN,Meridian Holdings Inc. Common Stock,4.73,59997907.0,37677,Technology
-AISP,Airship AI Holdings Inc. Class A Common Stock,1.73,59580442.0,156537,Technology
-KULR,KULR Technology Group Inc. Common Stock,1.215,56230860.0,764275,Technology
-LINK,Interlink Electronics Inc. Common Stock,3.39,53404057.0,30048,Technology
-INVE,INVE Technologies Inc. Common Stock,2.13,50820916.0,30742,Technology
-OPXS,Optex Systems Holdings Inc. Common Stock,7.21,50180684.0,66724,Technology
-PODC,PodcastOne Inc. Common Stock,1.59,49790357.0,63536,Technology
-DTCX,Datacentrex Inc. Common Stock,1.03,48553832.0,96240,Technology
-NTWK,NetSol Technologies Inc. Common  Stock,4.0,48065188.0,40707,Technology
-TACT,TransAct Technologies Incorporated Common Stock,4.63,47865963.0,10195,Technology
-MVIS,MicroVision Inc. Common Stock,1.135,46134281.0,1822993,Technology
-AIRG,Airgain Inc. Common Stock,3.4,44926345.0,33723,Technology
-SPAI,Safe Pro Group Inc. Common Stock,2.195,44652582.0,63211,Technology
-MCHX,Marchex Inc. Class B Common Stock,0.96,42569923.0,125651,Technology
-PXLW,Pixelworks Inc.  Common Stock,6.79,40550471.0,51911,Technology
-CAST,FreeCast Inc. Class A Common Stock,0.746,37915352.0,240907,Technology
-WATT,Energous Corporation Common Stock,6.82,37696622.0,764473,Technology
-XBP,XBP Global Holdings Inc. Common Stock,2.54,36108262.0,14295,Technology
-GPUS,Hyperscale Data Inc. Common Stock,0.1357,35357366.0,21518245,Technology
-NSYS,Nortech Systems Incorporated Common Stock,12.31,35277776.0,7138,Technology
-KDKRW,Kodiak AI Inc. Warrants,0.1706,34816663.0,350,Technology
-IPWR,Ideal Power Inc. Common Stock,2.03,33627047.0,122231,Technology
-CVV,CVD Equipment Corporation Common Stock,4.76,33093676.0,87554,Technology
-AIAI,AIAI Holdings Corporation Class A Common Stock,0.4292,30406969.0,678929,Technology
-XTIA,XTI Aerospace Inc. Common Stock,0.7235,29893920.0,835811,Technology
-VERI,Veritone Inc. Common Stock,0.2368,28801749.0,12427289,Technology
-CMTL,Comtech Telecommunications Corp. Common Stock,0.938,28268756.0,345223,Technology
-IDN,Intellicheck Inc. Common Stock,1.36,27768956.0,2850915,Technology
-TYGO,Tigo Energy Inc. Common Stock,0.3407,26434362.0,6305803,Technology
-CREX,Creative Realities Inc. Common Stock,1.71,23130325.0,440257,Technology
-GOAI,Eva Live Inc. Common Stock,0.555,22829025.0,35887,Technology
-MLGO,MicroAlgo Inc. Class A Ordinary Shares,1.7806,22146143.0,28718,Technology
-AWRE,Aware Inc. Common Stock,0.99,21653020.0,12189,Technology
-HOLO,MicroCloud Hologram Inc. Ordinary Shares,0.8711,19958957.0,163875,Technology
-PAAI,Paradium.AI Inc. Common Stock,0.3595,17116030.0,302357,Technology
-MSGM,Motorsport Games Inc. Class A Common Stock,3.69,16932679.0,15713,Technology
-IDAI,T Stamp Inc. Class A Common Stock,2.94,16713685.0,31125,Technology
-BZAI,Blaize Holdings Inc. Common Stock,0.1142,16560532.0,11697289,Technology
-IPM,Intelligent Protection Management Corp. Common Stock ,1.8189,16435087.0,1552,Technology
-SKIL,Skillsoft Corp. Class A Common Stock,1.735,15928435.0,147669,Technology
-FTCI,FTC Solar Inc. Common Stock,0.8701,15917421.0,127965,Technology
-SNAL,Snail Inc. Class A Common Stock,1.74,15600170.0,32336,Technology
-AIFF,Firefly Neuroscience Inc. Common Stock,0.97,15276538.0,143828,Technology
-GCTS.WS,GCT Semiconductor Holding Inc. Warrants each whole warrant exercisable for one share of Common Stock at an exercise price of $11.50,0.1644,15159602.0,75558,Technology
-VHUB,VenHub Global Inc. Common Stock,0.1497,14657924.0,677014,Technology
-TEAD,Teads Holding Co. Common Stock,0.1406,13884678.0,134807,Technology
-ATHR,Aether Holdings Inc. Common Stock,1.09,13339484.0,40821,Technology
-VEEA,Veea Inc. Common Stock,3.25,13232424.0,1513952,Technology
-KTCC,Key Tronic Corporation Common Stock,1.14,12615111.0,102314,Technology
-VTIX,Virtuix Holdings Inc. Class A Common Stock,0.3501,12116882.0,249810,Technology
-SMSI,Smith Micro Software Inc. Common Stock,2.15,12008475.0,20058,Technology
-XRXDW,Xerox Holdings Corporation Warrants,0.083,11377708.0,159712,Technology
-DCM,DeFi Capital Markets Inc. Common Stock,3.615,10947894.0,8836,Technology
-BTLN,Brightline Interactive Inc. Common Stock,2.85,8366580.0,3645,Technology
-AISPW,Airship AI Holdings Inc. Warrants,0.2299,7917655.0,34550,Technology
-ASTI,Ascent Solar Technologies Inc. Common Stock,0.7803,7659761.0,123744,Technology
-BLIN,Bridgeline Digital Inc. Common Stock,0.6,7559927.0,200930,Technology
-CETX,Cemtrex Inc. Common Stock,1.9107,7465871.0,145007,Technology
-AUID,authID Inc. Common Stock,0.3941,6589486.0,44002225,Technology
-RAIN,Rain Enhancement Technologies Holdco Inc. Class A Common Stock,0.5509,6496151.0,36882,Technology
-XLABW,Exascale Labs Holdings Inc. Warrant,0.0998,6420612.0,328935,Technology
-EXYN,Exyn Technologies Inc. Common Stock,0.7336,5835023.0,132200,Technology
-PRSO,Peraso Inc. Common Stock,0.279,5820656.0,374021,Technology
-MOBX,Mobix Labs Inc. Class A Common Stock,1.645,5556943.0,2519962,Technology
-CDLX,Cardlytics Inc. Common Stock,0.9,5491228.0,49499,Technology
-OPNW,OpenWorld Inc. Common Stock,3.44,5445186.0,40818,Technology
-MSAI,MultiSensor AI Holdings Inc. Common Stock,2.27,5035491.0,20141,Technology
-DTST,Data Storage Corporation Common Stock,2.0038,4864701.0,16230,Technology
-AIMD,Ainos Inc. Common Stock,0.64,4841978.0,44140,Technology
-CYCU,Cycurion Inc. Common Stock,1.26,4782484.0,291589,Technology
-GXAI,Gaxos.ai Inc. Common Stock,0.3385,4655149.0,834714,Technology
-BKYI,BIO-key International Inc. Common Stock,2.25,4579085.0,64390,Technology
-CYN,Cyngn Inc. Common Stock,0.2829,4342029.0,379874,Technology
-RMSG,Real Messenger Corporation Ordinary Shares,0.268,4333204.0,98759634,Technology
-FUSE,Fusemachines Inc. Common stock,0.1326,4315429.0,2537957,Technology
-TWAV,TaoWeave Inc. Common Stock,0.9751,3780676.0,16565,Technology
-NIXX,Nixxy Inc. Common Stock,2.34,3459039.0,7294,Technology
-CXAI,CXApp Inc. Class A Common Stock,1.32,3389422.0,35060,Technology
-GYGY,Game Your Game Inc. Common Stock,0.2302,3313038.0,7894800,Technology
-YYAI,AiRWA Inc. Common Stock,0.6502,2979162.0,57836,Technology
-AMST,Amesite Inc. Common Stock,0.4298,2815126.0,17331,Technology
-UPLD,Upland Software Inc. Common Stock,0.8987,2551137.0,71967,Technology
-IVDA,Iveda Solutions Inc. Common Stock,0.1898,2534729.0,175696,Technology
-SEGG,Sports Entertainment Gaming Global Corporation Common Stock,0.5954,2504090.0,231832,Technology
-DAIC,CID HoldCo Inc. Common Stock,0.361,1944641.0,237544,Technology
-PARA,Parabolic Technologies Inc. Class A Common Stock,2.0702,1818764.0,107151,Technology
-VWAV,VisionWave Holdings Inc. Common Stock,1.33,1472310.0,539118,Technology
-KUST,Kustom Entertainment Inc. Common Stock,2.21,1438637.0,3281,Technology
-CHGA,Change Agents Corporation Common Stock,0.7375,1328529.0,287033,Technology
-BZAIW,Blaize Holdings Inc. Warrants,0.009,1305121.0,15708,Technology
-ONFO,Onfolio Holdings Inc. Common Stock,0.4812,1202638.0,189474,Technology
+AAPL,Apple Inc. Common Stock,332.63,4833839698660.0,46800344,Technology
+GOOGL,Alphabet Inc. Class A Common Stock,266.6,3277580400000.0,33533637,Technology
+GOOG,Alphabet Inc. Class C Capital Stock,263.0,3233322000000.0,19706384,Technology
+MSFT,Microsoft Corporation Common Stock,428.1769,3179724962072.0,27139950,Technology
+NVDA,NVIDIA Corporation Common Stock,123.55,2965200000000.0,213387708,Technology
+SPCX,Space Exploration Technologies Corp. Class A Common Stock,146.86,1994515016304.0,109517628,Technology
+META,Meta Platforms Inc. Class A Common Stock,659.07,1684741922615.0,16390645,Technology
+AVGO,Broadcom Inc. Common Stock,348.11,1661748292305.0,36493374,Technology
+ANT,Anthropic PBC Class A Common Stock,123.1,1627337964176.0,153819189,Technology
+MU,Micron Technology Inc. Common Stock,738.97,837067497493.0,42083412,Technology
+AMD,Advanced Micro Devices Inc. Common Stock,408.435,676498041788.0,22604142,Technology
+GOOGM,Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock,40.14,493481160000.0,1256962,Technology
+GOOGN,Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series B Mandatory Convertible Preferred Stock,39.9,490530600000.0,553163,Technology
+PLTR,Palantir Technologies Inc. Class A Common Stock,175.9,423830605677.0,16934166,Technology
+PANW,Palo Alto Networks Inc. Common Stock,430.14,353144940000.0,6007046,Technology
+GE,GE Aerospace Common Stock,338.51,349799958778.0,5557550,Technology
+ORCL,Oracle Corporation Common Stock,98.625,298215963000.0,69105148,Technology
+INTC,Intel Corporation Common Stock,51.82,275423300000.0,88454240,Technology
+IBM,International Business Machines Corporation Common Stock,270.675,255820573893.0,4969065,Technology
+TXN,Texas Instruments Incorporated Common Stock,261.8,239225068729.0,6763988,Technology
+CRWD,CrowdStrike Holdings Inc. Class A Common Stock,227.24,234192753432.0,7594058,Technology
+AMAT,Applied Materials Inc. Common Stock,297.04,233808373690.0,7757383,Technology
+LRCX,Lam Research Corporation Common Stock,174.44,217905389240.0,11437756,Technology
+GEV,GE Vernova Inc. Common Stock,703.87,186298246445.0,3835376,Technology
+DELL,Dell Technologies Inc. Class C Common Stock ,298.53,186143053337.0,8291202,Technology
+APH,Amphenol Corporation Common Stock,72.74,179614058815.0,13100211,Technology
+KLAC,KLA Corporation Common Stock,135.3,176290817456.0,11741831,Technology
+QCOM,QUALCOMM Incorporated Common Stock,148.34,158723800000.0,8977276,Technology
+ADI,Analog Devices Inc. Common Stock,326.71,157695210891.0,3656098,Technology
+APP,Applovin Corporation Class A Common Stock,431.93,143107940831.0,5833684,Technology
+METAM,Meta Platforms Inc. Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock,52.59,134432727495.0,2391138,Technology
+CRM,Salesforce Inc. Common Stock,164.44,130894240000.0,7589567,Technology
+MRVL,Marvell Technology Inc. Common Stock,147.53,129559701020.0,21500500,Technology
+FTNT,Fortinet Inc. Common Stock,168.36,123695731995.0,5243372,Technology
+ADP,Automatic Data Processing Inc. Common Stock,308.45,121763546800.0,1961843,Technology
+WDC,Western Digital Corporation Common Stock,315.435,118074660357.0,6916211,Technology
+NET,Cloudflare Inc. Class A Common Stock,311.46,111624851742.0,7733876,Technology
+SNDK,Sandisk Corporation Common Stock,86.2,110388199789.0,102262744,Technology
+SNOW,Snowflake Inc. Common Stock,278.23,99105526000.0,8418628,Technology
+MSI,Motorola Solutions Inc. Common Stock,554.17,91623109530.0,838518,Technology
+SNPS,Synopsys Inc. Common Stock,453.42,86891888029.0,3038564,Technology
+EMR,Emerson Electric Company Common Stock,154.445,84796012669.0,3692710,Technology
+CDNS,Cadence Design Systems Inc. Common Stock,305.6,83850222400.0,2474023,Technology
+NOW,ServiceNow Inc. Common Stock,78.0,80964000000.0,22871260,Technology
+ADBE,Adobe Inc. Common Stock,204.96,79770432000.0,5186021,Technology
+INTU,Intuit Inc. Common Stock,276.06,72883980900.0,2725540,Technology
+VRT,Vertiv Holdings LLC Class A Common Stock,170.56,65675905406.0,4331881,Technology
+DDOG,Datadog Inc. Class A Common Stock,176.0,63543487920.0,6119511,Technology
+MPWR,Monolithic Power Systems Inc. Common Stock,1287.72,62799528960.0,744202,Technology
+HPE,Hewlett Packard Enterprise Company Common Stock,41.43,54996865794.0,19775040,Technology
+RBLX,Roblox Corporation Class A Common Stock,70.46,50429162500.0,12272539,Technology
+COHR,Coherent Corp. Common Stock,252.08,49649341282.0,8417091,Technology
+ADSK,Autodesk Inc. Common Stock,225.78,46962240000.0,1337377,Technology
+XYZ,Block Inc. Class A Common Stock,73.38,44359824360.0,3397463,Technology
+UI,Ubiquiti Inc. Common Stock,730.665,44190242908.0,56378,Technology
+VEEV,Veeva Systems Inc. Class A Common Stock,265.22,43434816037.0,1460296,Technology
+ZS,Zscaler Inc. Common Stock,253.67,41634529866.0,1592747,Technology
+STRC,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,93.51,39494379301.0,1806293,Technology
+TTWO,Take-Two Interactive Software Inc. Common Stock,210.07,39327937424.0,5056931,Technology
+WDAY,Workday Inc. Class A Common Stock,163.11,38820180000.0,1510396,Technology
+STRF,Strategy Inc 10.00% Series A Perpetual Strife Preferred Stock,91.57,38675011363.0,286219,Technology
+P,Everpure Inc. Class A common stock,107.2,35870746653.0,2411597,Technology
+OKTA,Okta Inc. Class A Common Stock,196.3,34345577284.0,2311782,Technology
+ALAB,Astera Labs Inc. Common Stock,184.33,32217579885.0,4339120,Technology
+NTAP,NetApp Inc. Common Stock,164.81,32211678413.0,1149002,Technology
+MCHP,Microchip Technology Incorporated Common Stock,56.64,30824826233.0,13846892,Technology
+VRSN,VeriSign Inc. Common Stock,328.19,29438643000.0,716291,Technology
+MCHPP,Microchip Technology Incorporated Depositary Shares Each Representing a 1/20th Interest in a Share of 7.50% Series A Mandatory Convertible Preferred Stock,50.02,27222065823.0,91014,Technology
+VRSK,Verisk Analytics Inc. Common Stock,211.85,27177477441.0,1895706,Technology
+CTSH,Cognizant Technology Solutions Corporation Class A Common Stock,60.63,27103454668.0,4792760,Technology
+OTIS,Otis Worldwide Corporation Common Stock ,69.825,26583111570.0,3094176,Technology
+TWLO,Twilio Inc. Class A Common Stock,169.237,26186723374.0,2858385,Technology
+ZM,Zoom Communications Inc. Class A Common Stock,86.85,25150664822.0,2410699,Technology
+MSTR,Strategy Inc Common Stock Class A,59.06,24944263089.0,23039912,Technology
+STRD,Strategy Inc 10.00% Series A Perpetual Stride Preferred Stock,58.98,24910474721.0,231602,Technology
+SMCIP,Super Micro Computer Inc. Depositary Shares representing a 1/20th Interest in a Share of 7% Series A Mandatory Convertible Preferred Stock,37.74,24879240831.0,65658,Technology
+CBRS,Cerebras Systems Inc. Class A Common Stock,102.02,24791203195.0,5313104,Technology
+STRK,Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock,57.8,24412096285.0,94383,Technology
+HPQ,HP Inc. Common Stock,27.515,24373161121.0,11360482,Technology
+JBL,Jabil Inc. Common Stock,233.42,23958638452.0,1237609,Technology
+IOT,Samsara Inc. Class A Common Stock,40.66,23887740201.0,3748045,Technology
+ON,ON Semiconductor Corporation Common Stock,60.95,23726889605.0,7403827,Technology
+HUBB,Hubbell Inc Common Stock,423.8011,22391545952.0,459960,Technology
+CRWV,CoreWeave Inc. Class A Common Stock,39.56,22277253641.0,55149204,Technology
+U,Unity Software Inc. Common Stock,49.63,22027218828.0,10933085,Technology
+LSCC,Lattice Semiconductor Corporation Common Stock,153.6,21845866138.0,9602592,Technology
+Q,Qnity Electronics Inc. Common Stock,102.77,21483385593.0,1454429,Technology
+PTC,PTC Inc. Common Stock,196.4,21412644730.0,1221850,Technology
+RBRK,Rubrik Inc. Class A Common Stock,99.4825,20809128778.0,2978242,Technology
+MDB,MongoDB Inc. Class A Common Stock,257.375,20720992036.0,2094229,Technology
+GFS,GlobalFoundries Inc. Ordinary Shares,35.745,19924927964.0,2776375,Technology
+TOST,Toast Inc. Class A Common Stock,32.435,18844735000.0,7086170,Technology
+GEN,Gen Digital Inc. Common Stock,30.995,18388592100.0,7009569,Technology
+RDDT,Reddit Inc. Class A Common Stock,94.08,18166258212.0,3719521,Technology
+SWKS,Skyworks Solutions Inc. Common Stock,77.03,18090851379.0,3059296,Technology
+MTSI,MACOM Technology Solutions Holdings Inc. Common Stock,231.39,17767873971.0,1229002,Technology
+SSNC,SS&C Technologies Holdings Inc. Common Stock,75.0,17611195575.0,1401288,Technology
+CW,Curtiss-Wright Corporation Common Stock,483.93,17553234782.0,324772,Technology
+SNX,TD SYNNEX Corporation Common Stock,217.96,17388306298.0,726257,Technology
+LDOS,Leidos Holdings Inc. Common Stock,140.04,17084137368.0,945567,Technology
+TYL,Tyler Technologies Inc. Common Stock,411.09,16344742721.0,523479,Technology
+CACI,CACI International Inc. Class A Common Stock,722.53,16048717143.0,247087,Technology
+CRDO,Credo Technology Group Holding Ltd Ordinary Shares,83.69,15825106802.0,6135614,Technology
+FSLR,First Solar Inc. Common Stock,143.28,15399899315.0,1850439,Technology
+DOCU,DocuSign Inc. Common Stock,80.7,14951460407.0,2622165,Technology
+SAIL,SailPoint Inc. Common Stock,24.32,13991822796.0,4743957,Technology
+SMCI,Super Micro Computer Inc. Common Stock,21.19,13969027907.0,24933002,Technology
+MANH,Manhattan Associates Inc. Common Stock,240.03,13936596177.0,432011,Technology
+NTSK,Netskope Inc. Class A Common Stock,32.83,13676278196.0,10850479,Technology
+QNT,Quantinuum Inc. Class A Common Stock,50.785,13499468455.0,1888862,Technology
+DT,Dynatrace Inc. Common Stock,46.43,13322816095.0,3341061,Technology
+IONQ,IonQ Inc. Common Stock,28.41,13150474665.0,19927129,Technology
+LOGI,Logitech International S.A. Ordinary Shares,92.14,13067160644.0,988435,Technology
+FROG,JFrog Ltd. Ordinary Shares,104.23,12989404738.0,2387925,Technology
+SITM,SiTime Corporation Common Stock,140.97,12776010165.0,1086965,Technology
+NTNX,Nutanix Inc. Class A Common Stock,44.52,12135735916.0,2947757,Technology
+BSY,Bentley Systems Incorporated Class B Common Stock,39.84,12049138804.0,2984306,Technology
+GDDY,GoDaddy Inc. Class A Common Stock,102.05,11614296315.0,3125231,Technology
+GWRE,Guidewire Software Inc. Common Stock,136.02,11239512554.0,1252699,Technology
+PINS,Pinterest Inc. Class A Common Stock,19.57,11223548429.0,10481687,Technology
+PCOR,Procore Technologies Inc. Common Stock,74.16,11094245080.0,2018325,Technology
+NXT,Nextpower Inc. Common Stock,72.26,10880588159.0,1960912,Technology
+TEM,Tempus AI Inc. Class A Common Stock,54.82,10787094599.0,2749854,Technology
+PAYC,Paycom Software Inc. Common Stock,239.205,10772546703.0,675245,Technology
+JKHY,Jack Henry & Associates Inc. Common Stock,153.28,10671156329.0,974909,Technology
+FDS,FactSet Research Systems Inc. Common Stock,300.13,10585546083.0,563041,Technology
+S,SentinelOne Inc. Class A Common Stock,30.325,10520245652.0,8518751,Technology
+SMTC,Semtech Corporation Common Stock,107.04,10037221722.0,1685722,Technology
+MTCH,Match Group Inc. Common Stock,42.29,9622221033.0,3168927,Technology
+HNGE,Hinge Health Inc. Class A Common Stock,117.49,9548565272.0,1747290,Technology
+SNAP,Snap Inc. Class A Common Stock,5.365,9263084274.0,28220352,Technology
+PCTY,Paylocity Holding Corporation Common Stock,176.13,9152297966.0,670657,Technology
+DOCN,DigitalOcean Holdings Inc. Common Stock,75.46,8904039660.0,1996290,Technology
+ZETA,Zeta Global Holdings Corp. Class A Common Stock,33.29,8843787344.0,2502609,Technology
+RMBS,Rambus Inc. Common Stock,80.07,8575175519.0,1205292,Technology
+ARW,Arrow Electronics Inc. Common Stock,166.835,8434762181.0,429986,Technology
+AEIS,Advanced Energy Industries Inc. Common Stock,207.2,8387868535.0,516847,Technology
+HUBS,HubSpot Inc. Common Stock,171.435,8372278692.0,1496635,Technology
+NAVN,Navan Inc. Class A Common Stock,31.08,8210506755.0,3540825,Technology
+DBX,Dropbox Inc. Class A Common Stock,36.67,8197834567.0,4432198,Technology
+SANM,Sanmina Corporation Common Stock,154.36,8147537881.0,1017721,Technology
+QLYS,Qualys Inc. Common Stock,232.44,8114344655.0,644752,Technology
+ESTC,Elastic N.V. Ordinary Shares,76.49,8084939610.0,1775295,Technology
+FIG,Figma Inc. Class A Common Stock,15.025,8047906079.0,13588390,Technology
+GTLB,GitLab Inc. Class A Common Stock,47.41,7885076264.0,2439603,Technology
+EPAM,EPAM Systems Inc. Common Stock,152.34,7772894854.0,1257680,Technology
+VIAV,Viavi Solutions Inc. Common Stock,31.07,7640800331.0,3189698,Technology
+DUOL,Duolingo Inc. Class A Common Stock,161.31,7610325121.0,533654,Technology
+SLAB,Silicon Laboratories Inc. Common Stock,224.85,7506448613.0,468188,Technology
+AMKR,Amkor Technology Inc. Common Stock,29.67,7352528308.0,2663996,Technology
+APPF,AppFolio Inc. Class A Common Stock,203.46,7213832185.0,238647,Technology
+TTAN,ServiceTitan Inc. Class A Common Stock,72.45,7049232855.0,1235085,Technology
+AUR,Aurora Innovation Inc. Class A Common Stock,3.47,7010954064.0,20437161,Technology
+TTD,The Trade Desk Inc. Class A Common Stock,14.62,6913619782.0,10067405,Technology
+YOU,Clear Secure Inc. Class A Common Stock,51.685,6786131290.0,2117912,Technology
+CVLT,Commvault Systems Inc. Common Stock,163.71,6697800273.0,542925,Technology
+SAIC,Science Applications International Corporation Common Stock,155.82,6539457656.0,426985,Technology
+TTMI,TTM Technologies Inc. Common Stock,59.93,6315154914.0,1613833,Technology
+PSN,Parsons Corporation Common Stock,59.71,6301726704.0,1129038,Technology
+BOX,Box Inc. Class A Common Stock,45.36,6269364224.0,2828405,Technology
+AVT,Avnet Inc. Common Stock,72.44,5957096156.0,1007432,Technology
+PI,Impinj Inc. Common Stock,190.36,5874429839.0,359453,Technology
+INGM,Ingram Micro Holding Corporation Common Stock,25.2,5776268274.0,3386802,Technology
+VRNS,Varonis Systems Inc. Common Stock,49.72,5732644801.0,4968187,Technology
+RNG,RingCentral Inc. Class A Common Stock,67.85,5730634815.0,1190731,Technology
+VICR,Vicor Corporation Common Stock,124.15,5729348690.0,434190,Technology
+FORM,FormFactor Inc. FormFactor Inc. Common Stock,72.92,5704921066.0,1150925,Technology
+KVYO,Klaviyo Inc. Series A Common Stock,19.53,5498913242.0,8720420,Technology
+TENB,Tenable Holdings Inc. Common Stock,52.15,5450072539.0,5345133,Technology
+OCTV,Octave Intelligence plc Class B Ordinary Shares,20.21,5425127695.0,3004423,Technology
+MRCY,Mercury Systems Inc Common Stock,88.985,5421161967.0,376059,Technology
+BRZE,Braze Inc. Class A Common Stock,46.67,5353945717.0,8012558,Technology
+CRUS,Cirrus Logic Inc. Common Stock,106.38,5304325092.0,650575,Technology
+BILL,BILL Holdings Inc. Common Stock,61.665,5295977785.0,1633180,Technology
+ALGM,Allegro MicroSystems Inc. Common Stock,28.23,5264425027.0,1312697,Technology
+WAY,Waystar Holding Corp. Common Stock,26.91,5177259517.0,2022695,Technology
+DOCS,Doximity Inc. Class A Common Stock,28.64,5109646763.0,3254523,Technology
+PLXS,Plexus Corp. Common Stock,184.82,4909534823.0,265071,Technology
+PATH,UiPath Inc. Class A Common Stock,9.195,4821866165.0,32554836,Technology
+LFTO,Liftoff Mobile Inc. Common Stock,27.92,4730883879.0,2606825,Technology
+NIQ,NIQ Global Intelligence plc Ordinary Shares,15.91,4698724420.0,1194103,Technology
+SYNA,Synaptics Incorporated Common Stock $0.001 Par Value,116.005,4608706499.0,868789,Technology
+CCC,CCC Intelligent Solutions Holdings Inc. Common Stock,7.72,4562837848.0,12696454,Technology
+PEGA,Pegasystems Inc. Common Stock,27.41,4486017768.0,1598935,Technology
+ACIW,ACI Worldwide Inc. Common Stock,44.44,4452645180.0,1155788,Technology
+MGNI,Magnite Inc. Common Stock,30.445,4370668003.0,3310973,Technology
+PL,Planet Labs PBC Class A Common Stock,11.77,4320813009.0,14900534,Technology
+APPN,Appian Corporation Class A Common Stock,55.75,3979624216.0,926575,Technology
+MXL,MaxLinear Inc. Common Stock,42.57,3873870341.0,1320602,Technology
+AVPT,AvePoint Inc. Class A Common Stock,17.55,3686845874.0,2605319,Technology
+QTWO,Q2 Holdings Inc. Common Stock,58.43,3609895499.0,833620,Technology
+VSH,Vishay Intertechnology Inc. Common Stock,22.765,3491797573.0,1791005,Technology
+FA,First Advantage Corporation Common Stock,20.3,3490996359.0,1869562,Technology
+WK,Workiva Inc. Class A Common Stock,64.025,3489528133.0,1177798,Technology
+VIA,Via Transportation Inc. Class A Common Stock,41.93,3450498906.0,780448,Technology
+DIOD,Diodes Incorporated Common Stock,75.35,3443517831.0,413583,Technology
+RGTI,Rigetti Computing Inc. Common Stock,9.955,3412404944.0,18079596,Technology
+KD,Kyndryl Holdings Inc. Common Stock,15.66,3411189267.0,2296316,Technology
+ALRM,Alarm.com Holdings Inc. Common Stock,67.56,3313759358.0,286001,Technology
+OLED,Universal Display Corporation Common Stock,72.74,3275031939.0,537512,Technology
+INTA,Intapp Inc. Common Stock,42.59,3264582146.0,860582,Technology
+QBTS,D-Wave Quantum Inc. Common Stock,8.615,3246880618.0,14150574,Technology
+OSIS,OSI Systems Inc. Common Stock (DE),201.57,3170324405.0,178883,Technology
+APLD,Applied Digital Corporation Common Stock,10.33,3123659156.0,26357426,Technology
+PPLI,People Incorporated Common Stock,41.59,3121086822.0,807212,Technology
+AGYS,Agilysys Inc. Common Stock (DE),109.33,3084833961.0,225160,Technology
+AAOI,Applied Optoelectronics Inc. Common Stock,32.95,3078279514.0,8382510,Technology
+PRCH,Porch Group Inc. Common Stock,23.16,3072037032.0,1164073,Technology
+LIF,Life360 Inc. Common Stock,37.44,3060919181.0,811676,Technology
+ACLS,Axcelis Technologies Inc. Common Stock,98.18,3032163139.0,367230,Technology
+FRSH,Freshworks Inc. Class A Common Stock,11.26,2953812244.0,3863027,Technology
+CARG,CarGurus Inc. Class A Common Stock ,32.46,2901793641.0,528026,Technology
+TDC,Teradata Corporation Common Stock,31.12,2844368000.0,2350413,Technology
+IPGP,IPG Photonics Corporation Common Stock,66.81,2839968833.0,379048,Technology
+SPSC,SPS Commerce Inc. Common Stock,79.47,2816490389.0,483154,Technology
+FSLY,Fastly Inc. Class A Common Stock,17.29,2787148000.0,4389871,Technology
+VERX,Vertex Inc. Class A Common Stock,17.15,2782892376.0,821554,Technology
+SLNHP,Soluna Holdings Inc 9.0% Series A Cumulative Perpetual Preferred Stock ,10.465,2708631253.0,27713,Technology
+ENPH,Enphase Energy Inc. Common Stock,19.98,2643639254.0,3336751,Technology
+ACMR,ACM Research Inc. Class A Common Stock,36.33,2543505370.0,816175,Technology
+PLUS,ePlus inc. Common Stock,96.84,2515766462.0,178241,Technology
+NTCT,NetScout Systems Inc. Common Stock,34.7,2466045234.0,484949,Technology
+AMPL,Amplitude Inc. Class A Common Stock,18.46,2353612268.0,2359157,Technology
+VECO,Veeco Instruments Inc. Common Stock,38.0,2323325966.0,648487,Technology
+POWI,Power Integrations Inc. Common Stock,40.36,2255399094.0,1003980,Technology
+LASR,nLIGHT Inc. Common Stock,38.34,2232695509.0,395517,Technology
+DXC,DXC Technology Company Common Stock ,14.32,2226339994.0,2026026,Technology
+ONDS,Ondas Inc. Common Stock,3.7,2194994027.0,37711791,Technology
+PENG,Penguin Solutions Inc. Common Stock,35.44,2148253757.0,1942722,Technology
+AXTI,AXT Inc Common Stock,32.395,2129075561.0,4498171,Technology
+BHE,Benchmark Electronics Inc. Common Stock,56.64,2025748914.0,393537,Technology
+RUM,RUM Group Inc. Class A Common Stock,4.035,2001247658.0,2817751,Technology
+CRCT,Cricut Inc. Class A Common Stock,9.595,1998602643.0,865062,Technology
+GENVR,Gen Digital Inc. Contingent Value Rights,3.31,1963743825.0,15039,Technology
+AZTA,Azenta Inc.,46.17,1936439978.0,661908,Technology
+INFQ,Infleqtion Inc. Common Stock,8.475,1917442859.0,5863952,Technology
+HAWK,HawkEye 360 Inc. Common Stock,19.2,1906892736.0,1471452,Technology
+NLST,Netlist Inc. Common Stock,4.8,1862599627.0,1582074,Technology
+NCNO,nCino Inc. Common Stock,17.64,1859027033.0,2111396,Technology
+FIVN,Five9 Inc. Common Stock,24.635,1855024763.0,733258,Technology
+GLOB,Globant S.A. Common Shares,42.5,1835131130.0,777335,Technology
+BLKB,Blackbaud Inc. Common Stock,49.61,1834521989.0,329248,Technology
+NVTS,Navitas Semiconductor Corporation Common Stock,6.64,1789529986.0,6668698,Technology
+EPAC,Enerpac Tool Group Corp. Common Stock,34.68,1779281156.0,319541,Technology
+ASAN,Asana Inc. Class A Common Stock,7.66,1772941707.0,3606755,Technology
+CNXC,Concentrix Corporation Common Stock,27.99,1710341266.0,795604,Technology
+MQ,Marqeta Inc. Class A Common Stock,16.325,1694712012.0,1285649,Technology
+CTS,CTS Corporation Common Stock,58.72,1673379718.0,290254,Technology
+UCTT,Ultra Clean Holdings Inc. Common Stock,34.6,1659421501.0,794765,Technology
+OMCL,Omnicell Inc. Common Stock ($0.001 par value),33.48,1539913738.0,592707,Technology
+CERT,Certara Inc. Common Stock,9.965,1520095001.0,3703550,Technology
+PRGS,Progress Software Corporation Common Stock (DE),37.01,1512753846.0,426045,Technology
+PDFS,PDF Solutions Inc. Common Stock,33.63,1420915524.0,354436,Technology
+BL,BlackLine Inc. Common Stock,24.705,1410875226.0,1470718,Technology
+CXM,Sprinklr Inc. Class A Common Stock,6.005,1398081728.0,2564071,Technology
+AMBA,Ambarella Inc. Ordinary Shares,29.7,1322545871.0,1494150,Technology
+PD,PagerDuty Inc. Common Stock,16.72,1305067762.0,1313461,Technology
+ALKT,Alkami Technology Inc. Common Stock,11.925,1276479654.0,1742871,Technology
+RPD,Rapid7 Inc. Common Stock,18.62,1276136000.0,3112936,Technology
+QUBT,Quantum Computing Inc. Common Stock,5.285,1199334341.0,7111651,Technology
+SOUN,SoundHound AI Inc Class A Common Stock,2.45,1196563852.0,15357608,Technology
+GDYN,Grid Dynamics Holdings Inc. Class A Common Stock,14.76,1186273761.0,812184,Technology
+CRSR,Corsair Gaming Inc. Common Stock,10.74,1173365997.0,1136184,Technology
+BAND,Bandwidth Inc. Class A Common Stock,36.12,1169688805.0,547059,Technology
+EVCM,EverCommerce Inc. Common Stock,6.41,1125815036.0,266219,Technology
+SHLS,Shoals Technologies Group Inc. Class A Common Stock,6.595,1111072181.0,4334352,Technology
+PLAB,Photronics Inc. Common Stock,18.76,1106786853.0,1915039,Technology
+HLIT,Harmonic Inc. Common Stock,10.21,1097067451.0,552007,Technology
+RDVT,Red Violet Inc. Common Stock ,65.94,1058411974.0,257573,Technology
+LIME,Neutron Holdings Inc. Common Stock,15.98,1044132369.0,1789066,Technology
+NANO,Forge Nano Holdings Inc. Common Stock,4.62,1036858423.0,541198,Technology
+PUBM,PubMatic Inc. Class A Common Stock,22.38,1025871247.0,598481,Technology
+AMBQ,Ambiq Micro Inc. Common Stock,40.63,1010909829.0,262134,Technology
+INOD,Innodata Inc. Common Stock,29.35,1010012510.0,1056994,Technology
+EVER,EverQuote Inc. Class A Common Stock,28.4,1007408520.0,369453,Technology
+ICHR,Ichor Holdings Ordinary Shares,25.71,966086827.0,1026985,Technology
+WOLF,Wolfspeed Inc. Common Stock New,18.025,965813351.0,3070609,Technology
+EVLV,Evolv Technologies Holdings Inc. Class A Common Stock,5.31,963156766.0,2649275,Technology
+COUR,Coursera Inc. Common Stock,3.7,937210000.0,4426692,Technology
+NXDR,Nextdoor Holdings Inc. Class A Common Stock,2.42,936020980.0,5997007,Technology
+BMBL,Bumble Inc. Class A Common Stock,6.0001,929163576.0,1294972,Technology
+NABL,N-able Inc. Common Stock,5.215,921592286.0,1127959,Technology
+INFQ.WS,Infleqtion Inc. Warrants each whole warrant exercisable for one share of Common Stock at an exercise price of $11.50 per share,3.98,900462841.0,50367,Technology
+UPWK,Upwork Inc. Common Stock,7.155,899935430.0,3020344,Technology
+OSPN,OneSpan Inc. Common Stock,24.16,891378102.0,542282,Technology
+AIP,Arteris Inc. Common Stock,17.88,889262944.0,378953,Technology
+TRIP,TripAdvisor Inc. Common Stock,7.485,881931001.0,3459561,Technology
+TASK,TaskUs Inc. Class A Common Stock,9.58,878789427.0,76301,Technology
+SBET,Sharplink Inc. Common Stock,4.045,870829439.0,5700605,Technology
+SHAZ,SharonAI Holdings Inc. Class A Common Stock,22.6,869610213.0,2734840,Technology
+DJT,Trump Media & Technology Group Corp. Common Stock,3.05,849206199.0,8129740,Technology
+VISN,Vistance Networks Inc. Common Stock,4.155,845893772.0,4529777,Technology
+SCSC,ScanSource Inc. Common Stock,41.24,838205062.0,180870,Technology
+CLMB,Climb Global Solutions Inc. Common Stock,44.19,824495385.0,143083,Technology
+HSTM,HealthStream Inc. Common Stock,25.47,780221720.0,236177,Technology
+VREX,Varex Imaging Corporation Common Stock,18.265,776262500.0,997323,Technology
+BBAI,BigBear.ai Inc. Common Stock,1.5891,764978370.0,21587364,Technology
+GTM,ZoomInfo Technologies Inc Common Stock,2.6,762949515.0,5142008,Technology
+AI,C3.ai Inc. Class A Common Stock,4.58,748192537.0,11740562,Technology
+MITK,Mitek Systems Inc. Common Stock,16.36,745942724.0,1587695,Technology
+PAYS,Paysign Inc. Common Stock,13.06,742517602.0,702334,Technology
+GEGGL,Great Elm Group Inc.  7.25% Notes due 2027,25.1501,729272093.0,411,Technology
+TLS,Telos Corporation Common Stock,9.865,725402759.0,1666011,Technology
+YEXT,Yext Inc. Common Stock,7.14,707451785.0,665433,Technology
+DSP,Viant Technology Inc. Class A Common Stock,10.81,701931416.0,356442,Technology
+LZ,LegalZoom.com Inc. Common Stock,4.245,701100694.0,1842745,Technology
+CEVA,CEVA Inc. Common Stock,24.49,698632940.0,272397,Technology
+CCSI,Consensus Cloud Solutions Inc. Common Stock,39.02,694842992.0,210276,Technology
+CARS,Cars.com Inc. Common Stock ,13.12,683236425.0,588588,Technology
+SABR,Sabre Corporation Common Stock,1.69,682402972.0,5407484,Technology
+GDRX,GoodRx Holdings Inc. Class A Common Stock,1.975,680074814.0,2414309,Technology
+BKSY,BlackSky Technology Inc. Class A Common Stock,15.96,660723380.0,907487,Technology
+OOMA,Ooma Inc. Common Stock,22.79,633562000.0,555133,Technology
+VPG,Vishay Precision Group Inc. Common Stock,47.16,628191479.0,189770,Technology
+QMCO,Quantum Corporation Common Stock,15.28,604436965.0,2161059,Technology
+SPT,Sprout Social Inc Class A Common Stock,10.075,592809635.0,1196544,Technology
+ARRY,Array Technologies Inc. Common Stock,3.81,587766284.0,7646359,Technology
+BLZE,Backblaze Inc. Class A Common Stock,8.935,564692000.0,1019316,Technology
+ZIP,ZipRecruiter Inc. Class A Common Stock,6.525,532892705.0,1092386,Technology
+UMAC,Unusual Machines Inc. Common Stock,10.145,526644217.0,1827919,Technology
+IIIV,i3 Verticals Inc. Class A Common Stock,19.75,496409772.0,245531,Technology
+NRDS,NerdWallet Inc. Class A Common Stock,7.72,489423072.0,383308,Technology
+RGTIW,Rigetti Computing Inc. Warrants,1.41,483324055.0,143715,Technology
+KOPN,Kopin Corporation Common Stock,2.525,469664175.0,3624271,Technology
+HUYA,HUYA Inc. American depositary shares each  representing one Class A ordinary share,1.97,449881203.0,422777,Technology
+SSYS,Stratasys Ltd. Ordinary Shares (Israel),4.98,438651896.0,687419,Technology
+DJTWW,Trump Media & Technology Group Corp. Warrants,1.55,431563806.0,42464,Technology
+XMAX,XMAX Inc. Common Stock,6.615,429152266.0,736501,Technology
+RXT,Rackspace Technology Inc. Common Stock,1.595,419562925.0,3287065,Technology
+KE,Kimball Electronics Inc. Common Stock,17.43,417905881.0,321868,Technology
+LPTH,LightPath Technologies Inc. Class A Common Stock,5.86,410715832.0,1787420,Technology
+CRNC,Cerence Inc. Common Stock,8.17,379909387.0,567003,Technology
+LAW,CS Disco Inc. Common Stock,5.76,378363623.0,357867,Technology
+NVEC,NVE Corporation Common Stock,77.09,373430050.0,127388,Technology
+IA,Innovative Solutions and Support Inc. Common Stock,20.46,366217080.0,191642,Technology
+ERII,Energy Recovery Inc. Common Stock,6.96,353311823.0,447039,Technology
+INDI,indie Semiconductor Inc. Class A Common Stock,1.45,349156342.0,10955908,Technology
+ASUR,Asure Software Inc Common Stock,10.96,330660438.0,207872,Technology
+SMRT,SmartRent Inc. Class A Common Stock,1.675,317941433.0,1570914,Technology
+MKTW,MarketWise Inc. Class A Common Stock,19.34,303358769.0,14107,Technology
+RCAT,Red Cat Holdings Inc. Common Stock,1.92,293677348.0,5267815,Technology
+EGHT,8x8 Inc Common Stock,2.0,291795840.0,938414,Technology
+MPTI,M-tron Industries Inc. Common Stock,66.01,286840316.0,59218,Technology
+CMRC,Commerce.com Inc. Series 1 Common Stock,3.4,283399081.0,468596,Technology
+FIRY,Firy Inc. Class A Common Stock,16.79,282690006.0,186907,Technology
+KDK,Kodiak AI Inc. Common Stock ,1.355,276533282.0,5642841,Technology
+OPTX,Syntec Optics Holdings Inc. Class A Common Stock,6.78,273097573.0,282549,Technology
+XPER,Xperi Inc. Common Stock ,5.545,270704028.0,530710,Technology
+MRAM,Everspin Technologies Inc. Common Stock,10.97,269140097.0,444159,Technology
+RELL,Richardson Electronics Ltd. Common Stock,16.295,242416527.0,108782,Technology
+IMMR,Immersion Corporation Common Stock,7.095,235596861.0,1395317,Technology
+BRUN,Boost Run Inc. Class A Common Stock,2.75,231498138.0,3582068,Technology
+SVCO,Silvaco Group Inc. Common Stock,6.53,223305835.0,158225,Technology
+DDD,3D Systems Corporation Common Stock,1.23,222982839.0,3088697,Technology
+ASYS,Amtech Systems Inc. Common Stock,12.7,222352883.0,214866,Technology
+AVNW,Aviat Networks Inc. Common Stock,17.17,221730152.0,90226,Technology
+DH,Definitive Healthcare Corp. Class A Common Stock,1.51,219708517.0,695784,Technology
+BKTI,BK Technologies Corporation Common Stock,56.44,212894841.0,34613,Technology
+UIS,Unisys Corporation New Common Stock,2.76,201297100.0,664109,Technology
+QUIK,QuickLogic Corporation Common Stock,10.7,200969915.0,593146,Technology
+RBBN,Ribbon Communications Inc. Common Stock,1.113,200724056.0,858564,Technology
+MEI,Methode Electronics Inc. Common Stock,5.56,198454915.0,2008846,Technology
+RUMBW,RUM Group Inc. Warrant,0.4,198388863.0,61684,Technology
+GLOO,Gloo Holdings Inc. Class A Common Stock,2.055,188096289.0,908418,Technology
+GUER,Guerrilla RF Inc. Common Stock,8.62,181267980.0,111173,Technology
+AEYE,AudioEye Inc. Common Stock,13.38,169719640.0,273728,Technology
+BLND,Blend Labs Inc. Class A Common Stock,0.7115,169529447.0,3502801,Technology
+NANOW,Forge Nano Holdings Inc. Warrants,0.72,161588326.0,195604,Technology
+KLTR,Kaltura Inc. Common Stock,1.03,158704748.0,368237,Technology
+XLAB,Exascale Labs Holdings Inc. Class A Common Stock,2.4,154403494.0,11564778,Technology
+SUPA,Superplanet Inc. Common Stock,3.08,149914993.0,73872,Technology
+PDYN,Palladyne AI Corp. Common Stock,2.87,147463806.0,583951,Technology
+HUCK,Huckleberry.ai Inc. Class B Common Stock,3.128,147129112.0,406292,Technology
+RDNW,RideNow Group Inc. Class B Common Stock,3.71,144825111.0,118015,Technology
+EXFY,Expensify Inc. Class A Common Stock,1.48,136742438.0,1099855,Technology
+OSS,One Stop Systems Inc. Common Stock,5.195,130069527.0,2348609,Technology
+EGAN,eGain Corporation Common Stock,5.06,127623168.0,129097,Technology
+MOVE,Corvex Inc. Common Stock,3.18,124463149.0,692052,Technology
+ESP,Espey Mfg. & Electronics Corp. Common Stock,40.01,121617277.0,32137,Technology
+SWMR,Swarmer Inc Common Stock,6.21,120488122.0,399624,Technology
+GSIT,GSI Technology Common Stock,3.01,115880485.0,821573,Technology
+BNAI,Brand Engagement Network Inc. Common Stock,14.46,111402906.0,1247540,Technology
+GCTS,GCT Semiconductor Holding Inc. Common Stock,1.195,110192972.0,879503,Technology
+TRAK,ReposiTrak Inc. Common Stock,6.05,110144388.0,164434,Technology
+RSSS,Research Solutions Inc Common Stock,3.15,110047326.0,475751,Technology
+DMRC,Digimarc Corporation Common Stock,3.73,103276915.0,545682,Technology
+HCAT,Health Catalyst Inc Common Stock,1.295,98621330.0,208968,Technology
+VUZI,Vuzix Corporation Common Stock,1.13,96227270.0,3291561,Technology
+INSE,Inspired Entertainment Inc. Common Stock,3.54,93338061.0,528270,Technology
+CCLD,CareCloud Inc. Common Stock,2.15,91480047.0,280818,Technology
+SSTK,Shutterstock Inc. Common Stock,2.46,91232227.0,3348686,Technology
+ALMU,Aeluma Inc. Common Stock,4.66,90161177.0,578105,Technology
+VELO,Velo3D Inc. Common stock,2.735,88233479.0,1339406,Technology
+XRX,Xerox Holdings Corporation Common Stock,0.6212,85154602.0,10670435,Technology
+LGL,LGL Group Inc. (The) Common Stock,6.6658,84076729.0,9851,Technology
+SLNH,Soluna Holdings Inc. Common Stock,0.3231,83627210.0,16404232,Technology
+DUOT,Duos Technologies Group Inc. Common Stock,2.4,82280316.0,2234885,Technology
+WYY,WidePoint Corporation Common Stock,8.13,81443186.0,118179,Technology
+CSPI,CSP Inc. Common Stock,7.83,78931450.0,19170,Technology
+RFIL,RF Industries Ltd. Common Stock,7.13,77344536.0,92200,Technology
+ATOM,Atomera Incorporated Common Stock,1.865,72890548.0,1624921,Technology
+SOUNW,SoundHound AI Inc. Warrant,0.1462,71403116.0,10357,Technology
+OPTXW,Syntec Optics Holdings Inc. Warrant,1.706,68717472.0,955,Technology
+WFCF,Where Food Comes From Inc. Common Stock,13.73,68097560.0,3015,Technology
+MYPS,PLAYSTUDIOS Inc.  Class A Common Stock,5.675,66976940.0,71567,Technology
+ROC,Rank One Computing Corporation Common stock,3.36,65830656.0,20682,Technology
+MRLN,Merlin Inc. Common Stock,0.6426,65814404.0,1331077,Technology
+SOTK,Sono-Tek Corporation Common Stock,4.145,65290946.0,14477,Technology
+FATN,FatPipe Inc. Common Stock,4.44,62730398.0,54102,Technology
+QMLS,QumulusAI Inc. Common Stock,1.8,62724231.0,165507,Technology
+GEG,Great Elm Group Inc. Common Stock,1.95,60154546.0,5236,Technology
+AISP,Airship AI Holdings Inc. Class A Common Stock,1.64,56480882.0,330433,Technology
+KULR,KULR Technology Group Inc. Common Stock,1.19,55073846.0,588221,Technology
+LINK,Interlink Electronics Inc. Common Stock,3.385,53325289.0,17479,Technology
+MRDN,Meridian Holdings Inc. Common Stock,4.19,53148252.0,46108,Technology
+SPWR,SunPower Inc. Common Stock,5.65,52845727.0,604000,Technology
+INVE,INVE Technologies Inc. Common Stock,2.16,51536704.0,119580,Technology
+OPXS,Optex Systems Holdings Inc. Common Stock,7.25,50459079.0,28730,Technology
+NTWK,NetSol Technologies Inc. Common  Stock,4.05,48666003.0,136559,Technology
+DTCX,Datacentrex Inc. Common Stock,1.02,48082436.0,99726,Technology
+TACT,TransAct Technologies Incorporated Common Stock,4.55,47038906.0,11678,Technology
+SPAI,Safe Pro Group Inc. Common Stock,2.29,46585154.0,398206,Technology
+PODC,PodcastOne Inc. Common Stock,1.48,46345741.0,76760,Technology
+MCHX,Marchex Inc. Class B Common Stock,1.04,46117417.0,26965,Technology
+AIRG,Airgain Inc. Common Stock,3.425,45256686.0,15306,Technology
+MVIS,MicroVision Inc. Common Stock,1.095,44508404.0,3351050,Technology
+PXLW,Pixelworks Inc.  Common Stock,6.69,39953262.0,35066,Technology
+CAST,FreeCast Inc. Class A Common Stock,0.7286,37031000.0,122444,Technology
+KDKRW,Kodiak AI Inc. Warrants,0.1799,36714640.0,14515,Technology
+WATT,Energous Corporation Common Stock,6.5,35927866.0,156007,Technology
+GVAI,Goodvision AI Holding Limited Class A Ordinary shares,4.2,35395500.0,124773,Technology
+XBP,XBP Global Holdings Inc. Common Stock,2.48,35255310.0,9208,Technology
+NSYS,Nortech Systems Incorporated Common Stock,12.29,35220461.0,15093,Technology
+CVV,CVD Equipment Corporation Common Stock,4.865,33823684.0,24345,Technology
+GPUS,Hyperscale Data Inc. Common Stock,0.1218,31735646.0,8811289,Technology
+IDN,Intellicheck Inc. Common Stock,1.5,30627525.0,766283,Technology
+IPWR,Ideal Power Inc. Common Stock,1.8,29817086.0,143813,Technology
+AIAI,AIAI Holdings Corporation Class A Common Stock,0.4115,29153001.0,311096,Technology
+CMTL,Comtech Telecommunications Corp. Common Stock,0.9147,28307342.0,111567,Technology
+TYGO,Tigo Energy Inc. Common Stock,0.3628,28149065.0,2078927,Technology
+XTIA,XTI Aerospace Inc. Common Stock,0.6665,27538766.0,567027,Technology
+CREX,Creative Realities Inc. Common Stock,1.68,22724530.0,106683,Technology
+VERI,Veritone Inc. Common Stock,0.1863,22659484.0,9304803,Technology
+AWRE,Aware Inc. Common Stock,0.99,21653020.0,40627,Technology
+MLGO,MicroAlgo Inc. Class A Ordinary Shares,1.73,21516808.0,30042,Technology
+GOAI,Eva Live Inc. Common Stock,0.52,21389357.0,18738,Technology
+HOLO,MicroCloud Hologram Inc. Ordinary Shares,0.88,20162877.0,136058,Technology
+SKIL,Skillsoft Corp. Class A Common Stock,1.9,17443243.0,125507,Technology
+IPM,Intelligent Protection Management Corp. Common Stock ,1.91,17258242.0,8777,Technology
+PAAI,Paradium.AI Inc. Common Stock,0.3544,16873215.0,283913,Technology
+IDAI,T Stamp Inc. Class A Common Stock,2.91,16543138.0,22757,Technology
+AIFF,Firefly Neuroscience Inc. Common Stock,1.05,16536458.0,115946,Technology
+MSGM,Motorsport Games Inc. Class A Common Stock,3.56,16336135.0,28863,Technology
+FTCI,FTC Solar Inc. Common Stock,0.8762,16029013.0,185368,Technology
+SNAL,Snail Inc. Class A Common Stock,1.7499,15688930.0,56730,Technology
+GCTS.WS,GCT Semiconductor Holding Inc. Warrants each whole warrant exercisable for one share of Common Stock at an exercise price of $11.50,0.161,14846082.0,7134,Technology
+VHUB,VenHub Global Inc. Common Stock,0.1504,14726464.0,179250,Technology
+ATHR,Aether Holdings Inc. Common Stock,1.125,13767816.0,54254,Technology
+TEAD,Teads Holding Co. Common Stock,0.1331,13144030.0,182689,Technology
+KTCC,Key Tronic Corporation Common Stock,1.18,13057747.0,21377,Technology
+VTIX,Virtuix Holdings Inc. Class A Common Stock,0.3722,12881758.0,103103,Technology
+VEEA,Veea Inc. Common Stock,3.01,12255260.0,240873,Technology
+BZAI,Blaize Holdings Inc. Common Stock,0.0831,12050615.0,4517735,Technology
+SMSI,Smith Micro Software Inc. Common Stock,2.1217,11850410.0,10205,Technology
+DCM,DeFi Capital Markets Inc. Common Stock,3.81,11538444.0,21879,Technology
+XRXDW,Xerox Holdings Corporation Warrants,0.0762,10445558.0,211198,Technology
+MSAI,MultiSensor AI Holdings Inc. Common Stock,4.055,8995117.0,72736585,Technology
+BTLN,Brightline Interactive Inc. Common Stock,2.94,8630787.0,6506,Technology
+XLABW,Exascale Labs Holdings Inc. Warrant,0.1303,8382823.0,140995,Technology
+AUID,authID Inc. Common Stock,0.4246,8251941.0,17749911,Technology
+BLIN,Bridgeline Digital Inc. Common Stock,0.6034,7602767.0,101427,Technology
+AISPW,Airship AI Holdings Inc. Warrants,0.2199,7573260.0,11596,Technology
+ASTI,Ascent Solar Technologies Inc. Common Stock,0.7151,7019730.0,129893,Technology
+RAIN,Rain Enhancement Technologies Holdco Inc. Class A Common Stock,0.5309,6260313.0,32472,Technology
+EXYN,Exyn Technologies Inc. Common Stock,0.7373,5864452.0,58576,Technology
+AIMD,Ainos Inc. Common Stock,0.7646,5784650.0,753827,Technology
+PRSO,Peraso Inc. Common Stock,0.2708,5649583.0,132739,Technology
+CDLX,Cardlytics Inc. Common Stock,0.86,5247173.0,72483,Technology
+OPNW,OpenWorld Inc. Common Stock,3.245,5136520.0,15137,Technology
+DTST,Data Storage Corporation Common Stock,2.0397,4951857.0,13820,Technology
+FUSE,Fusemachines Inc. Common stock,0.1506,4901233.0,622057,Technology
+CYN,Cyngn Inc. Common Stock,0.2971,4559974.0,161419,Technology
+GXAI,Gaxos.ai Inc. Common Stock,0.3273,4501124.0,517551,Technology
+BKYI,BIO-key International Inc. Common Stock,2.17,4416273.0,43808,Technology
+MOBX,Mobix Labs Inc. Class A Common Stock,1.3004,4392857.0,1130099,Technology
+CYCU,Cycurion Inc. Common Stock,1.0,3795622.0,350624,Technology
+TWAV,TaoWeave Inc. Common Stock,0.9506,3685684.0,9712,Technology
+CXAI,CXApp Inc. Class A Common Stock,1.31,3363745.0,38706,Technology
+YYAI,AiRWA Inc. Common Stock,0.7199,3298522.0,82265,Technology
+NIXX,Nixxy Inc. Common Stock,2.15,3178177.0,14914,Technology
+GYGY,Game Your Game Inc. Common Stock,0.2151,3095719.0,377655,Technology
+AMST,Amesite Inc. Common Stock,0.44,2881934.0,17300,Technology
+RMSG,Real Messenger Corporation Ordinary Shares,0.1731,2798797.0,3458398,Technology
+DAIC,CID HoldCo Inc. Common Stock,0.4787,2578669.0,2105502,Technology
+IVDA,Iveda Solutions Inc. Common Stock,0.181,2417208.0,184821,Technology
+SEGG,Sports Entertainment Gaming Global Corporation Common Stock,0.541,2275299.0,67450,Technology
+UPLD,Upland Software Inc. Common Stock,0.7,1987088.0,195206,Technology
+PARA,Parabolic Technologies Inc. Class A Common Stock,1.9899,1748217.0,87238,Technology
+CHGA,Change Agents Corporation Common Stock,0.9395,1692411.0,440950,Technology
+VWAV,VisionWave Holdings Inc. Common Stock,1.32,1461240.0,99979,Technology
+KUST,Kustom Entertainment Inc. Common Stock,2.16,1406089.0,705,Technology
+BZAIW,Blaize Holdings Inc. Warrants,0.0087,1261617.0,20955,Technology
 RAINW,Rain Enhancement Technologies Holdco Inc. Warrants,0.1,1179189.0,300,Technology
-EXYNW,Exyn Technologies Inc. Warrant,0.13,1034014.0,124,Technology
-SMTK,SmartKem Inc. Common Stock,0.97,977658.0,21855,Technology
-BNAIW,Brand Engagement Network Inc. Warrant,0.1259,963750.0,75730,Technology
-RIME,Algorhythm Holdings Inc. Common Stock,0.2267,931264.0,374837,Technology
-AUUD,Auddia Inc. Common Stock,1.84,921934.0,25294,Technology
-IPDN,Professional Diversity Network Inc. Common Stock,0.5602,739726.0,71699,Technology
+SMTK,SmartKem Inc. Common Stock,1.02,1028053.0,38718,Technology
+ONFO,Onfolio Holdings Inc. Common Stock,0.4055,1013445.0,13581790,Technology
+CETX,Cemtrex Inc. Common Stock,1.55,1009413.0,74554,Technology
+EXYNW,Exyn Technologies Inc. Warrant,0.125,994245.0,29663,Technology
+RIME,Algorhythm Holdings Inc. Common Stock,0.2145,881147.0,149790,Technology
+IPDN,Professional Diversity Network Inc. Common Stock,0.6437,849985.0,171485,Technology
+AUUD,Auddia Inc. Common Stock,1.2694,636034.0,231722,Technology
+BNAIW,Brand Engagement Network Inc. Warrant,0.08,616337.0,32058,Technology
 XBPEW,XBP Europe Holdings Inc. Warrant,0.0398,565791.0,23500,Technology
-CSAI,Cloudastructure Inc. Class A Common Stock,0.44,532281.0,6890264,Technology
-RMSGW,Real Messenger Corporation Warrants,0.0285,460807.0,4965,Technology
-HOLOW,MicroCloud Hologram Inc. Warrant,0.02,458247.0,27118,Technology
+CSAI,Cloudastructure Inc. Class A Common Stock,0.3956,478569.0,208248,Technology
 AIMDW,Ainos Inc. Warrants,0.0598,452422.0,2400,Technology
-TRNR,Interactive Strength Inc. Common Stock,0.2082,340205.0,106667967,Technology
-MOBXW,Mobix Labs Inc Warrants,0.0649,219237.0,31484,Technology
-FUSEW,Fusemachines Inc. Warrants,0.0059,192014.0,27331,Technology
+HOLOW,MicroCloud Hologram Inc. Warrant,0.0191,437626.0,16240,Technology
+RMSGW,Real Messenger Corporation Warrants,0.0244,394516.0,6993,Technology
+TRNR,Interactive Strength Inc. Common Stock,0.149,243471.0,7130139,Technology
+FUSEW,Fusemachines Inc. Warrants,0.0073,237576.0,8306,Technology
+MOBXW,Mobix Labs Inc Warrants,0.0649,219237.0,1947,Technology
 SPWRW,SunPower Inc. Warrants,0.0203,189870.0,28222,Technology
-VEEAW,Veea Inc. Warrant,0.031,126217.0,2000,Technology
-SKYAW,SkyAI Inc. Warrant,0.0225,81000.0,3786,Technology
+VEEAW,Veea Inc. Warrant,0.0307,124996.0,6010,Technology
+SKYAW,SkyAI Inc. Warrant,0.0278,100080.0,16596,Technology
 CXAIW,CXApp Inc. Warrant,0.0293,75235.0,450,Technology
-IVDAW,Iveda Solutions Inc. Warrant,0.005,66774.0,168,Technology
+IVDAW,Iveda Solutions Inc. Warrant,0.005,66774.0,20287,Technology
 CYCUW,Cycurion Inc. Warrant,0.0117,44409.0,24675,Technology
-DAICW,CID HoldCo Inc. Warrants,0.0044,23702.0,1104,Technology
-VWAVW,VisionWave Holdings Inc. Warrant,0.0199,22029.0,34112,Technology
-ONFOW,Onfolio Holdings Inc. Warrant,0.0079,19744.0,10004,Technology
-MSAIW,MultiSensor AI Holdings Inc. Warrant,0.0083,18412.0,112844,Technology
-PARAW,Banzai International Inc. Warrant,0.0064,5623.0,54800,Technology
+VWAVW,VisionWave Holdings Inc. Warrant,0.0344,38081.0,77705,Technology
+MSAIW,MultiSensor AI Holdings Inc. Warrant,0.0102,22626.0,522478,Technology
+DAICW,CID HoldCo Inc. Warrants,0.004,21547.0,36648,Technology
+ONFOW,Onfolio Holdings Inc. Warrant,0.0083,20744.0,3902,Technology
+PARAW,Banzai International Inc. Warrant,0.0105,9225.0,3201,Technology
 BRKHU,Burtech Acquisition Corp II Unit,10.11,0.0,4,Technology
